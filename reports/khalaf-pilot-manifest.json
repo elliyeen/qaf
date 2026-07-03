@@ -1,0 +1,21 @@
+{
+  "scope": [
+    "1:1-7",
+    "67:1-12",
+    "78:1-30"
+  ],
+  "khalaf_delta_candidates": 27,
+  "recitation_texts_rows": 49,
+  "word_tajweed_rows_rec2": 203,
+  "by_kind": {
+    "basmalah": 2,
+    "imalah": 3,
+    "ishmam": 2,
+    "sakt": 15,
+    "vocalization": 5
+  },
+  "problems": [],
+  "adjudication_queue": "TAJWID_ADJUDICATION.md",
+  "note": "full 604-page derivation gated on pilot sign-off (TEST_CASE.md)",
+  "pass": true
+}
