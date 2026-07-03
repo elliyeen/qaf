@@ -1,0 +1,34 @@
+{
+  "authority": "ayahs.text_qpc (see qpc-text-manifest.json) — tokens derived, not copied from the per-word file",
+  "cross_check_file": "data/reference/qurancom-page-lines.json",
+  "cross_check_sha256": "9e9df6eeeb297b91607a57b499ac1985b5d69c9085c797429de0e5255434c513",
+  "rows_total": 83665,
+  "rows_updated": 83665,
+  "rows_null_after": 0,
+  "annotation_mark_counts": {
+    "U+06DB": 12,
+    "U+06D6": 1682,
+    "U+06D7": 603,
+    "U+06DA": 1972,
+    "U+06D9": 68,
+    "U+06DE": 199,
+    "U+06D8": 22,
+    "U+06E9": 15
+  },
+  "qurancom_word_drift": [
+    {
+      "word": "11:13:3",
+      "ours": "ٱفْتَرَىٰهُ ۖ",
+      "qurancom": "افْتَرَاهُ ۖ"
+    },
+    {
+      "word": "27:26:8",
+      "ours": "ٱلْعَظِيمِ ۩",
+      "qurancom": "ٱلْعَظِيمِ ۩‏"
+    }
+  ],
+  "qurancom_word_drift_count": 2,
+  "problems": [],
+  "problem_count": 0,
+  "pass": true
+}

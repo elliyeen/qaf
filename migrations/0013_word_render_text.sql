@@ -1,0 +1,15 @@
+-- 0013: per-word rendering text (R1, ruled by Abdullah 2026-07-03).
+--
+-- word_layout gains the QPC rendering token for each layout slot, sourced from
+-- quran.com v4 per-page word data (data/reference/qurancom-page-lines.json).
+-- Properties, verified by scripts/load_word_text.py:
+--   * 'word' rows: the word as printed, including any attached annotation
+--     marks (waqf signs trail their word; rub al-hizb ۞ precedes its word;
+--     saktah ۜ attaches to its word). Words the mushaf prints as two rasm
+--     units at one QAC position keep their internal space (بَعْدَ مَا in
+--     2:181/8:6/13:37, إِلْ يَاسِينَ in 37:130).
+--   * 'end' rows: the ayah number in Arabic-Indic digits (the ۝ medallion
+--     content) — this is where U+06DD lives at render time.
+--   * Per ayah, the concatenated 'word' texts are letter-equivalent to
+--     ayahs.text_qpc under the R6 skeleton (same check as 0012's loader).
+ALTER TABLE word_layout ADD COLUMN text TEXT;
