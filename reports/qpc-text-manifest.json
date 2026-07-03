@@ -1,0 +1,21 @@
+{
+  "declared_source": "quran.com API v4 /quran/verses/uthmani (QPC Uthmani text with waqf/structure marks)",
+  "source_file": "data/reference/qurancom-uthmani.json",
+  "source_sha256": "3754c592dd15d7047d5b4339737ad3171c5c1d431a8c3e4c1eee7781c135d58c",
+  "ayahs_loaded": 6236,
+  "ayahs_null": 0,
+  "annotation_mark_counts": {
+    "U+06D6": 1682,
+    "U+06D7": 603,
+    "U+06D8": 22,
+    "U+06D9": 68,
+    "U+06DA": 1972,
+    "U+06DB": 12,
+    "U+06DE": 199,
+    "U+06E9": 15
+  },
+  "note_u06dd": "end-of-ayah marker is supplied at render time from ayah boundaries (word_layout char_type='end' rows), not stored per ayah",
+  "skeleton_mismatches": [],
+  "skeleton_mismatch_count": 0,
+  "pass": true
+}

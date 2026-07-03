@@ -1,0 +1,25 @@
+{
+  "derivation": "tajweed_spans (char offsets, recitation 1) -> word_tajweed (word-level, QAC positions) by character-range overlap",
+  "spans_processed": 54875,
+  "word_rule_rows": 53058,
+  "rows_inserted": 53058,
+  "per_rule": {
+    "ghunnah": 7215,
+    "idgham_bila_ghunnah": 1019,
+    "idgham_ghunnah": 3958,
+    "idgham_shafawi": 832,
+    "ikhfa": 3358,
+    "ikhfa_shafawi": 496,
+    "iqlab": 289,
+    "izhar": 2980,
+    "izhar_shafawi": 6065,
+    "madd_tabii": 23432,
+    "qalqalah": 3410,
+    "sakt": 4
+  },
+  "orphan_spans": [],
+  "orphan_span_count": 0,
+  "token_mismatches": [],
+  "token_mismatch_count": 0,
+  "pass": true
+}
