@@ -1,0 +1,954 @@
+{
+ "1": {
+  "expected_tokens": 36,
+  "pdf_boxes": 36,
+  "alignment": "PASS",
+  "colored_words": [
+   {
+    "word": "1:4:1",
+    "text": "مَـٰلِكِ",
+    "char_type": "word",
+    "pdf_line": 3,
+    "colors": {
+     "hafs_diff": 3
+    }
+   },
+   {
+    "word": "1:6:2",
+    "text": "ٱلصِّرَٰطَ",
+    "char_type": "word",
+    "pdf_line": 4,
+    "colors": {
+     "ishmam": 3
+    }
+   },
+   {
+    "word": "1:7:1",
+    "text": "صِرَٰطَ",
+    "char_type": "word",
+    "pdf_line": 4,
+    "colors": {
+     "ishmam": 2
+    }
+   },
+   {
+    "word": "1:7:4",
+    "text": "عَلَيْهِمْ",
+    "char_type": "word",
+    "pdf_line": 4,
+    "colors": {
+     "hafs_diff": 2
+    }
+   },
+   {
+    "word": "1:7:7",
+    "text": "عَلَيْهِمْ",
+    "char_type": "word",
+    "pdf_line": 5,
+    "colors": {
+     "hafs_diff": 2
+    }
+   }
+  ],
+  "unknown_colors": [],
+  "merge_log": {
+   "rows": [
+    {
+     "row": 1,
+     "boxes": 5,
+     "want": 5,
+     "action": "none",
+     "ambiguous": false
+    },
+    {
+     "row": 2,
+     "boxes": 9,
+     "want": 8,
+     "action": "merge",
+     "max_chosen_gap": 3.26,
+     "min_rejected_gap": 3.28,
+     "ambiguous": false
+    },
+    {
+     "row": 3,
+     "boxes": 10,
+     "want": 9,
+     "action": "merge",
+     "max_chosen_gap": 3.27,
+     "min_rejected_gap": 3.28,
+     "ambiguous": false
+    },
+    {
+     "row": 4,
+     "boxes": 9,
+     "want": 8,
+     "action": "merge",
+     "max_chosen_gap": 3.26,
+     "min_rejected_gap": 3.27,
+     "ambiguous": false
+    },
+    {
+     "row": 5,
+     "boxes": 7,
+     "want": 6,
+     "action": "merge",
+     "max_chosen_gap": 3.26,
+     "min_rejected_gap": 3.28,
+     "ambiguous": false
+    }
+   ],
+   "ambiguous": false
+  },
+  "runtime_sec": 0.18
+ },
+ "562": {
+  "expected_tokens": 127,
+  "pdf_boxes": 127,
+  "alignment": "PASS",
+  "colored_words": [
+   {
+    "word": "67:1:8",
+    "text": "شَىْءٍ",
+    "char_type": "word",
+    "pdf_line": 1,
+    "colors": {
+     "sakt": 2
+    }
+   },
+   {
+    "word": "67:2:5",
+    "text": "لِيَبْلُوَكُمْ",
+    "char_type": "word",
+    "pdf_line": 2,
+    "colors": {
+     "sakt": 2
+    }
+   },
+   {
+    "word": "67:2:6",
+    "text": "أَيُّكُمْ",
+    "char_type": "word",
+    "pdf_line": 2,
+    "colors": {
+     "sakt": 2
+    }
+   },
+   {
+    "word": "67:2:8",
+    "text": "عَمَلًا ۚ",
+    "char_type": "word",
+    "pdf_line": 2,
+    "colors": {
+     "idgham": 1
+    }
+   },
+   {
+    "word": "67:2:9",
+    "text": "وَهُوَ",
+    "char_type": "word",
+    "pdf_line": 2,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "67:3:7",
+    "text": "تَرَىٰ",
+    "char_type": "word",
+    "pdf_line": 3,
+    "colors": {
+     "imalah": 4
+    }
+   },
+   {
+    "word": "67:3:12",
+    "text": "تَفَـٰوُتٍ ۖ",
+    "char_type": "word",
+    "pdf_line": 3,
+    "colors": {
+     "hafs_diff": 4
+    }
+   },
+   {
+    "word": "67:3:15",
+    "text": "هَلْ",
+    "char_type": "word",
+    "pdf_line": 3,
+    "colors": {
+     "idgham": 1
+    }
+   },
+   {
+    "word": "67:3:16",
+    "text": "تَرَىٰ",
+    "char_type": "word",
+    "pdf_line": 3,
+    "colors": {
+     "idgham": 2,
+     "imalah": 4
+    }
+   },
+   {
+    "word": "67:4:5",
+    "text": "يَنقَلِبْ",
+    "char_type": "word",
+    "pdf_line": 4,
+    "colors": {
+     "sakt": 1
+    }
+   },
+   {
+    "word": "67:4:8",
+    "text": "خَاسِئًا",
+    "char_type": "word",
+    "pdf_line": 4,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "67:4:9",
+    "text": "وَهُوَ",
+    "char_type": "word",
+    "pdf_line": 4,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "67:4:10",
+    "text": "حَسِيرٌ",
+    "char_type": "word",
+    "pdf_line": 4,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "67:5:1",
+    "text": "وَلَقَدْ",
+    "char_type": "word",
+    "pdf_line": 4,
+    "colors": {
+     "idgham": 3
+    }
+   },
+   {
+    "word": "67:5:2",
+    "text": "زَيَّنَّا",
+    "char_type": "word",
+    "pdf_line": 4,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "67:5:4",
+    "text": "ٱلدُّنْيَا",
+    "char_type": "word",
+    "pdf_line": 5,
+    "colors": {
+     "imalah": 3
+    }
+   },
+   {
+    "word": "67:7:6",
+    "text": "شَهِيقًا",
+    "char_type": "word",
+    "pdf_line": 6,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "67:7:7",
+    "text": "وَهِىَ",
+    "char_type": "word",
+    "pdf_line": 7,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "67:9:2",
+    "text": "بَلَىٰ",
+    "char_type": "word",
+    "pdf_line": 8,
+    "colors": {
+     "imalah": 4
+    }
+   },
+   {
+    "word": "67:9:3",
+    "text": "قَدْ",
+    "char_type": "word",
+    "pdf_line": 8,
+    "colors": {
+     "idgham": 1
+    }
+   },
+   {
+    "word": "67:9:4",
+    "text": "جَآءَنَا",
+    "char_type": "word",
+    "pdf_line": 8,
+    "colors": {
+     "imalah": 4,
+     "idgham": 1
+    }
+   },
+   {
+    "word": "67:9:12",
+    "text": "شَىْءٍ",
+    "char_type": "word",
+    "pdf_line": 8,
+    "colors": {
+     "sakt": 3
+    }
+   },
+   {
+    "word": "67:9:13",
+    "text": "إِنْ",
+    "char_type": "word",
+    "pdf_line": 8,
+    "colors": {
+     "sakt": 2
+    }
+   },
+   {
+    "word": "67:9:14",
+    "text": "أَنتُمْ",
+    "char_type": "word",
+    "pdf_line": 8,
+    "colors": {
+     "sakt": 2
+    }
+   },
+   {
+    "word": "67:9:18",
+    "text": "كَبِيرٍ",
+    "char_type": "word",
+    "pdf_line": 9,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "67:10:1",
+    "text": "وَقَالُوا۟",
+    "char_type": "word",
+    "pdf_line": 9,
+    "colors": {
+     "idgham": 2
+    }
+   }
+  ],
+  "unknown_colors": [],
+  "merge_log": {
+   "rows": [
+    {
+     "row": 1,
+     "boxes": 16,
+     "want": 14,
+     "action": "merge",
+     "max_chosen_gap": 3.26,
+     "min_rejected_gap": 4.3,
+     "ambiguous": false
+    },
+    {
+     "row": 2,
+     "boxes": 15,
+     "want": 13,
+     "action": "merge",
+     "max_chosen_gap": 3.26,
+     "min_rejected_gap": 3.45,
+     "ambiguous": false
+    },
+    {
+     "row": 3,
+     "boxes": 17,
+     "want": 15,
+     "action": "merge",
+     "max_chosen_gap": 4.12,
+     "min_rejected_gap": 4.61,
+     "ambiguous": false
+    },
+    {
+     "row": 4,
+     "boxes": 14,
+     "want": 13,
+     "action": "merge",
+     "max_chosen_gap": 3.27,
+     "min_rejected_gap": 4.45,
+     "ambiguous": false
+    },
+    {
+     "row": 5,
+     "boxes": 12,
+     "want": 10,
+     "action": "merge",
+     "max_chosen_gap": 3.23,
+     "min_rejected_gap": 6.16,
+     "ambiguous": false
+    },
+    {
+     "row": 6,
+     "boxes": 14,
+     "want": 14,
+     "action": "none",
+     "ambiguous": false
+    },
+    {
+     "row": 7,
+     "boxes": 16,
+     "want": 15,
+     "action": "merge",
+     "max_chosen_gap": 0.0,
+     "min_rejected_gap": 4.19,
+     "ambiguous": false
+    },
+    {
+     "row": 8,
+     "boxes": 19,
+     "want": 18,
+     "action": "merge",
+     "max_chosen_gap": 0.0,
+     "min_rejected_gap": 3.52,
+     "ambiguous": false
+    },
+    {
+     "row": 9,
+     "boxes": 15,
+     "want": 15,
+     "action": "none",
+     "ambiguous": false
+    }
+   ],
+   "ambiguous": false
+  },
+  "runtime_sec": 0.41
+ },
+ "582": {
+  "expected_tokens": 135,
+  "pdf_boxes": 135,
+  "alignment": "PASS",
+  "colored_words": [
+   {
+    "word": "78:6:3",
+    "text": "ٱلْأَرْضَ",
+    "char_type": "word",
+    "pdf_line": 2,
+    "colors": {
+     "sakt": 2
+    }
+   },
+   {
+    "word": "78:6:4",
+    "text": "مِهَـٰدًا",
+    "char_type": "word",
+    "pdf_line": 2,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:7:1",
+    "text": "وَٱلْجِبَالَ",
+    "char_type": "word",
+    "pdf_line": 2,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:7:2",
+    "text": "أَوْتَادًا",
+    "char_type": "word",
+    "pdf_line": 2,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:8:1",
+    "text": "وَخَلَقْنَـٰكُمْ",
+    "char_type": "word",
+    "pdf_line": 2,
+    "colors": {
+     "idgham": 2,
+     "sakt": 2
+    }
+   },
+   {
+    "word": "78:8:2",
+    "text": "أَزْوَٰجًا",
+    "char_type": "word",
+    "pdf_line": 3,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:9:1",
+    "text": "وَجَعَلْنَا",
+    "char_type": "word",
+    "pdf_line": 3,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:9:3",
+    "text": "سُبَاتًا",
+    "char_type": "word",
+    "pdf_line": 3,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:10:1",
+    "text": "وَجَعَلْنَا",
+    "char_type": "word",
+    "pdf_line": 3,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:10:3",
+    "text": "لِبَاسًا",
+    "char_type": "word",
+    "pdf_line": 3,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:11:1",
+    "text": "وَجَعَلْنَا",
+    "char_type": "word",
+    "pdf_line": 3,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:11:3",
+    "text": "مَعَاشًا",
+    "char_type": "word",
+    "pdf_line": 3,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:12:1",
+    "text": "وَبَنَيْنَا",
+    "char_type": "word",
+    "pdf_line": 4,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:12:4",
+    "text": "شِدَادًا",
+    "char_type": "word",
+    "pdf_line": 4,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:13:1",
+    "text": "وَجَعَلْنَا",
+    "char_type": "word",
+    "pdf_line": 4,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:13:2",
+    "text": "سِرَاجًا",
+    "char_type": "word",
+    "pdf_line": 4,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:13:3",
+    "text": "وَهَّاجًا",
+    "char_type": "word",
+    "pdf_line": 4,
+    "colors": {
+     "idgham": 4
+    }
+   },
+   {
+    "word": "78:14:1",
+    "text": "وَأَنزَلْنَا",
+    "char_type": "word",
+    "pdf_line": 4,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:15:3",
+    "text": "حَبًّا",
+    "char_type": "word",
+    "pdf_line": 5,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:15:4",
+    "text": "وَنَبَاتًا",
+    "char_type": "word",
+    "pdf_line": 5,
+    "colors": {
+     "idgham": 4
+    }
+   },
+   {
+    "word": "78:16:1",
+    "text": "وَجَنَّـٰتٍ",
+    "char_type": "word",
+    "pdf_line": 5,
+    "colors": {
+     "idgham": 2,
+     "sakt": 2
+    }
+   },
+   {
+    "word": "78:16:2",
+    "text": "أَلْفَافًا",
+    "char_type": "word",
+    "pdf_line": 5,
+    "colors": {
+     "sakt": 2
+    }
+   },
+   {
+    "word": "78:17:5",
+    "text": "مِيقَـٰتًا",
+    "char_type": "word",
+    "pdf_line": 6,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:17:6",
+    "text": "١٧",
+    "char_type": "end",
+    "pdf_line": 6,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:18:6",
+    "text": "أَفْوَاجًا",
+    "char_type": "word",
+    "pdf_line": 6,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:19:1",
+    "text": "وَفُتِحَتِ",
+    "char_type": "word",
+    "pdf_line": 6,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:19:3",
+    "text": "فَكَانَتْ",
+    "char_type": "word",
+    "pdf_line": 7,
+    "colors": {
+     "sakt": 2
+    }
+   },
+   {
+    "word": "78:19:4",
+    "text": "أَبْوَٰبًا",
+    "char_type": "word",
+    "pdf_line": 7,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:20:1",
+    "text": "وَسُيِّرَتِ",
+    "char_type": "word",
+    "pdf_line": 7,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:20:3",
+    "text": "فَكَانَتْ",
+    "char_type": "word",
+    "pdf_line": 7,
+    "colors": {
+     "idgham": 1
+    }
+   },
+   {
+    "word": "78:20:4",
+    "text": "سَرَابًا",
+    "char_type": "word",
+    "pdf_line": 7,
+    "colors": {
+     "idgham": 2,
+     "sakt": 2
+    }
+   },
+   {
+    "word": "78:23:1",
+    "text": "لَّـٰبِثِينَ",
+    "char_type": "word",
+    "pdf_line": 8,
+    "colors": {
+     "hafs_diff": 4
+    }
+   },
+   {
+    "word": "78:24:4",
+    "text": "بَرْدًا",
+    "char_type": "word",
+    "pdf_line": 8,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:24:5",
+    "text": "وَلَا",
+    "char_type": "word",
+    "pdf_line": 8,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:24:6",
+    "text": "شَرَابًا",
+    "char_type": "word",
+    "pdf_line": 8,
+    "colors": {
+     "sakt": 2
+    }
+   },
+   {
+    "word": "78:25:2",
+    "text": "حَمِيمًا",
+    "char_type": "word",
+    "pdf_line": 9,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:25:3",
+    "text": "وَغَسَّاقًا",
+    "char_type": "word",
+    "pdf_line": 9,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:26:1",
+    "text": "جَزَآءً",
+    "char_type": "word",
+    "pdf_line": 9,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:26:2",
+    "text": "وِفَاقًا",
+    "char_type": "word",
+    "pdf_line": 9,
+    "colors": {
+     "idgham": 3,
+     "sakt": 2
+    }
+   },
+   {
+    "word": "78:27:5",
+    "text": "حِسَابًا",
+    "char_type": "word",
+    "pdf_line": 9,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:28:1",
+    "text": "وَكَذَّبُوا۟",
+    "char_type": "word",
+    "pdf_line": 9,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:28:3",
+    "text": "كِذَّابًا",
+    "char_type": "word",
+    "pdf_line": 10,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:29:1",
+    "text": "وَكُلَّ",
+    "char_type": "word",
+    "pdf_line": 10,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   {
+    "word": "78:29:2",
+    "text": "شَىْءٍ",
+    "char_type": "word",
+    "pdf_line": 10,
+    "colors": {
+     "sakt": 3
+    }
+   },
+   {
+    "word": "78:30:3",
+    "text": "نَّزِيدَكُمْ",
+    "char_type": "word",
+    "pdf_line": 10,
+    "colors": {
+     "sakt": 2
+    }
+   },
+   {
+    "word": "78:30:5",
+    "text": "عَذَابًا",
+    "char_type": "word",
+    "pdf_line": 11,
+    "colors": {
+     "sakt": 2
+    }
+   }
+  ],
+  "unknown_colors": [],
+  "merge_log": {
+   "rows": [
+    {
+     "row": 1,
+     "boxes": 15,
+     "want": 14,
+     "action": "merge",
+     "max_chosen_gap": 3.27,
+     "min_rejected_gap": 4.31,
+     "ambiguous": false
+    },
+    {
+     "row": 2,
+     "boxes": 15,
+     "want": 14,
+     "action": "merge",
+     "max_chosen_gap": 3.26,
+     "min_rejected_gap": 3.31,
+     "ambiguous": false
+    },
+    {
+     "row": 3,
+     "boxes": 16,
+     "want": 13,
+     "action": "merge",
+     "max_chosen_gap": 3.26,
+     "min_rejected_gap": 4.36,
+     "ambiguous": false
+    },
+    {
+     "row": 4,
+     "boxes": 13,
+     "want": 12,
+     "action": "merge",
+     "max_chosen_gap": 3.32,
+     "min_rejected_gap": 7.96,
+     "ambiguous": false
+    },
+    {
+     "row": 5,
+     "boxes": 14,
+     "want": 14,
+     "action": "none",
+     "ambiguous": false
+    },
+    {
+     "row": 6,
+     "boxes": 14,
+     "want": 13,
+     "action": "merge",
+     "max_chosen_gap": 3.64,
+     "min_rejected_gap": 3.64,
+     "ambiguous": false
+    },
+    {
+     "row": 7,
+     "boxes": 13,
+     "want": 13,
+     "action": "none",
+     "ambiguous": false
+    },
+    {
+     "row": 8,
+     "boxes": 16,
+     "want": 15,
+     "action": "merge",
+     "max_chosen_gap": 0.0,
+     "min_rejected_gap": 4.84,
+     "ambiguous": false
+    },
+    {
+     "row": 9,
+     "boxes": 13,
+     "want": 13,
+     "action": "none",
+     "ambiguous": false
+    },
+    {
+     "row": 10,
+     "boxes": 13,
+     "want": 12,
+     "action": "merge",
+     "max_chosen_gap": 3.26,
+     "min_rejected_gap": 5.25,
+     "ambiguous": false
+    },
+    {
+     "row": 11,
+     "boxes": 2,
+     "want": 2,
+     "action": "none",
+     "ambiguous": false
+    }
+   ],
+   "ambiguous": false
+  },
+  "runtime_sec": 0.5
+ }
+}

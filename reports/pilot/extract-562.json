@@ -1,0 +1,2796 @@
+{
+ "expected_tokens": 127,
+ "pdf_boxes": 127,
+ "alignment": "PASS",
+ "colored_words": [
+  {
+   "word": "67:1:8",
+   "text": "شَىْءٍ",
+   "char_type": "word",
+   "pdf_line": 1,
+   "colors": {
+    "sakt": 2
+   }
+  },
+  {
+   "word": "67:2:5",
+   "text": "لِيَبْلُوَكُمْ",
+   "char_type": "word",
+   "pdf_line": 2,
+   "colors": {
+    "sakt": 2
+   }
+  },
+  {
+   "word": "67:2:6",
+   "text": "أَيُّكُمْ",
+   "char_type": "word",
+   "pdf_line": 2,
+   "colors": {
+    "sakt": 2
+   }
+  },
+  {
+   "word": "67:2:8",
+   "text": "عَمَلًا ۚ",
+   "char_type": "word",
+   "pdf_line": 2,
+   "colors": {
+    "idgham": 1
+   }
+  },
+  {
+   "word": "67:2:9",
+   "text": "وَهُوَ",
+   "char_type": "word",
+   "pdf_line": 2,
+   "colors": {
+    "idgham": 2
+   }
+  },
+  {
+   "word": "67:3:7",
+   "text": "تَرَىٰ",
+   "char_type": "word",
+   "pdf_line": 3,
+   "colors": {
+    "imalah": 4
+   }
+  },
+  {
+   "word": "67:3:12",
+   "text": "تَفَـٰوُتٍ ۖ",
+   "char_type": "word",
+   "pdf_line": 3,
+   "colors": {
+    "hafs_diff": 4
+   }
+  },
+  {
+   "word": "67:3:15",
+   "text": "هَلْ",
+   "char_type": "word",
+   "pdf_line": 3,
+   "colors": {
+    "idgham": 1
+   }
+  },
+  {
+   "word": "67:3:16",
+   "text": "تَرَىٰ",
+   "char_type": "word",
+   "pdf_line": 3,
+   "colors": {
+    "idgham": 2,
+    "imalah": 4
+   }
+  },
+  {
+   "word": "67:4:5",
+   "text": "يَنقَلِبْ",
+   "char_type": "word",
+   "pdf_line": 4,
+   "colors": {
+    "sakt": 1
+   }
+  },
+  {
+   "word": "67:4:8",
+   "text": "خَاسِئًا",
+   "char_type": "word",
+   "pdf_line": 4,
+   "colors": {
+    "idgham": 2
+   }
+  },
+  {
+   "word": "67:4:9",
+   "text": "وَهُوَ",
+   "char_type": "word",
+   "pdf_line": 4,
+   "colors": {
+    "idgham": 2
+   }
+  },
+  {
+   "word": "67:4:10",
+   "text": "حَسِيرٌ",
+   "char_type": "word",
+   "pdf_line": 4,
+   "colors": {
+    "idgham": 2
+   }
+  },
+  {
+   "word": "67:5:1",
+   "text": "وَلَقَدْ",
+   "char_type": "word",
+   "pdf_line": 4,
+   "colors": {
+    "idgham": 3
+   }
+  },
+  {
+   "word": "67:5:2",
+   "text": "زَيَّنَّا",
+   "char_type": "word",
+   "pdf_line": 4,
+   "colors": {
+    "idgham": 2
+   }
+  },
+  {
+   "word": "67:5:4",
+   "text": "ٱلدُّنْيَا",
+   "char_type": "word",
+   "pdf_line": 5,
+   "colors": {
+    "imalah": 3
+   }
+  },
+  {
+   "word": "67:7:6",
+   "text": "شَهِيقًا",
+   "char_type": "word",
+   "pdf_line": 6,
+   "colors": {
+    "idgham": 2
+   }
+  },
+  {
+   "word": "67:7:7",
+   "text": "وَهِىَ",
+   "char_type": "word",
+   "pdf_line": 7,
+   "colors": {
+    "idgham": 2
+   }
+  },
+  {
+   "word": "67:9:2",
+   "text": "بَلَىٰ",
+   "char_type": "word",
+   "pdf_line": 8,
+   "colors": {
+    "imalah": 4
+   }
+  },
+  {
+   "word": "67:9:3",
+   "text": "قَدْ",
+   "char_type": "word",
+   "pdf_line": 8,
+   "colors": {
+    "idgham": 1
+   }
+  },
+  {
+   "word": "67:9:4",
+   "text": "جَآءَنَا",
+   "char_type": "word",
+   "pdf_line": 8,
+   "colors": {
+    "imalah": 4,
+    "idgham": 1
+   }
+  },
+  {
+   "word": "67:9:12",
+   "text": "شَىْءٍ",
+   "char_type": "word",
+   "pdf_line": 8,
+   "colors": {
+    "sakt": 3
+   }
+  },
+  {
+   "word": "67:9:13",
+   "text": "إِنْ",
+   "char_type": "word",
+   "pdf_line": 8,
+   "colors": {
+    "sakt": 2
+   }
+  },
+  {
+   "word": "67:9:14",
+   "text": "أَنتُمْ",
+   "char_type": "word",
+   "pdf_line": 8,
+   "colors": {
+    "sakt": 2
+   }
+  },
+  {
+   "word": "67:9:18",
+   "text": "كَبِيرٍ",
+   "char_type": "word",
+   "pdf_line": 9,
+   "colors": {
+    "idgham": 2
+   }
+  },
+  {
+   "word": "67:10:1",
+   "text": "وَقَالُوا۟",
+   "char_type": "word",
+   "pdf_line": 9,
+   "colors": {
+    "idgham": 2
+   }
+  }
+ ],
+ "unknown_colors": [],
+ "merge_log": {
+  "rows": [
+   {
+    "row": 1,
+    "boxes": 16,
+    "want": 14,
+    "action": "merge",
+    "max_chosen_gap": 3.26,
+    "min_rejected_gap": 4.3,
+    "ambiguous": false
+   },
+   {
+    "row": 2,
+    "boxes": 15,
+    "want": 13,
+    "action": "merge",
+    "max_chosen_gap": 3.26,
+    "min_rejected_gap": 3.45,
+    "ambiguous": false
+   },
+   {
+    "row": 3,
+    "boxes": 17,
+    "want": 15,
+    "action": "merge",
+    "max_chosen_gap": 4.12,
+    "min_rejected_gap": 4.61,
+    "ambiguous": false
+   },
+   {
+    "row": 4,
+    "boxes": 14,
+    "want": 13,
+    "action": "merge",
+    "max_chosen_gap": 3.27,
+    "min_rejected_gap": 4.45,
+    "ambiguous": false
+   },
+   {
+    "row": 5,
+    "boxes": 12,
+    "want": 10,
+    "action": "merge",
+    "max_chosen_gap": 3.23,
+    "min_rejected_gap": 6.16,
+    "ambiguous": false
+   },
+   {
+    "row": 6,
+    "boxes": 14,
+    "want": 14,
+    "action": "none",
+    "ambiguous": false
+   },
+   {
+    "row": 7,
+    "boxes": 16,
+    "want": 15,
+    "action": "merge",
+    "max_chosen_gap": 0.0,
+    "min_rejected_gap": 4.19,
+    "ambiguous": false
+   },
+   {
+    "row": 8,
+    "boxes": 19,
+    "want": 18,
+    "action": "merge",
+    "max_chosen_gap": 0.0,
+    "min_rejected_gap": 3.52,
+    "ambiguous": false
+   },
+   {
+    "row": 9,
+    "boxes": 15,
+    "want": 15,
+    "action": "none",
+    "ambiguous": false
+   }
+  ],
+  "ambiguous": false
+ },
+ "runtime_sec": 0.41,
+ "pairs": [
+  {
+   "index": 0,
+   "box": {
+    "pdf_line": 1,
+    "x0": 470.7768249511719,
+    "y0": 258.1067199707031,
+    "x1": 496.80950927734375,
+    "y1": 276.04302978515625,
+    "n_glyphs": 9,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 1,
+    "position": 1,
+    "char_type": "word",
+    "text": "تَبَـٰرَكَ"
+   }
+  },
+  {
+   "index": 1,
+   "box": {
+    "pdf_line": 1,
+    "x0": 440.1877746582031,
+    "y0": 258.1067199707031,
+    "x1": 466.4163818359375,
+    "y1": 276.04302978515625,
+    "n_glyphs": 7,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 1,
+    "position": 2,
+    "char_type": "word",
+    "text": "ٱلَّذِى"
+   }
+  },
+  {
+   "index": 2,
+   "box": {
+    "pdf_line": 1,
+    "x0": 413.6619873046875,
+    "y0": 258.1067199707031,
+    "x1": 435.82598876953125,
+    "y1": 276.04302978515625,
+    "n_glyphs": 8,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 1,
+    "position": 3,
+    "char_type": "word",
+    "text": "بِيَدِهِ"
+   }
+  },
+  {
+   "index": 3,
+   "box": {
+    "pdf_line": 1,
+    "x0": 378.55596923828125,
+    "y0": 258.1067199707031,
+    "x1": 409.30023193359375,
+    "y1": 276.04302978515625,
+    "n_glyphs": 9,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 1,
+    "position": 4,
+    "char_type": "word",
+    "text": "ٱلْمُلْكُ"
+   }
+  },
+  {
+   "index": 4,
+   "box": {
+    "pdf_line": 1,
+    "x0": 355.1927490234375,
+    "y0": 258.1067199707031,
+    "x1": 374.2205505371094,
+    "y1": 276.04302978515625,
+    "n_glyphs": 6,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 1,
+    "position": 5,
+    "char_type": "word",
+    "text": "وَهُوَ"
+   }
+  },
+  {
+   "index": 5,
+   "box": {
+    "pdf_line": 1,
+    "x0": 332.33709716796875,
+    "y0": 258.1067199707031,
+    "x1": 350.84808349609375,
+    "y1": 276.04302978515625,
+    "n_glyphs": 6,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 1,
+    "position": 6,
+    "char_type": "word",
+    "text": "عَلَىٰ"
+   }
+  },
+  {
+   "index": 6,
+   "box": {
+    "pdf_line": 1,
+    "x0": 312.9792785644531,
+    "y0": 258.1067199707031,
+    "x1": 327.9739990234375,
+    "y1": 276.04302978515625,
+    "n_glyphs": 5,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 1,
+    "position": 7,
+    "char_type": "word",
+    "text": "كُلِّ"
+   }
+  },
+  {
+   "index": 7,
+   "box": {
+    "pdf_line": 1,
+    "x0": 286.56658935546875,
+    "y0": 258.1067199707031,
+    "x1": 308.5543518066406,
+    "y1": 276.04302978515625,
+    "n_glyphs": 6,
+    "colors": {
+     "sakt": 2
+    }
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 1,
+    "position": 8,
+    "char_type": "word",
+    "text": "شَىْءٍ"
+   }
+  },
+  {
+   "index": 8,
+   "box": {
+    "pdf_line": 1,
+    "x0": 259.8698425292969,
+    "y0": 258.1067199707031,
+    "x1": 282.2179260253906,
+    "y1": 276.04302978515625,
+    "n_glyphs": 7,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 1,
+    "position": 9,
+    "char_type": "word",
+    "text": "قَدِيرٌ"
+   }
+  },
+  {
+   "index": 9,
+   "box": {
+    "pdf_line": 1,
+    "x0": 241.18923950195312,
+    "y0": 258.1067199707031,
+    "x1": 255.51199340820312,
+    "y1": 276.04302978515625,
+    "n_glyphs": 3,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 1,
+    "position": 10,
+    "char_type": "end",
+    "text": "١"
+   }
+  },
+  {
+   "index": 10,
+   "box": {
+    "pdf_line": 1,
+    "x0": 210.6001739501953,
+    "y0": 258.1067199707031,
+    "x1": 236.88662719726562,
+    "y1": 276.04302978515625,
+    "n_glyphs": 7,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 2,
+    "position": 1,
+    "char_type": "word",
+    "text": "ٱلَّذِى"
+   }
+  },
+  {
+   "index": 11,
+   "box": {
+    "pdf_line": 1,
+    "x0": 186.22044372558594,
+    "y0": 258.1067199707031,
+    "x1": 206.23574829101562,
+    "y1": 276.04302978515625,
+    "n_glyphs": 5,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 2,
+    "position": 2,
+    "char_type": "word",
+    "text": "خَلَقَ"
+   }
+  },
+  {
+   "index": 12,
+   "box": {
+    "pdf_line": 1,
+    "x0": 148.8026885986328,
+    "y0": 258.1067199707031,
+    "x1": 181.8047332763672,
+    "y1": 276.04302978515625,
+    "n_glyphs": 10,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 2,
+    "position": 3,
+    "char_type": "word",
+    "text": "ٱلْمَوْتَ"
+   }
+  },
+  {
+   "index": 13,
+   "box": {
+    "pdf_line": 1,
+    "x0": 110.70771026611328,
+    "y0": 258.1067199707031,
+    "x1": 144.40802001953125,
+    "y1": 276.04302978515625,
+    "n_glyphs": 14,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 2,
+    "position": 4,
+    "char_type": "word",
+    "text": "وَٱلْحَيَوٰةَ"
+   }
+  },
+  {
+   "index": 14,
+   "box": {
+    "pdf_line": 2,
+    "x0": 464.1177978515625,
+    "y0": 294.2265930175781,
+    "x1": 500.04833984375,
+    "y1": 312.16290283203125,
+    "n_glyphs": 13,
+    "colors": {
+     "sakt": 2
+    }
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 2,
+    "position": 5,
+    "char_type": "word",
+    "text": "لِيَبْلُوَكُمْ"
+   }
+  },
+  {
+   "index": 15,
+   "box": {
+    "pdf_line": 2,
+    "x0": 440.0773620605469,
+    "y0": 294.2265930175781,
+    "x1": 460.66729736328125,
+    "y1": 312.16290283203125,
+    "n_glyphs": 8,
+    "colors": {
+     "sakt": 2
+    }
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 2,
+    "position": 6,
+    "char_type": "word",
+    "text": "أَيُّكُمْ"
+   }
+  },
+  {
+   "index": 16,
+   "box": {
+    "pdf_line": 2,
+    "x0": 405.3132019042969,
+    "y0": 294.2265930175781,
+    "x1": 436.5689697265625,
+    "y1": 312.16290283203125,
+    "n_glyphs": 8,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 2,
+    "position": 7,
+    "char_type": "word",
+    "text": "أَحْسَنُ"
+   }
+  },
+  {
+   "index": 17,
+   "box": {
+    "pdf_line": 2,
+    "x0": 374.216552734375,
+    "y0": 293.06939697265625,
+    "x1": 401.8140563964844,
+    "y1": 312.16290283203125,
+    "n_glyphs": 6,
+    "colors": {
+     "idgham": 1
+    }
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 2,
+    "position": 8,
+    "char_type": "word",
+    "text": "عَمَلًا ۚ"
+   }
+  },
+  {
+   "index": 18,
+   "box": {
+    "pdf_line": 2,
+    "x0": 351.6961975097656,
+    "y0": 294.2265930175781,
+    "x1": 370.7239990234375,
+    "y1": 312.16290283203125,
+    "n_glyphs": 6,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 2,
+    "position": 9,
+    "char_type": "word",
+    "text": "وَهُوَ"
+   }
+  },
+  {
+   "index": 19,
+   "box": {
+    "pdf_line": 2,
+    "x0": 319.7540588378906,
+    "y0": 294.2265930175781,
+    "x1": 348.240478515625,
+    "y1": 312.16290283203125,
+    "n_glyphs": 11,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 2,
+    "position": 10,
+    "char_type": "word",
+    "text": "ٱلْعَزِيزُ"
+   }
+  },
+  {
+   "index": 20,
+   "box": {
+    "pdf_line": 2,
+    "x0": 284.64935302734375,
+    "y0": 294.2265930175781,
+    "x1": 316.2391357421875,
+    "y1": 312.16290283203125,
+    "n_glyphs": 11,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 2,
+    "position": 11,
+    "char_type": "word",
+    "text": "ٱلْغَفُورُ"
+   }
+  },
+  {
+   "index": 21,
+   "box": {
+    "pdf_line": 2,
+    "x0": 265.79913330078125,
+    "y0": 294.2265930175781,
+    "x1": 281.1475830078125,
+    "y1": 312.16290283203125,
+    "n_glyphs": 3,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 2,
+    "position": 12,
+    "char_type": "end",
+    "text": "٢"
+   }
+  },
+  {
+   "index": 22,
+   "box": {
+    "pdf_line": 2,
+    "x0": 236.05691528320312,
+    "y0": 294.2261657714844,
+    "x1": 262.2864074707031,
+    "y1": 312.16290283203125,
+    "n_glyphs": 7,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 3,
+    "position": 1,
+    "char_type": "word",
+    "text": "ٱلَّذِى"
+   }
+  },
+  {
+   "index": 23,
+   "box": {
+    "pdf_line": 2,
+    "x0": 212.58013916015625,
+    "y0": 294.2261657714844,
+    "x1": 232.59544372558594,
+    "y1": 312.1624755859375,
+    "n_glyphs": 5,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 3,
+    "position": 2,
+    "char_type": "word",
+    "text": "خَلَقَ"
+   }
+  },
+  {
+   "index": 24,
+   "box": {
+    "pdf_line": 2,
+    "x0": 187.46401977539062,
+    "y0": 294.2261657714844,
+    "x1": 209.06256103515625,
+    "y1": 312.1624755859375,
+    "n_glyphs": 6,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 3,
+    "position": 3,
+    "char_type": "word",
+    "text": "سَبْعَ"
+   }
+  },
+  {
+   "index": 25,
+   "box": {
+    "pdf_line": 2,
+    "x0": 144.1761932373047,
+    "y0": 294.2261657714844,
+    "x1": 183.94775390625,
+    "y1": 312.1624755859375,
+    "n_glyphs": 10,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 3,
+    "position": 4,
+    "char_type": "word",
+    "text": "سَمَـٰوَٰتٍ"
+   }
+  },
+  {
+   "index": 26,
+   "box": {
+    "pdf_line": 2,
+    "x0": 110.7086410522461,
+    "y0": 294.2261657714844,
+    "x1": 140.67703247070312,
+    "y1": 312.1624755859375,
+    "n_glyphs": 9,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 3,
+    "position": 5,
+    "char_type": "word",
+    "text": "طِبَاقًا ۖ"
+   }
+  },
+  {
+   "index": 27,
+   "box": {
+    "pdf_line": 3,
+    "x0": 489.7963562011719,
+    "y0": 329.78192138671875,
+    "x1": 500.0834655761719,
+    "y1": 347.7182312011719,
+    "n_glyphs": 3,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 3,
+    "position": 6,
+    "char_type": "word",
+    "text": "مَّا"
+   }
+  },
+  {
+   "index": 28,
+   "box": {
+    "pdf_line": 3,
+    "x0": 463.9491271972656,
+    "y0": 329.78192138671875,
+    "x1": 485.1295166015625,
+    "y1": 347.7182312011719,
+    "n_glyphs": 6,
+    "colors": {
+     "imalah": 4
+    }
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 3,
+    "position": 7,
+    "char_type": "word",
+    "text": "تَرَىٰ"
+   }
+  },
+  {
+   "index": 29,
+   "box": {
+    "pdf_line": 3,
+    "x0": 438.3267517089844,
+    "y0": 329.78192138671875,
+    "x1": 459.2796325683594,
+    "y1": 347.7182312011719,
+    "n_glyphs": 3,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 3,
+    "position": 8,
+    "char_type": "word",
+    "text": "فِى"
+   }
+  },
+  {
+   "index": 30,
+   "box": {
+    "pdf_line": 3,
+    "x0": 412.8739929199219,
+    "y0": 329.78192138671875,
+    "x1": 433.6651306152344,
+    "y1": 347.7182312011719,
+    "n_glyphs": 5,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 3,
+    "position": 9,
+    "char_type": "word",
+    "text": "خَلْقِ"
+   }
+  },
+  {
+   "index": 31,
+   "box": {
+    "pdf_line": 3,
+    "x0": 373.0853271484375,
+    "y0": 329.78192138671875,
+    "x1": 408.2308044433594,
+    "y1": 347.7182312011719,
+    "n_glyphs": 12,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 3,
+    "position": 10,
+    "char_type": "word",
+    "text": "ٱلرَّحْمَـٰنِ"
+   }
+  },
+  {
+   "index": 32,
+   "box": {
+    "pdf_line": 3,
+    "x0": 354.1219787597656,
+    "y0": 329.78192138671875,
+    "x1": 368.4723815917969,
+    "y1": 347.7182312011719,
+    "n_glyphs": 3,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 3,
+    "position": 11,
+    "char_type": "word",
+    "text": "مِن"
+   }
+  },
+  {
+   "index": 33,
+   "box": {
+    "pdf_line": 3,
+    "x0": 313.8822937011719,
+    "y0": 329.78192138671875,
+    "x1": 349.4538269042969,
+    "y1": 347.7182312011719,
+    "n_glyphs": 10,
+    "colors": {
+     "hafs_diff": 4
+    }
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 3,
+    "position": 12,
+    "char_type": "word",
+    "text": "تَفَـٰوُتٍ ۖ"
+   }
+  },
+  {
+   "index": 34,
+   "box": {
+    "pdf_line": 3,
+    "x0": 276.46453857421875,
+    "y0": 329.78192138671875,
+    "x1": 309.22332763671875,
+    "y1": 347.7182312011719,
+    "n_glyphs": 9,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 3,
+    "position": 13,
+    "char_type": "word",
+    "text": "فَٱرْجِعِ"
+   }
+  },
+  {
+   "index": 35,
+   "box": {
+    "pdf_line": 3,
+    "x0": 243.61898803710938,
+    "y0": 329.78192138671875,
+    "x1": 271.8227233886719,
+    "y1": 347.7182312011719,
+    "n_glyphs": 10,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 3,
+    "position": 14,
+    "char_type": "word",
+    "text": "ٱلْبَصَرَ"
+   }
+  },
+  {
+   "index": 36,
+   "box": {
+    "pdf_line": 3,
+    "x0": 221.9455108642578,
+    "y0": 329.78192138671875,
+    "x1": 239.00869750976562,
+    "y1": 347.7182312011719,
+    "n_glyphs": 3,
+    "colors": {
+     "idgham": 1
+    }
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 3,
+    "position": 15,
+    "char_type": "word",
+    "text": "هَلْ"
+   }
+  },
+  {
+   "index": 37,
+   "box": {
+    "pdf_line": 3,
+    "x0": 196.04171752929688,
+    "y0": 329.78192138671875,
+    "x1": 217.27865600585938,
+    "y1": 347.7182312011719,
+    "n_glyphs": 6,
+    "colors": {
+     "idgham": 2,
+     "imalah": 4
+    }
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 3,
+    "position": 16,
+    "char_type": "word",
+    "text": "تَرَىٰ"
+   }
+  },
+  {
+   "index": 38,
+   "box": {
+    "pdf_line": 3,
+    "x0": 177.07577514648438,
+    "y0": 329.78192138671875,
+    "x1": 191.4261474609375,
+    "y1": 347.7182312011719,
+    "n_glyphs": 3,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 3,
+    "position": 17,
+    "char_type": "word",
+    "text": "مِن"
+   }
+  },
+  {
+   "index": 39,
+   "box": {
+    "pdf_line": 3,
+    "x0": 147.5597381591797,
+    "y0": 329.78192138671875,
+    "x1": 172.41810607910156,
+    "y1": 347.7182312011719,
+    "n_glyphs": 7,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 3,
+    "position": 18,
+    "char_type": "word",
+    "text": "فُطُورٍ"
+   }
+  },
+  {
+   "index": 40,
+   "box": {
+    "pdf_line": 3,
+    "x0": 127.3011474609375,
+    "y0": 329.78192138671875,
+    "x1": 142.9309844970703,
+    "y1": 347.7182312011719,
+    "n_glyphs": 3,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 3,
+    "position": 19,
+    "char_type": "end",
+    "text": "٣"
+   }
+  },
+  {
+   "index": 41,
+   "box": {
+    "pdf_line": 3,
+    "x0": 110.70872497558594,
+    "y0": 329.78192138671875,
+    "x1": 122.6816177368164,
+    "y1": 347.7182312011719,
+    "n_glyphs": 4,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 4,
+    "position": 1,
+    "char_type": "word",
+    "text": "ثُمَّ"
+   }
+  },
+  {
+   "index": 42,
+   "box": {
+    "pdf_line": 4,
+    "x0": 472.86474609375,
+    "y0": 363.1363830566406,
+    "x1": 500.1085205078125,
+    "y1": 381.07269287109375,
+    "n_glyphs": 8,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 4,
+    "position": 2,
+    "char_type": "word",
+    "text": "ٱرْجِعِ"
+   }
+  },
+  {
+   "index": 43,
+   "box": {
+    "pdf_line": 4,
+    "x0": 440.1875,
+    "y0": 363.1363830566406,
+    "x1": 468.3912353515625,
+    "y1": 381.07269287109375,
+    "n_glyphs": 10,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 4,
+    "position": 3,
+    "char_type": "word",
+    "text": "ٱلْبَصَرَ"
+   }
+  },
+  {
+   "index": 44,
+   "box": {
+    "pdf_line": 4,
+    "x0": 409.6549987792969,
+    "y0": 363.1363830566406,
+    "x1": 435.65478515625,
+    "y1": 381.07269287109375,
+    "n_glyphs": 10,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 4,
+    "position": 4,
+    "char_type": "word",
+    "text": "كَرَّتَيْنِ"
+   }
+  },
+  {
+   "index": 45,
+   "box": {
+    "pdf_line": 4,
+    "x0": 374.1557922363281,
+    "y0": 363.1363830566406,
+    "x1": 405.11041259765625,
+    "y1": 381.07269287109375,
+    "n_glyphs": 7,
+    "colors": {
+     "sakt": 1
+    }
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 4,
+    "position": 5,
+    "char_type": "word",
+    "text": "يَنقَلِبْ"
+   }
+  },
+  {
+   "index": 46,
+   "box": {
+    "pdf_line": 4,
+    "x0": 345.7114562988281,
+    "y0": 363.1363830566406,
+    "x1": 369.6335754394531,
+    "y1": 381.07269287109375,
+    "n_glyphs": 8,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 4,
+    "position": 6,
+    "char_type": "word",
+    "text": "إِلَيْكَ"
+   }
+  },
+  {
+   "index": 47,
+   "box": {
+    "pdf_line": 4,
+    "x0": 313.0894470214844,
+    "y0": 363.1363830566406,
+    "x1": 341.23663330078125,
+    "y1": 381.07269287109375,
+    "n_glyphs": 10,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 4,
+    "position": 7,
+    "char_type": "word",
+    "text": "ٱلْبَصَرُ"
+   }
+  },
+  {
+   "index": 48,
+   "box": {
+    "pdf_line": 4,
+    "x0": 278.0965270996094,
+    "y0": 363.13629150390625,
+    "x1": 308.6184997558594,
+    "y1": 381.07269287109375,
+    "n_glyphs": 8,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 4,
+    "position": 8,
+    "char_type": "word",
+    "text": "خَاسِئًا"
+   }
+  },
+  {
+   "index": 49,
+   "box": {
+    "pdf_line": 4,
+    "x0": 254.57150268554688,
+    "y0": 363.13629150390625,
+    "x1": 273.59930419921875,
+    "y1": 381.0726013183594,
+    "n_glyphs": 6,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 4,
+    "position": 9,
+    "char_type": "word",
+    "text": "وَهُوَ"
+   }
+  },
+  {
+   "index": 50,
+   "box": {
+    "pdf_line": 4,
+    "x0": 222.34532165527344,
+    "y0": 363.13629150390625,
+    "x1": 250.12559509277344,
+    "y1": 381.0726013183594,
+    "n_glyphs": 7,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 4,
+    "position": 10,
+    "char_type": "word",
+    "text": "حَسِيرٌ"
+   }
+  },
+  {
+   "index": 51,
+   "box": {
+    "pdf_line": 4,
+    "x0": 202.47991943359375,
+    "y0": 363.13629150390625,
+    "x1": 217.82835388183594,
+    "y1": 381.0726013183594,
+    "n_glyphs": 3,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 4,
+    "position": 11,
+    "char_type": "end",
+    "text": "٤"
+   }
+  },
+  {
+   "index": 52,
+   "box": {
+    "pdf_line": 4,
+    "x0": 173.35836791992188,
+    "y0": 363.13629150390625,
+    "x1": 198.02870178222656,
+    "y1": 381.0726013183594,
+    "n_glyphs": 7,
+    "colors": {
+     "idgham": 3
+    }
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 5,
+    "position": 1,
+    "char_type": "word",
+    "text": "وَلَقَدْ"
+   }
+  },
+  {
+   "index": 53,
+   "box": {
+    "pdf_line": 4,
+    "x0": 149.99249267578125,
+    "y0": 363.13629150390625,
+    "x1": 168.84666442871094,
+    "y1": 381.0726013183594,
+    "n_glyphs": 7,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 5,
+    "position": 2,
+    "char_type": "word",
+    "text": "زَيَّنَّا"
+   }
+  },
+  {
+   "index": 54,
+   "box": {
+    "pdf_line": 4,
+    "x0": 110.71272277832031,
+    "y0": 363.13629150390625,
+    "x1": 145.52024841308594,
+    "y1": 381.0726013183594,
+    "n_glyphs": 11,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 5,
+    "position": 3,
+    "char_type": "word",
+    "text": "ٱلسَّمَآءَ"
+   }
+  },
+  {
+   "index": 55,
+   "box": {
+    "pdf_line": 5,
+    "x0": 470.725341796875,
+    "y0": 396.54730224609375,
+    "x1": 500.0573425292969,
+    "y1": 414.4836120605469,
+    "n_glyphs": 10,
+    "colors": {
+     "imalah": 3
+    }
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 5,
+    "position": 4,
+    "char_type": "word",
+    "text": "ٱلدُّنْيَا"
+   }
+  },
+  {
+   "index": 56,
+   "box": {
+    "pdf_line": 5,
+    "x0": 418.6889953613281,
+    "y0": 396.54730224609375,
+    "x1": 464.4411315917969,
+    "y1": 414.4836120605469,
+    "n_glyphs": 12,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 5,
+    "position": 5,
+    "char_type": "word",
+    "text": "بِمَصَـٰبِيحَ"
+   }
+  },
+  {
+   "index": 57,
+   "box": {
+    "pdf_line": 5,
+    "x0": 369.416748046875,
+    "y0": 396.54730224609375,
+    "x1": 412.4297790527344,
+    "y1": 414.4836120605469,
+    "n_glyphs": 13,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 5,
+    "position": 6,
+    "char_type": "word",
+    "text": "وَجَعَلْنَـٰهَا"
+   }
+  },
+  {
+   "index": 58,
+   "box": {
+    "pdf_line": 5,
+    "x0": 331.09564208984375,
+    "y0": 396.54730224609375,
+    "x1": 363.2442932128906,
+    "y1": 414.4836120605469,
+    "n_glyphs": 8,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 5,
+    "position": 7,
+    "char_type": "word",
+    "text": "رُجُومًا"
+   }
+  },
+  {
+   "index": 59,
+   "box": {
+    "pdf_line": 5,
+    "x0": 274.4897155761719,
+    "y0": 396.54730224609375,
+    "x1": 324.8666076660156,
+    "y1": 414.4836120605469,
+    "n_glyphs": 14,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 5,
+    "position": 8,
+    "char_type": "word",
+    "text": "لِّلشَّيَـٰطِينِ ۖ"
+   }
+  },
+  {
+   "index": 60,
+   "box": {
+    "pdf_line": 5,
+    "x0": 229.33987426757812,
+    "y0": 396.54730224609375,
+    "x1": 268.2882995605469,
+    "y1": 414.4836120605469,
+    "n_glyphs": 13,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 5,
+    "position": 9,
+    "char_type": "word",
+    "text": "وَأَعْتَدْنَا"
+   }
+  },
+  {
+   "index": 61,
+   "box": {
+    "pdf_line": 5,
+    "x0": 207.6111602783203,
+    "y0": 396.54730224609375,
+    "x1": 223.06216430664062,
+    "y1": 414.4836120605469,
+    "n_glyphs": 6,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 5,
+    "position": 10,
+    "char_type": "word",
+    "text": "لَهُمْ"
+   }
+  },
+  {
+   "index": 62,
+   "box": {
+    "pdf_line": 5,
+    "x0": 169.3465576171875,
+    "y0": 396.54730224609375,
+    "x1": 201.40313720703125,
+    "y1": 414.4836120605469,
+    "n_glyphs": 7,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 5,
+    "position": 11,
+    "char_type": "word",
+    "text": "عَذَابَ"
+   }
+  },
+  {
+   "index": 63,
+   "box": {
+    "pdf_line": 5,
+    "x0": 132.21282958984375,
+    "y0": 396.54730224609375,
+    "x1": 163.0701446533203,
+    "y1": 414.4836120605469,
+    "n_glyphs": 10,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 5,
+    "position": 12,
+    "char_type": "word",
+    "text": "ٱلسَّعِيرِ"
+   }
+  },
+  {
+   "index": 64,
+   "box": {
+    "pdf_line": 5,
+    "x0": 110.70895385742188,
+    "y0": 396.54730224609375,
+    "x1": 126.05740356445312,
+    "y1": 414.4836120605469,
+    "n_glyphs": 3,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 5,
+    "position": 13,
+    "char_type": "end",
+    "text": "٥"
+   }
+  },
+  {
+   "index": 65,
+   "box": {
+    "pdf_line": 6,
+    "x0": 468.63336181640625,
+    "y0": 429.95831298828125,
+    "x1": 500.0758972167969,
+    "y1": 447.8946228027344,
+    "n_glyphs": 11,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 6,
+    "position": 1,
+    "char_type": "word",
+    "text": "وَلِلَّذِينَ"
+   }
+  },
+  {
+   "index": 66,
+   "box": {
+    "pdf_line": 6,
+    "x0": 439.17388916015625,
+    "y0": 429.95831298828125,
+    "x1": 465.17236328125,
+    "y1": 447.8946228027344,
+    "n_glyphs": 9,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 6,
+    "position": 2,
+    "char_type": "word",
+    "text": "كَفَرُوا۟"
+   }
+  },
+  {
+   "index": 67,
+   "box": {
+    "pdf_line": 6,
+    "x0": 412.36407470703125,
+    "y0": 429.95831298828125,
+    "x1": 435.7132263183594,
+    "y1": 447.8946838378906,
+    "n_glyphs": 11,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 6,
+    "position": 3,
+    "char_type": "word",
+    "text": "بِرَبِّهِمْ"
+   }
+  },
+  {
+   "index": 68,
+   "box": {
+    "pdf_line": 6,
+    "x0": 376.8639221191406,
+    "y0": 429.9583740234375,
+    "x1": 408.9205322265625,
+    "y1": 447.8946838378906,
+    "n_glyphs": 7,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 6,
+    "position": 4,
+    "char_type": "word",
+    "text": "عَذَابُ"
+   }
+  },
+  {
+   "index": 69,
+   "box": {
+    "pdf_line": 6,
+    "x0": 341.3647766113281,
+    "y0": 429.9583740234375,
+    "x1": 373.43450927734375,
+    "y1": 447.8946838378906,
+    "n_glyphs": 9,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 6,
+    "position": 5,
+    "char_type": "word",
+    "text": "جَهَنَّمَ ۖ"
+   }
+  },
+  {
+   "index": 70,
+   "box": {
+    "pdf_line": 6,
+    "x0": 309.4778137207031,
+    "y0": 429.9583740234375,
+    "x1": 337.9300537109375,
+    "y1": 447.8946838378906,
+    "n_glyphs": 8,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 6,
+    "position": 6,
+    "char_type": "word",
+    "text": "وَبِئْسَ"
+   }
+  },
+  {
+   "index": 71,
+   "box": {
+    "pdf_line": 6,
+    "x0": 270.0284118652344,
+    "y0": 429.9583740234375,
+    "x1": 306.0760192871094,
+    "y1": 447.8946838378906,
+    "n_glyphs": 11,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 6,
+    "position": 7,
+    "char_type": "word",
+    "text": "ٱلْمَصِيرُ"
+   }
+  },
+  {
+   "index": 72,
+   "box": {
+    "pdf_line": 6,
+    "x0": 251.2334442138672,
+    "y0": 429.9583740234375,
+    "x1": 266.5819091796875,
+    "y1": 447.8946838378906,
+    "n_glyphs": 3,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 6,
+    "position": 8,
+    "char_type": "end",
+    "text": "٦"
+   }
+  },
+  {
+   "index": 73,
+   "box": {
+    "pdf_line": 6,
+    "x0": 234.7620086669922,
+    "y0": 429.9583740234375,
+    "x1": 247.84869384765625,
+    "y1": 447.8946838378906,
+    "n_glyphs": 6,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 7,
+    "position": 1,
+    "char_type": "word",
+    "text": "إِذَآ"
+   }
+  },
+  {
+   "index": 74,
+   "box": {
+    "pdf_line": 6,
+    "x0": 207.72865295410156,
+    "y0": 429.9583740234375,
+    "x1": 231.30886840820312,
+    "y1": 447.8946838378906,
+    "n_glyphs": 9,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 7,
+    "position": 2,
+    "char_type": "word",
+    "text": "أُلْقُوا۟"
+   }
+  },
+  {
+   "index": 75,
+   "box": {
+    "pdf_line": 6,
+    "x0": 187.86325073242188,
+    "y0": 429.9583740234375,
+    "x1": 204.31100463867188,
+    "y1": 447.8946838378906,
+    "n_glyphs": 6,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 7,
+    "position": 3,
+    "char_type": "word",
+    "text": "فِيهَا"
+   }
+  },
+  {
+   "index": 76,
+   "box": {
+    "pdf_line": 6,
+    "x0": 157.95138549804688,
+    "y0": 429.9583740234375,
+    "x1": 184.3916778564453,
+    "y1": 447.8946838378906,
+    "n_glyphs": 9,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 7,
+    "position": 4,
+    "char_type": "word",
+    "text": "سَمِعُوا۟"
+   }
+  },
+  {
+   "index": 77,
+   "box": {
+    "pdf_line": 6,
+    "x0": 142.37542724609375,
+    "y0": 429.9583740234375,
+    "x1": 154.4969024658203,
+    "y1": 447.8946838378906,
+    "n_glyphs": 5,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 7,
+    "position": 5,
+    "char_type": "word",
+    "text": "لَهَا"
+   }
+  },
+  {
+   "index": 78,
+   "box": {
+    "pdf_line": 6,
+    "x0": 110.71464538574219,
+    "y0": 429.9583740234375,
+    "x1": 138.8749542236328,
+    "y1": 447.8946838378906,
+    "n_glyphs": 8,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 7,
+    "position": 6,
+    "char_type": "word",
+    "text": "شَهِيقًا"
+   }
+  },
+  {
+   "index": 79,
+   "box": {
+    "pdf_line": 7,
+    "x0": 477.55596923828125,
+    "y0": 463.369384765625,
+    "x1": 500.08160400390625,
+    "y1": 481.3056945800781,
+    "n_glyphs": 6,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 7,
+    "position": 7,
+    "char_type": "word",
+    "text": "وَهِىَ"
+   }
+  },
+  {
+   "index": 80,
+   "box": {
+    "pdf_line": 7,
+    "x0": 450.9171142578125,
+    "y0": 463.369384765625,
+    "x1": 473.3388366699219,
+    "y1": 481.3056945800781,
+    "n_glyphs": 7,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 7,
+    "position": 8,
+    "char_type": "word",
+    "text": "تَفُورُ"
+   }
+  },
+  {
+   "index": 81,
+   "box": {
+    "pdf_line": 7,
+    "x0": 430.7124328613281,
+    "y0": 463.369384765625,
+    "x1": 446.73150634765625,
+    "y1": 481.3056945800781,
+    "n_glyphs": 3,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 7,
+    "position": 9,
+    "char_type": "end",
+    "text": "٧"
+   }
+  },
+  {
+   "index": 82,
+   "box": {
+    "pdf_line": 7,
+    "x0": 404.80731201171875,
+    "y0": 463.369384765625,
+    "x1": 426.4952697753906,
+    "y1": 481.3056945800781,
+    "n_glyphs": 7,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 8,
+    "position": 1,
+    "char_type": "word",
+    "text": "تَكَادُ"
+   }
+  },
+  {
+   "index": 83,
+   "box": {
+    "pdf_line": 7,
+    "x0": 379.9752197265625,
+    "y0": 463.369384765625,
+    "x1": 400.5901794433594,
+    "y1": 481.3056945800781,
+    "n_glyphs": 8,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 8,
+    "position": 2,
+    "char_type": "word",
+    "text": "تَمَيَّزُ"
+   }
+  },
+  {
+   "index": 84,
+   "box": {
+    "pdf_line": 7,
+    "x0": 361.4064025878906,
+    "y0": 463.369384765625,
+    "x1": 375.7568054199219,
+    "y1": 481.3056945800781,
+    "n_glyphs": 4,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 8,
+    "position": 3,
+    "char_type": "word",
+    "text": "مِنَ"
+   }
+  },
+  {
+   "index": 85,
+   "box": {
+    "pdf_line": 7,
+    "x0": 323.5968017578125,
+    "y0": 463.369384765625,
+    "x1": 357.2169189453125,
+    "y1": 481.3056945800781,
+    "n_glyphs": 11,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 8,
+    "position": 4,
+    "char_type": "word",
+    "text": "ٱلْغَيْظِ ۖ"
+   }
+  },
+  {
+   "index": 86,
+   "box": {
+    "pdf_line": 7,
+    "x0": 297.97442626953125,
+    "y0": 463.369384765625,
+    "x1": 319.3454895019531,
+    "y1": 481.3056945800781,
+    "n_glyphs": 7,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 8,
+    "position": 5,
+    "char_type": "word",
+    "text": "كُلَّمَآ"
+   }
+  },
+  {
+   "index": 87,
+   "box": {
+    "pdf_line": 7,
+    "x0": 273.47900390625,
+    "y0": 463.369384765625,
+    "x1": 293.784912109375,
+    "y1": 481.3056945800781,
+    "n_glyphs": 8,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 8,
+    "position": 6,
+    "char_type": "word",
+    "text": "أُلْقِىَ"
+   }
+  },
+  {
+   "index": 88,
+   "box": {
+    "pdf_line": 7,
+    "x0": 252.82196044921875,
+    "y0": 463.369384765625,
+    "x1": 269.2697448730469,
+    "y1": 481.3056945800781,
+    "n_glyphs": 6,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 8,
+    "position": 7,
+    "char_type": "word",
+    "text": "فِيهَا"
+   }
+  },
+  {
+   "index": 89,
+   "box": {
+    "pdf_line": 7,
+    "x0": 228.27130126953125,
+    "y0": 463.369384765625,
+    "x1": 248.61402893066406,
+    "y1": 481.3056945800781,
+    "n_glyphs": 6,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 8,
+    "position": 8,
+    "char_type": "word",
+    "text": "فَوْجٌ"
+   }
+  },
+  {
+   "index": 90,
+   "box": {
+    "pdf_line": 7,
+    "x0": 195.42440795898438,
+    "y0": 463.369384765625,
+    "x1": 224.01995849609375,
+    "y1": 481.3056945800781,
+    "n_glyphs": 10,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 8,
+    "position": 9,
+    "char_type": "word",
+    "text": "سَأَلَهُمْ"
+   }
+  },
+  {
+   "index": 91,
+   "box": {
+    "pdf_line": 7,
+    "x0": 160.88381958007812,
+    "y0": 463.369384765625,
+    "x1": 191.1573028564453,
+    "y1": 481.3056945800781,
+    "n_glyphs": 12,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 8,
+    "position": 10,
+    "char_type": "word",
+    "text": "خَزَنَتُهَآ"
+   }
+  },
+  {
+   "index": 92,
+   "box": {
+    "pdf_line": 7,
+    "x0": 140.560302734375,
+    "y0": 463.36846923828125,
+    "x1": 156.691162109375,
+    "y1": 481.3047790527344,
+    "n_glyphs": 6,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 8,
+    "position": 11,
+    "char_type": "word",
+    "text": "أَلَمْ"
+   }
+  },
+  {
+   "index": 93,
+   "box": {
+    "pdf_line": 7,
+    "x0": 110.70499420166016,
+    "y0": 463.36846923828125,
+    "x1": 136.30238342285156,
+    "y1": 481.3047790527344,
+    "n_glyphs": 10,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 8,
+    "position": 12,
+    "char_type": "word",
+    "text": "يَأْتِكُمْ"
+   }
+  },
+  {
+   "index": 94,
+   "box": {
+    "pdf_line": 8,
+    "x0": 478.2274169921875,
+    "y0": 496.7229309082031,
+    "x1": 500.08502197265625,
+    "y1": 514.6592407226562,
+    "n_glyphs": 7,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 8,
+    "position": 13,
+    "char_type": "word",
+    "text": "نَذِيرٌ"
+   }
+  },
+  {
+   "index": 95,
+   "box": {
+    "pdf_line": 8,
+    "x0": 458.6434326171875,
+    "y0": 496.7229309082031,
+    "x1": 474.6625061035156,
+    "y1": 514.6592407226562,
+    "n_glyphs": 3,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 8,
+    "position": 14,
+    "char_type": "end",
+    "text": "٨"
+   }
+  },
+  {
+   "index": 96,
+   "box": {
+    "pdf_line": 8,
+    "x0": 432.6265563964844,
+    "y0": 496.7229309082031,
+    "x1": 455.0877685546875,
+    "y1": 514.6592407226562,
+    "n_glyphs": 8,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 9,
+    "position": 1,
+    "char_type": "word",
+    "text": "قَالُوا۟"
+   }
+  },
+  {
+   "index": 97,
+   "box": {
+    "pdf_line": 8,
+    "x0": 414.4535827636719,
+    "y0": 496.7229309082031,
+    "x1": 429.1103210449219,
+    "y1": 514.6592407226562,
+    "n_glyphs": 6,
+    "colors": {
+     "imalah": 4
+    }
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 9,
+    "position": 2,
+    "char_type": "word",
+    "text": "بَلَىٰ"
+   }
+  },
+  {
+   "index": 98,
+   "box": {
+    "pdf_line": 8,
+    "x0": 397.5771179199219,
+    "y0": 496.7229309082031,
+    "x1": 410.8952331542969,
+    "y1": 514.6592407226562,
+    "n_glyphs": 3,
+    "colors": {
+     "idgham": 1
+    }
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 9,
+    "position": 3,
+    "char_type": "word",
+    "text": "قَدْ"
+   }
+  },
+  {
+   "index": 99,
+   "box": {
+    "pdf_line": 8,
+    "x0": 366.9315185546875,
+    "y0": 496.7229309082031,
+    "x1": 393.95831298828125,
+    "y1": 514.6592407226562,
+    "n_glyphs": 10,
+    "colors": {
+     "imalah": 4,
+     "idgham": 1
+    }
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 9,
+    "position": 4,
+    "char_type": "word",
+    "text": "جَآءَنَا"
+   }
+  },
+  {
+   "index": 100,
+   "box": {
+    "pdf_line": 8,
+    "x0": 341.4787902832031,
+    "y0": 496.7229309082031,
+    "x1": 363.3929443359375,
+    "y1": 514.6592407226562,
+    "n_glyphs": 7,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 9,
+    "position": 5,
+    "char_type": "word",
+    "text": "نَذِيرٌ"
+   }
+  },
+  {
+   "index": 101,
+   "box": {
+    "pdf_line": 8,
+    "x0": 303.1011047363281,
+    "y0": 496.7229309082031,
+    "x1": 337.94677734375,
+    "y1": 514.6592407226562,
+    "n_glyphs": 11,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 9,
+    "position": 6,
+    "char_type": "word",
+    "text": "فَكَذَّبْنَا"
+   }
+  },
+  {
+   "index": 102,
+   "box": {
+    "pdf_line": 8,
+    "x0": 276.85675048828125,
+    "y0": 496.7229309082031,
+    "x1": 299.552001953125,
+    "y1": 514.6592407226562,
+    "n_glyphs": 8,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 9,
+    "position": 7,
+    "char_type": "word",
+    "text": "وَقُلْنَا"
+   }
+  },
+  {
+   "index": 103,
+   "box": {
+    "pdf_line": 8,
+    "x0": 263.02972412109375,
+    "y0": 496.7229309082031,
+    "x1": 273.31683349609375,
+    "y1": 514.6592407226562,
+    "n_glyphs": 3,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 9,
+    "position": 8,
+    "char_type": "word",
+    "text": "مَا"
+   }
+  },
+  {
+   "index": 104,
+   "box": {
+    "pdf_line": 8,
+    "x0": 241.41409301757812,
+    "y0": 496.7229309082031,
+    "x1": 259.48980712890625,
+    "y1": 514.6592407226562,
+    "n_glyphs": 6,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 9,
+    "position": 9,
+    "char_type": "word",
+    "text": "نَزَّلَ"
+   }
+  },
+  {
+   "index": 105,
+   "box": {
+    "pdf_line": 8,
+    "x0": 223.6368865966797,
+    "y0": 496.7229309082031,
+    "x1": 237.84524536132812,
+    "y1": 514.6592407226562,
+    "n_glyphs": 4,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 9,
+    "position": 10,
+    "char_type": "word",
+    "text": "ٱللَّهُ"
+   }
+  },
+  {
+   "index": 106,
+   "box": {
+    "pdf_line": 8,
+    "x0": 205.74789428710938,
+    "y0": 496.7229309082031,
+    "x1": 220.0982666015625,
+    "y1": 514.6592407226562,
+    "n_glyphs": 3,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 9,
+    "position": 11,
+    "char_type": "word",
+    "text": "مِن"
+   }
+  },
+  {
+   "index": 107,
+   "box": {
+    "pdf_line": 8,
+    "x0": 180.1820526123047,
+    "y0": 496.7229309082031,
+    "x1": 202.17115783691406,
+    "y1": 514.6592407226562,
+    "n_glyphs": 5,
+    "colors": {
+     "sakt": 3
+    }
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 9,
+    "position": 12,
+    "char_type": "word",
+    "text": "شَىْءٍ"
+   }
+  },
+  {
+   "index": 108,
+   "box": {
+    "pdf_line": 8,
+    "x0": 164.9427490234375,
+    "y0": 496.7229309082031,
+    "x1": 176.61976623535156,
+    "y1": 514.6592407226562,
+    "n_glyphs": 4,
+    "colors": {
+     "sakt": 2
+    }
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 9,
+    "position": 13,
+    "char_type": "word",
+    "text": "إِنْ"
+   }
+  },
+  {
+   "index": 109,
+   "box": {
+    "pdf_line": 8,
+    "x0": 140.67478942871094,
+    "y0": 496.7229309082031,
+    "x1": 161.37783813476562,
+    "y1": 514.6592407226562,
+    "n_glyphs": 7,
+    "colors": {
+     "sakt": 2
+    }
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 9,
+    "position": 14,
+    "char_type": "word",
+    "text": "أَنتُمْ"
+   }
+  },
+  {
+   "index": 110,
+   "box": {
+    "pdf_line": 8,
+    "x0": 123.97059631347656,
+    "y0": 496.7229309082031,
+    "x1": 137.11383056640625,
+    "y1": 514.6592407226562,
+    "n_glyphs": 4,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 9,
+    "position": 15,
+    "char_type": "word",
+    "text": "إِلَّا"
+   }
+  },
+  {
+   "index": 111,
+   "box": {
+    "pdf_line": 8,
+    "x0": 110.70771789550781,
+    "y0": 496.7229309082031,
+    "x1": 120.3728256225586,
+    "y1": 514.6592407226562,
+    "n_glyphs": 3,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 9,
+    "position": 16,
+    "char_type": "word",
+    "text": "فِى"
+   }
+  },
+  {
+   "index": 112,
+   "box": {
+    "pdf_line": 9,
+    "x0": 472.4705505371094,
+    "y0": 530.1351928710938,
+    "x1": 500.1219482421875,
+    "y1": 548.071533203125,
+    "n_glyphs": 6,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 9,
+    "position": 17,
+    "char_type": "word",
+    "text": "ضَلَـٰلٍ"
+   }
+  },
+  {
+   "index": 113,
+   "box": {
+    "pdf_line": 9,
+    "x0": 450.515625,
+    "y0": 530.1351928710938,
+    "x1": 469.12127685546875,
+    "y1": 548.071533203125,
+    "n_glyphs": 7,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 9,
+    "position": 18,
+    "char_type": "word",
+    "text": "كَبِيرٍ"
+   }
+  },
+  {
+   "index": 114,
+   "box": {
+    "pdf_line": 9,
+    "x0": 431.8902587890625,
+    "y0": 530.1351928710938,
+    "x1": 447.23870849609375,
+    "y1": 548.071533203125,
+    "n_glyphs": 3,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 9,
+    "position": 19,
+    "char_type": "end",
+    "text": "٩"
+   }
+  },
+  {
+   "index": 115,
+   "box": {
+    "pdf_line": 9,
+    "x0": 400.737060546875,
+    "y0": 530.1351928710938,
+    "x1": 428.5660400390625,
+    "y1": 548.071533203125,
+    "n_glyphs": 10,
+    "colors": {
+     "idgham": 2
+    }
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 10,
+    "position": 1,
+    "char_type": "word",
+    "text": "وَقَالُوا۟"
+   }
+  },
+  {
+   "index": 116,
+   "box": {
+    "pdf_line": 9,
+    "x0": 387.4150390625,
+    "y0": 530.1351928710938,
+    "x1": 397.4404602050781,
+    "y1": 548.071533203125,
+    "n_glyphs": 4,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 10,
+    "position": 2,
+    "char_type": "word",
+    "text": "لَوْ"
+   }
+  },
+  {
+   "index": 117,
+   "box": {
+    "pdf_line": 9,
+    "x0": 369.0171813964844,
+    "y0": 530.1351928710938,
+    "x1": 384.0684509277344,
+    "y1": 548.071533203125,
+    "n_glyphs": 5,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 10,
+    "position": 3,
+    "char_type": "word",
+    "text": "كُنَّا"
+   }
+  },
+  {
+   "index": 118,
+   "box": {
+    "pdf_line": 9,
+    "x0": 337.52606201171875,
+    "y0": 530.1351928710938,
+    "x1": 365.7087097167969,
+    "y1": 548.071533203125,
+    "n_glyphs": 8,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 10,
+    "position": 4,
+    "char_type": "word",
+    "text": "نَسْمَعُ"
+   }
+  },
+  {
+   "index": 119,
+   "box": {
+    "pdf_line": 9,
+    "x0": 325.5058288574219,
+    "y0": 530.1336669921875,
+    "x1": 334.2477111816406,
+    "y1": 548.071533203125,
+    "n_glyphs": 4,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 10,
+    "position": 5,
+    "char_type": "word",
+    "text": "أَوْ"
+   }
+  },
+  {
+   "index": 120,
+   "box": {
+    "pdf_line": 9,
+    "x0": 295.93707275390625,
+    "y0": 530.1336669921875,
+    "x1": 322.1406555175781,
+    "y1": 548.0700073242188,
+    "n_glyphs": 8,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 10,
+    "position": 6,
+    "char_type": "word",
+    "text": "نَعْقِلُ"
+   }
+  },
+  {
+   "index": 121,
+   "box": {
+    "pdf_line": 9,
+    "x0": 282.3362121582031,
+    "y0": 530.1336669921875,
+    "x1": 292.62200927734375,
+    "y1": 548.0700073242188,
+    "n_glyphs": 3,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 10,
+    "position": 7,
+    "char_type": "word",
+    "text": "مَا"
+   }
+  },
+  {
+   "index": 122,
+   "box": {
+    "pdf_line": 9,
+    "x0": 263.9383544921875,
+    "y0": 530.1336669921875,
+    "x1": 278.9883117675781,
+    "y1": 548.0700073242188,
+    "n_glyphs": 5,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 10,
+    "position": 8,
+    "char_type": "word",
+    "text": "كُنَّا"
+   }
+  },
+  {
+   "index": 123,
+   "box": {
+    "pdf_line": 9,
+    "x0": 250.9582061767578,
+    "y0": 530.1336669921875,
+    "x1": 260.67852783203125,
+    "y1": 548.0700073242188,
+    "n_glyphs": 4,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 10,
+    "position": 9,
+    "char_type": "word",
+    "text": "فِىٓ"
+   }
+  },
+  {
+   "index": 124,
+   "box": {
+    "pdf_line": 9,
+    "x0": 213.76531982421875,
+    "y0": 530.1336669921875,
+    "x1": 247.6720733642578,
+    "y1": 548.0700073242188,
+    "n_glyphs": 8,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 10,
+    "position": 10,
+    "char_type": "word",
+    "text": "أَصْحَـٰبِ"
+   }
+  },
+  {
+   "index": 125,
+   "box": {
+    "pdf_line": 9,
+    "x0": 179.5074462890625,
+    "y0": 530.1336669921875,
+    "x1": 210.3634490966797,
+    "y1": 548.0700073242188,
+    "n_glyphs": 10,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 10,
+    "position": 11,
+    "char_type": "word",
+    "text": "ٱلسَّعِيرِ"
+   }
+  },
+  {
+   "index": 126,
+   "box": {
+    "pdf_line": 9,
+    "x0": 160.6006622314453,
+    "y0": 530.1336669921875,
+    "x1": 176.20814514160156,
+    "y1": 548.0700073242188,
+    "n_glyphs": 4,
+    "colors": {}
+   },
+   "token": {
+    "surah": 67,
+    "ayah": 10,
+    "position": 12,
+    "char_type": "end",
+    "text": "١٠"
+   }
+  }
+ ]
+}
