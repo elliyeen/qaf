@@ -1,0 +1,1581 @@
+{
+ "pages": {
+  "1": {
+   "counts": {
+    "words": 29,
+    "agree": 29,
+    "a": 0,
+    "b": 0
+   },
+   "colored_or_diff": [
+    {
+     "word": "1:4:1",
+     "text": "مَـٰلِكِ",
+     "classes": [
+      "hafs_diff"
+     ],
+     "verdict": "agree",
+     "citations": {
+      "hafs_diff": "al-Shāṭibiyyah, farsh Umm al-Qurʾān: مالك بالألف لعاصم والكسائي — Ḥamzah (Khalaf) reads مَلِكِ without alif [VERIFY line]"
+     }
+    },
+    {
+     "word": "1:6:2",
+     "text": "ٱلصِّرَٰطَ",
+     "classes": [
+      "ishmam"
+     ],
+     "verdict": "agree",
+     "citations": {
+      "ishmam": "al-Shāṭibiyyah, farsh Umm al-Qurʾān: الصراط — Khalaf ʿan Ḥamzah with ishmām of ṣād toward zāy [VERIFY line]"
+     }
+    },
+    {
+     "word": "1:7:1",
+     "text": "صِرَٰطَ",
+     "classes": [
+      "ishmam"
+     ],
+     "verdict": "agree",
+     "citations": {
+      "ishmam": "same rule as 1:6 (صراط wherever it occurs) [VERIFY]"
+     }
+    },
+    {
+     "word": "1:7:4",
+     "text": "عَلَيْهِمْ",
+     "classes": [
+      "hafs_diff"
+     ],
+     "verdict": "agree",
+     "citations": {
+      "hafs_diff": "al-Shāṭibiyyah, usul: عليهم/إليهم/لديهم بضم الهاء لحمزة وصلاً ووقفاً [VERIFY line]"
+     }
+    },
+    {
+     "word": "1:7:7",
+     "text": "عَلَيْهِمْ",
+     "classes": [
+      "hafs_diff"
+     ],
+     "verdict": "agree",
+     "citations": {
+      "hafs_diff": "al-Shāṭibiyyah, usul: عليهم/إليهم/لديهم بضم الهاء لحمزة وصلاً ووقفاً [VERIFY line]"
+     }
+    }
+   ],
+   "agreement_pct": 100.0
+  },
+  "562": {
+   "counts": {
+    "words": 117,
+    "agree": 102,
+    "a": 15,
+    "b": 0
+   },
+   "colored_or_diff": [
+    {
+     "word": "67:1:8",
+     "text": "شَىْءٍ",
+     "classes": [
+      "sakt"
+     ],
+     "verdict": "agree",
+     "citations": {
+      "sakt": "Khalaf ʿan Ḥamzah: sakt on شيء (al-Shāṭibiyyah) [VERIFY]"
+     }
+    },
+    {
+     "word": "67:2:5",
+     "text": "لِيَبْلُوَكُمْ",
+     "classes": [
+      "sakt"
+     ],
+     "verdict": "agree",
+     "citations": {
+      "sakt": "Khalaf ʿan Ḥamzah: sakt on al-mafsul before hamz — bi-khulf per Shāṭibiyyah; PDF decides which way this edition prints [VERIFY]"
+     }
+    },
+    {
+     "word": "67:2:6",
+     "text": "أَيُّكُمْ",
+     "classes": [
+      "sakt"
+     ],
+     "verdict": "agree",
+     "citations": {
+      "sakt": "Khalaf ʿan Ḥamzah: sakt on al-mafsul before hamz — bi-khulf per Shāṭibiyyah; PDF decides which way this edition prints [VERIFY]"
+     }
+    },
+    {
+     "word": "67:2:8",
+     "text": "عَمَلًا ۚ",
+     "classes": [
+      "idgham"
+     ],
+     "verdict": "agree",
+     "citations": {
+      "idgham": "span-derived Hafs idgham layer"
+     }
+    },
+    {
+     "word": "67:2:9",
+     "text": "وَهُوَ",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "67:3:5",
+     "text": "طِبَاقًا ۖ",
+     "pdf": [],
+     "ours": [
+      "idgham"
+     ],
+     "verdict": "diff"
+    },
+    {
+     "word": "67:3:7",
+     "text": "تَرَىٰ",
+     "classes": [
+      "imalah"
+     ],
+     "verdict": "agree",
+     "citations": {
+      "imalah": "Ḥamzah wa-l-Kisāʾī: imālah of alif from yāʾ (al-Shāṭibiyyah, bāb al-imālah) [VERIFY scope]"
+     }
+    },
+    {
+     "word": "67:3:12",
+     "text": "تَفَـٰوُتٍ ۖ",
+     "classes": [
+      "hafs_diff"
+     ],
+     "verdict": "agree",
+     "citations": {
+      "hafs_diff": "al-Shāṭibiyyah, farsh al-Mulk: تفاوت بالقصر وتشديد الواو لحمزة والكسائي [VERIFY line]"
+     }
+    },
+    {
+     "word": "67:3:15",
+     "text": "هَلْ",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "67:3:16",
+     "text": "تَرَىٰ",
+     "pdf": [
+      "idgham",
+      "imalah"
+     ],
+     "ours": [
+      "imalah"
+     ],
+     "verdict": "diff"
+    },
+    {
+     "word": "67:4:5",
+     "text": "يَنقَلِبْ",
+     "classes": [
+      "sakt"
+     ],
+     "verdict": "agree",
+     "citations": {
+      "sakt": "Khalaf ʿan Ḥamzah: sakt on al-mafsul before hamz — bi-khulf per Shāṭibiyyah; PDF decides which way this edition prints [VERIFY]"
+     }
+    },
+    {
+     "word": "67:4:8",
+     "text": "خَاسِئًا",
+     "classes": [
+      "idgham"
+     ],
+     "verdict": "agree",
+     "citations": {
+      "idgham": "span-derived Hafs idgham layer"
+     }
+    },
+    {
+     "word": "67:4:9",
+     "text": "وَهُوَ",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "67:4:10",
+     "text": "حَسِيرٌ",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "67:5:1",
+     "text": "وَلَقَدْ",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "67:5:2",
+     "text": "زَيَّنَّا",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "67:5:4",
+     "text": "ٱلدُّنْيَا",
+     "pdf": [
+      "imalah"
+     ],
+     "ours": [
+      "idgham"
+     ],
+     "verdict": "diff"
+    },
+    {
+     "word": "67:5:7",
+     "text": "رُجُومًا",
+     "pdf": [],
+     "ours": [
+      "idgham"
+     ],
+     "verdict": "diff"
+    },
+    {
+     "word": "67:7:6",
+     "text": "شَهِيقًا",
+     "classes": [
+      "idgham"
+     ],
+     "verdict": "agree",
+     "citations": {
+      "idgham": "span-derived Hafs idgham layer"
+     }
+    },
+    {
+     "word": "67:7:7",
+     "text": "وَهِىَ",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "67:9:2",
+     "text": "بَلَىٰ",
+     "classes": [
+      "imalah"
+     ],
+     "verdict": "agree",
+     "citations": {
+      "imalah": "Ḥamzah wa-l-Kisāʾī: imālah of alif from yāʾ (al-Shāṭibiyyah, bāb al-imālah) [VERIFY scope]"
+     }
+    },
+    {
+     "word": "67:9:3",
+     "text": "قَدْ",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "67:9:4",
+     "text": "جَآءَنَا",
+     "pdf": [
+      "idgham",
+      "imalah"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "67:9:12",
+     "text": "شَىْءٍ",
+     "classes": [
+      "sakt"
+     ],
+     "verdict": "agree",
+     "citations": {
+      "sakt": "Khalaf ʿan Ḥamzah: sakt on al-mafsul before hamz — bi-khulf per Shāṭibiyyah; PDF decides which way this edition prints [VERIFY]"
+     }
+    },
+    {
+     "word": "67:9:13",
+     "text": "إِنْ",
+     "classes": [
+      "sakt"
+     ],
+     "verdict": "agree",
+     "citations": {
+      "sakt": "Khalaf ʿan Ḥamzah: sakt on al-mafsul before hamz — bi-khulf per Shāṭibiyyah; PDF decides which way this edition prints [VERIFY]"
+     }
+    },
+    {
+     "word": "67:9:14",
+     "text": "أَنتُمْ",
+     "classes": [
+      "sakt"
+     ],
+     "verdict": "agree",
+     "citations": {
+      "sakt": "Khalaf ʿan Ḥamzah: sakt on al-mafsul before hamz — bi-khulf per Shāṭibiyyah; PDF decides which way this edition prints [VERIFY]"
+     }
+    },
+    {
+     "word": "67:9:18",
+     "text": "كَبِيرٍ",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "67:10:1",
+     "text": "وَقَالُوا۟",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    }
+   ],
+   "agreement_pct": 87.18
+  },
+  "582": {
+   "counts": {
+    "words": 105,
+    "agree": 68,
+    "a": 37,
+    "b": 0
+   },
+   "colored_or_diff": [
+    {
+     "word": "78:6:3",
+     "text": "ٱلْأَرْضَ",
+     "classes": [
+      "sakt"
+     ],
+     "verdict": "agree",
+     "citations": {
+      "sakt": "Khalaf ʿan Ḥamzah: sakt on أل before hamz (al-Shāṭibiyyah, bāb waqf Ḥamzah wa-Hishām) [VERIFY]"
+     }
+    },
+    {
+     "word": "78:6:4",
+     "text": "مِهَـٰدًا",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:7:1",
+     "text": "وَٱلْجِبَالَ",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:7:2",
+     "text": "أَوْتَادًا",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:8:1",
+     "text": "وَخَلَقْنَـٰكُمْ",
+     "pdf": [
+      "idgham",
+      "sakt"
+     ],
+     "ours": [
+      "sakt"
+     ],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:8:2",
+     "text": "أَزْوَٰجًا",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:9:1",
+     "text": "وَجَعَلْنَا",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:9:3",
+     "text": "سُبَاتًا",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:10:1",
+     "text": "وَجَعَلْنَا",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:10:3",
+     "text": "لِبَاسًا",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:11:1",
+     "text": "وَجَعَلْنَا",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:11:3",
+     "text": "مَعَاشًا",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:12:1",
+     "text": "وَبَنَيْنَا",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:12:4",
+     "text": "شِدَادًا",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:13:1",
+     "text": "وَجَعَلْنَا",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:13:2",
+     "text": "سِرَاجًا",
+     "classes": [
+      "idgham"
+     ],
+     "verdict": "agree",
+     "citations": {
+      "idgham": "span-derived Hafs idgham layer"
+     }
+    },
+    {
+     "word": "78:13:3",
+     "text": "وَهَّاجًا",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:14:1",
+     "text": "وَأَنزَلْنَا",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:15:3",
+     "text": "حَبًّا",
+     "classes": [
+      "idgham"
+     ],
+     "verdict": "agree",
+     "citations": {
+      "idgham": "span-derived Hafs idgham layer"
+     }
+    },
+    {
+     "word": "78:15:4",
+     "text": "وَنَبَاتًا",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:16:1",
+     "text": "وَجَنَّـٰتٍ",
+     "pdf": [
+      "idgham",
+      "sakt"
+     ],
+     "ours": [
+      "sakt"
+     ],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:16:2",
+     "text": "أَلْفَافًا",
+     "pdf": [
+      "sakt"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:17:5",
+     "text": "مِيقَـٰتًا",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:18:1",
+     "text": "يَوْمَ",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:18:6",
+     "text": "أَفْوَاجًا",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:19:1",
+     "text": "وَفُتِحَتِ",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:19:3",
+     "text": "فَكَانَتْ",
+     "classes": [
+      "sakt"
+     ],
+     "verdict": "agree",
+     "citations": {
+      "sakt": "Khalaf ʿan Ḥamzah: sakt on al-mafsul before hamz — bi-khulf per Shāṭibiyyah; PDF decides which way this edition prints [VERIFY]"
+     }
+    },
+    {
+     "word": "78:19:4",
+     "text": "أَبْوَٰبًا",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:20:1",
+     "text": "وَسُيِّرَتِ",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:20:3",
+     "text": "فَكَانَتْ",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:20:4",
+     "text": "سَرَابًا",
+     "pdf": [
+      "idgham",
+      "sakt"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:23:1",
+     "text": "لَّـٰبِثِينَ",
+     "classes": [
+      "hafs_diff"
+     ],
+     "verdict": "agree",
+     "citations": {
+      "hafs_diff": "al-Shāṭibiyyah, farsh ʿAmma: لابثين بغير ألف لحمزة [VERIFY line + whether al-Kisāʾī shares it]"
+     }
+    },
+    {
+     "word": "78:24:4",
+     "text": "بَرْدًا",
+     "classes": [
+      "idgham"
+     ],
+     "verdict": "agree",
+     "citations": {
+      "idgham": "span-derived Hafs idgham layer"
+     }
+    },
+    {
+     "word": "78:24:5",
+     "text": "وَلَا",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:24:6",
+     "text": "شَرَابًا",
+     "pdf": [
+      "sakt"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:25:2",
+     "text": "حَمِيمًا",
+     "classes": [
+      "idgham"
+     ],
+     "verdict": "agree",
+     "citations": {
+      "idgham": "span-derived Hafs idgham layer"
+     }
+    },
+    {
+     "word": "78:25:3",
+     "text": "وَغَسَّاقًا",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:26:1",
+     "text": "جَزَآءً",
+     "classes": [
+      "idgham"
+     ],
+     "verdict": "agree",
+     "citations": {
+      "idgham": "span-derived Hafs idgham layer"
+     }
+    },
+    {
+     "word": "78:26:2",
+     "text": "وِفَاقًا",
+     "pdf": [
+      "idgham",
+      "sakt"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:27:5",
+     "text": "حِسَابًا",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:28:1",
+     "text": "وَكَذَّبُوا۟",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:28:3",
+     "text": "كِذَّابًا",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:29:1",
+     "text": "وَكُلَّ",
+     "pdf": [
+      "idgham"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:29:2",
+     "text": "شَىْءٍ",
+     "classes": [
+      "sakt"
+     ],
+     "verdict": "agree",
+     "citations": {
+      "sakt": "Khalaf ʿan Ḥamzah: sakt on al-mafsul before hamz — bi-khulf per Shāṭibiyyah; PDF decides which way this edition prints [VERIFY]"
+     }
+    },
+    {
+     "word": "78:30:2",
+     "text": "فَلَن",
+     "pdf": [],
+     "ours": [
+      "idgham"
+     ],
+     "verdict": "diff"
+    },
+    {
+     "word": "78:30:3",
+     "text": "نَّزِيدَكُمْ",
+     "classes": [
+      "sakt"
+     ],
+     "verdict": "agree",
+     "citations": {
+      "sakt": "Khalaf ʿan Ḥamzah: sakt on al-mafsul before hamz — bi-khulf per Shāṭibiyyah; PDF decides which way this edition prints [VERIFY]"
+     }
+    },
+    {
+     "word": "78:30:5",
+     "text": "عَذَابًا",
+     "pdf": [
+      "sakt"
+     ],
+     "ours": [],
+     "verdict": "diff"
+    }
+   ],
+   "agreement_pct": 64.76
+  }
+ },
+ "totals": {
+  "words": 251,
+  "agree": 199,
+  "a": 52,
+  "b": 0,
+  "agreement_pct": 79.28
+ },
+ "basmalah_deltas": [
+  {
+   "surah": 67,
+   "ayah": 1,
+   "kind": "basmalah",
+   "citation": "al-Shāṭibiyyah, bāb al-basmalah: Ḥamzah joins consecutive sūrahs (Mulk follows Taḥrīm) without basmalah [VERIFY]",
+   "pdf_evidence": "basmalah IS printed at the surah head (recitation-scope delta, no color mark expected)"
+  },
+  {
+   "surah": 78,
+   "ayah": 1,
+   "kind": "basmalah",
+   "citation": "al-Shāṭibiyyah, bāb al-basmalah: Ḥamzah joins consecutive sūrahs (Nabaʾ follows Mursalāt) without basmalah [VERIFY]",
+   "pdf_evidence": "basmalah IS printed at the surah head (recitation-scope delta, no color mark expected)"
+  }
+ ],
+ "adjudication": [
+  {
+   "id": "ADJ-001",
+   "page": 562,
+   "word": "67:2:9",
+   "text": "وَهُوَ",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/562-67-2-9.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-002",
+   "page": 562,
+   "word": "67:3:5",
+   "text": "طِبَاقًا ۖ",
+   "cls": "idgham",
+   "ours": "yes",
+   "pdf": "no",
+   "bucket": "a",
+   "evidence": "(no PDF mark)",
+   "citation": "span-derived Hafs idgham layer",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-003",
+   "page": 562,
+   "word": "67:3:15",
+   "text": "هَلْ",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/562-67-3-15.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-004",
+   "page": 562,
+   "word": "67:3:16",
+   "text": "تَرَىٰ",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/562-67-3-16.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-005",
+   "page": 562,
+   "word": "67:4:9",
+   "text": "وَهُوَ",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/562-67-4-9.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-006",
+   "page": 562,
+   "word": "67:4:10",
+   "text": "حَسِيرٌ",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/562-67-4-10.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-007",
+   "page": 562,
+   "word": "67:5:1",
+   "text": "وَلَقَدْ",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/562-67-5-1.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-008",
+   "page": 562,
+   "word": "67:5:2",
+   "text": "زَيَّنَّا",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/562-67-5-2.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-009",
+   "page": 562,
+   "word": "67:5:4",
+   "text": "ٱلدُّنْيَا",
+   "cls": "idgham",
+   "ours": "yes",
+   "pdf": "no",
+   "bucket": "a",
+   "evidence": "(no PDF mark)",
+   "citation": "span-derived Hafs idgham layer",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-010",
+   "page": 562,
+   "word": "67:5:4",
+   "text": "ٱلدُّنْيَا",
+   "cls": "imalah",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/562-67-5-4.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-011",
+   "page": 562,
+   "word": "67:5:7",
+   "text": "رُجُومًا",
+   "cls": "idgham",
+   "ours": "yes",
+   "pdf": "no",
+   "bucket": "a",
+   "evidence": "(no PDF mark)",
+   "citation": "span-derived Hafs idgham layer",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-012",
+   "page": 562,
+   "word": "67:7:7",
+   "text": "وَهِىَ",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/562-67-7-7.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-013",
+   "page": 562,
+   "word": "67:9:3",
+   "text": "قَدْ",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/562-67-9-3.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-014",
+   "page": 562,
+   "word": "67:9:4",
+   "text": "جَآءَنَا",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/562-67-9-4.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-015",
+   "page": 562,
+   "word": "67:9:4",
+   "text": "جَآءَنَا",
+   "cls": "imalah",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/562-67-9-4.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-016",
+   "page": 562,
+   "word": "67:9:18",
+   "text": "كَبِيرٍ",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/562-67-9-18.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-017",
+   "page": 562,
+   "word": "67:10:1",
+   "text": "وَقَالُوا۟",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/562-67-10-1.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-018",
+   "page": 582,
+   "word": "78:6:4",
+   "text": "مِهَـٰدًا",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-6-4.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-019",
+   "page": 582,
+   "word": "78:7:1",
+   "text": "وَٱلْجِبَالَ",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-7-1.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-020",
+   "page": 582,
+   "word": "78:7:2",
+   "text": "أَوْتَادًا",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-7-2.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-021",
+   "page": 582,
+   "word": "78:8:1",
+   "text": "وَخَلَقْنَـٰكُمْ",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-8-1.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-022",
+   "page": 582,
+   "word": "78:8:2",
+   "text": "أَزْوَٰجًا",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-8-2.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-023",
+   "page": 582,
+   "word": "78:9:1",
+   "text": "وَجَعَلْنَا",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-9-1.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-024",
+   "page": 582,
+   "word": "78:9:3",
+   "text": "سُبَاتًا",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-9-3.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-025",
+   "page": 582,
+   "word": "78:10:1",
+   "text": "وَجَعَلْنَا",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-10-1.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-026",
+   "page": 582,
+   "word": "78:10:3",
+   "text": "لِبَاسًا",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-10-3.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-027",
+   "page": 582,
+   "word": "78:11:1",
+   "text": "وَجَعَلْنَا",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-11-1.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-028",
+   "page": 582,
+   "word": "78:11:3",
+   "text": "مَعَاشًا",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-11-3.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-029",
+   "page": 582,
+   "word": "78:12:1",
+   "text": "وَبَنَيْنَا",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-12-1.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-030",
+   "page": 582,
+   "word": "78:12:4",
+   "text": "شِدَادًا",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-12-4.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-031",
+   "page": 582,
+   "word": "78:13:1",
+   "text": "وَجَعَلْنَا",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-13-1.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-032",
+   "page": 582,
+   "word": "78:13:3",
+   "text": "وَهَّاجًا",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-13-3.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-033",
+   "page": 582,
+   "word": "78:14:1",
+   "text": "وَأَنزَلْنَا",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-14-1.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-034",
+   "page": 582,
+   "word": "78:15:4",
+   "text": "وَنَبَاتًا",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-15-4.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-035",
+   "page": 582,
+   "word": "78:16:1",
+   "text": "وَجَنَّـٰتٍ",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-16-1.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-036",
+   "page": 582,
+   "word": "78:16:2",
+   "text": "أَلْفَافًا",
+   "cls": "sakt",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-16-2.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-037",
+   "page": 582,
+   "word": "78:17:5",
+   "text": "مِيقَـٰتًا",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-17-5.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-038",
+   "page": 582,
+   "word": "78:18:1",
+   "text": "يَوْمَ",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-18-1.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-039",
+   "page": 582,
+   "word": "78:18:6",
+   "text": "أَفْوَاجًا",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-18-6.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-040",
+   "page": 582,
+   "word": "78:19:1",
+   "text": "وَفُتِحَتِ",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-19-1.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-041",
+   "page": 582,
+   "word": "78:19:4",
+   "text": "أَبْوَٰبًا",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-19-4.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-042",
+   "page": 582,
+   "word": "78:20:1",
+   "text": "وَسُيِّرَتِ",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-20-1.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-043",
+   "page": 582,
+   "word": "78:20:3",
+   "text": "فَكَانَتْ",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-20-3.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-044",
+   "page": 582,
+   "word": "78:20:4",
+   "text": "سَرَابًا",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-20-4.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-045",
+   "page": 582,
+   "word": "78:20:4",
+   "text": "سَرَابًا",
+   "cls": "sakt",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-20-4.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-046",
+   "page": 582,
+   "word": "78:24:5",
+   "text": "وَلَا",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-24-5.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-047",
+   "page": 582,
+   "word": "78:24:6",
+   "text": "شَرَابًا",
+   "cls": "sakt",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-24-6.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-048",
+   "page": 582,
+   "word": "78:25:3",
+   "text": "وَغَسَّاقًا",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-25-3.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-049",
+   "page": 582,
+   "word": "78:26:2",
+   "text": "وِفَاقًا",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-26-2.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-050",
+   "page": 582,
+   "word": "78:26:2",
+   "text": "وِفَاقًا",
+   "cls": "sakt",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-26-2.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-051",
+   "page": 582,
+   "word": "78:27:5",
+   "text": "حِسَابًا",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-27-5.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-052",
+   "page": 582,
+   "word": "78:28:1",
+   "text": "وَكَذَّبُوا۟",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-28-1.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-053",
+   "page": 582,
+   "word": "78:28:3",
+   "text": "كِذَّابًا",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-28-3.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-054",
+   "page": 582,
+   "word": "78:29:1",
+   "text": "وَكُلَّ",
+   "cls": "idgham",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-29-1.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-055",
+   "page": 582,
+   "word": "78:30:2",
+   "text": "فَلَن",
+   "cls": "idgham",
+   "ours": "yes",
+   "pdf": "no",
+   "bucket": "a",
+   "evidence": "(no PDF mark)",
+   "citation": "span-derived Hafs idgham layer",
+   "ruling": "PENDING — Abdullah"
+  },
+  {
+   "id": "ADJ-056",
+   "page": 582,
+   "word": "78:30:5",
+   "text": "عَذَابًا",
+   "cls": "sakt",
+   "ours": "no",
+   "pdf": "yes",
+   "bucket": "a",
+   "evidence": "crops/582-78-30-5.png",
+   "citation": "",
+   "ruling": "PENDING — Abdullah"
+  }
+ ],
+ "runtime_sec": 0.07
+}
