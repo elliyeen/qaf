@@ -76,6 +76,47 @@ BASMALAH = [
 # imalah detector exclusions (rasm ends ىٰ but Ḥamzah does not do imālah kubrā)
 IMALAH_EXCLUDE = {"على", "الى", "حتى", "لدى"}
 
+# Pilot finding M5: imālah words the ىٰ-suffix detector cannot see.
+# bare-match mode: 'contains' (جاء anywhere in the word: جَآءَنَا فَجَآءَ...)
+# or 'equals'.
+IMALAH_WORDS = [
+    ("جاء", "contains",
+     "Ḥamzah wa-Ibn Dhakwān: imālah of جاء (alif from yāʾ, ajwaf verb) — "
+     "al-Shāṭibiyyah, bāb al-imālah [VERIFY line]"),
+    ("الدنيا", "equals",
+     "Ḥamzah wa-l-Kisāʾī: imālah of ٱلدُّنْيَا (dhawāt al-yāʾ, fuʿlā form) — "
+     "al-Shāṭibiyyah, bāb al-imālah [VERIFY line]"),
+]
+
+# Pilot finding M2: Ḥamzah's major idghāms (kind='idgham', migration 0014).
+# (giver bare form match, set of receiver first letters, citation)
+MAJOR_IDGHAM = [
+    ("قد", {"ج", "ذ", "ز", "س", "ش", "ص", "ض", "ظ"},
+     "Ḥamzah: idghām of dāl of قَدْ into the following letter (جذزسشصضظ) — "
+     "al-Shāṭibiyyah, bāb idghām dāl qad [VERIFY line + letter set]"),
+    ("هل", {"ت", "ث"},
+     "Ḥamzah wa-l-Kisāʾī: idghām of lām of هَلْ into tāʾ (هَلْ تَرَىٰ) — "
+     "al-Shāṭibiyyah, bāb idghām hal wa-bal [VERIFY line + scope]"),
+    ("بل", {"ت", "ث", "ز", "س", "ص", "ض", "ط", "ظ", "ن"},
+     "Ḥamzah wa-l-Kisāʾī (varies by letter): idghām of lām of بَلْ — "
+     "al-Shāṭibiyyah, bāb idghām hal wa-bal [VERIFY letter set per reader]"),
+]
+
+# Ḥamzah's idghām of feminine تْ into these receivers (فَكَانَتْ سَرَابًا 78:20,
+# confirmed by the PDF; full letter set to verify).
+TA_IDGHAM_RECEIVERS = {"ث", "ج", "ز", "س", "ص", "ظ"}
+TA_IDGHAM_CITE = ("Ḥamzah: idghām of tāʾ al-taʾnīth into ثجزسصظ — "
+                  "al-Shāṭibiyyah, bāb idghām ḥurūf qarubat makhārijuhā "
+                  "[VERIFY line + exact letter set]")
+
+# Pilot finding M1/M3 — the edition's idghām marking policy (adjudicated
+# against pages 1/562/582): only idghām nāqiṣ (tanwīn/nūn-sākinah into و or
+# ي), where the script prints NO shadda on the receiver, is colored — and
+# BOTH giver and receiver are colored. Idghām kāmil (ل ر م ن receivers)
+# always shows its shadda in the rasm, even across an ayah medallion
+# (لِّنُخْرِجَ after ثَجَّاجًا ۝), and is never colored.
+NAQIS_RECEIVERS = {"و", "ي"}
+
 def bare(w):
     return "".join(c for c in w if not ("ً" <= c <= "ْ" or c == DAGGER))
 
@@ -86,8 +127,34 @@ def ends_sakin(w):
     tail = w[-2:]
     return any(t in TANWIN for t in tail)   # covers ـًا / ـagain forms
 
-def detect(surah, ayah, words):
-    """Rule-engine candidates for Khalaf-specific annotations."""
+def final_nun_sakin(w):
+    """word ends in nūn that is sākin (explicit sukūn or bare word-final)"""
+    b = bare(w)
+    if not b.endswith("ن"):
+        return False
+    tail = w[w.rfind("ن") + 1:]
+    return all(c in (SUKUN, "") for c in tail)
+
+
+def first_base(w):
+    for c in w:
+        if "ء" <= c <= "ي" or c == "ٱ":
+            return "ا" if c == "ٱ" else c
+    return ""
+
+
+def has_tanwin(w):
+    return any(c in TANWIN for c in w)
+
+
+def detect(surah, ayah, words, next_first=None, surah_ends=False):
+    """Rule-engine candidates for Khalaf-specific annotations.
+
+    next_first: (position-key, word) of the NEXT ayah's first word — mafsul
+    sakt and idghām pairs continue across the ayah medallion (pilot M5).
+    surah_ends: this ayah closes its surah — Ḥamzah joins the next surah
+    without basmalah; the edition marks the junction with sakt (78:30 عذابا).
+    """
     found = []
     for i, (pos, w) in enumerate(words):
         # sakt on أل + hamza inside the word (e.g. ٱلْأَرْضَ)
@@ -100,21 +167,76 @@ def detect(surah, ayah, words):
         if "شَىْء" in w or "شَيْء" in w:
             found.append((pos, "sakt", f"sakt on شيء: {w}",
                           "Khalaf ʿan Ḥamzah: sakt on شيء (al-Shāṭibiyyah) [VERIFY]"))
-        # sakt on mafsul: word-final sakin + next word starts with hamzat qat'
-        if i + 1 < len(words):
-            nxt = words[i + 1][1]
-            if ends_sakin(w) and nxt[0] in HAMZA_QAT:
-                found.append((pos, "sakt",
-                              f"sakt (mafsul) at {w} ← {nxt}",
-                              "Khalaf ʿan Ḥamzah: sakt on al-mafsul before hamz — "
-                              "bi-khulf per Shāṭibiyyah; PDF decides which way this "
-                              "edition prints [VERIFY]"))
+        # sakt on mafsul: word-final sakin + next word starts with hamzat
+        # qat'. The pair continues across the ayah medallion (M5) — the
+        # giver carries the mark; receivers are not colored by the edition.
+        nxt = words[i + 1][1] if i + 1 < len(words) else \
+            (next_first[1] if next_first else None)
+        if nxt is not None and ends_sakin(w) and nxt[0] in HAMZA_QAT:
+            found.append((pos, "sakt",
+                          f"sakt (mafsul) at {w} ← {nxt}",
+                          "Khalaf ʿan Ḥamzah: sakt on al-mafsul before hamz — "
+                          "bi-khulf per Shāṭibiyyah; PDF decides which way this "
+                          "edition prints [VERIFY]"))
         # imalah kubra on final ىٰ (e.g. تَرَىٰ) — excluding prepositions
         if w.endswith("ى" + DAGGER) and bare(w) not in IMALAH_EXCLUDE:
             found.append((pos, "imalah", f"imālah kubrā on {w}",
                           "Ḥamzah wa-l-Kisāʾī: imālah of alif from yāʾ "
                           "(al-Shāṭibiyyah, bāb al-imālah) [VERIFY scope]"))
+        # imalah word list (M5: جاء forms, الدنيا) — normalize alef variants
+        # so جَآءَ (alef-maddah) and ٱلدُّنْيَا (alef-wasla) match plain-alef frags
+        # QAC decomposes آ as ا + combining maddah U+0653 (outside bare()'s
+        # harakat range); strip maddah/hamza combiners too
+        nb = "".join(c for c in bare(w) if c not in "ٓٔ") \
+            .replace("ٱ", "ا").replace("آ", "ا")
+        for frag, mode, cite in IMALAH_WORDS:
+            if (mode == "contains" and frag in nb) or \
+                    (mode == "equals" and nb == frag):
+                found.append((pos, "imalah", f"imālah on {w}", cite))
+        # major idghām (M2): giver word + specific receiver first letter
+        if nxt is not None:
+            b = bare(w)
+            for giver, receivers, cite in MAJOR_IDGHAM:
+                if (b == giver or b.endswith(giver)) and \
+                        first_base(nxt) in receivers:
+                    found.append((pos, "idgham",
+                                  f"idghām: {w} ← {nxt}", cite))
+            # feminine تْ giver (فَكَانَتْ سَرَابًا)
+            if w.endswith("ت" + SUKUN) and first_base(nxt) in TA_IDGHAM_RECEIVERS:
+                found.append((pos, "idgham",
+                              f"idghām tāʾ al-taʾnīth: {w} ← {nxt}",
+                              TA_IDGHAM_CITE))
+    # junction sakt: last word of a surah-final ayah (Ḥamzah joins the next
+    # surah without basmalah; this edition marks the junction with sakt).
+    # NOT after al-Fātiḥah: the PDF (page 1, the khulf oracle per this
+    # file's methodology) leaves ٱلضَّآلِّينَ unmarked — [VERIFY the fiqh of
+    # the Fātiḥah→Baqarah junction for Ḥamzah].
+    if surah_ends and words and surah != 1:
+        pos, w = words[-1]
+        found.append((pos, "sakt",
+                      f"sakt at surah junction after {w}",
+                      "Ḥamzah bayn al-sūratayn: waṣl or sakt without basmalah "
+                      "— this edition marks sakt (al-Shāṭibiyyah, bāb "
+                      "al-basmalah) [VERIFY]"))
     return found
+
+
+def edition_idgham_pairs(words, next_first):
+    """M1/M3 — idghām nāqiṣ pairs the edition colors on BOTH sides:
+    giver ends in tanwīn or sākin nūn, receiver starts with و or ي.
+    Returns [(giver_pos, receiver_key)] where receiver_key is a position in
+    this ayah or the ('next', position) of the next ayah's first word."""
+    pairs = []
+    seq = list(words) + ([next_first] if next_first else [])
+    for i in range(len(words)):
+        pos, w = words[i]
+        if i + 1 >= len(seq):
+            break
+        npos, nw = seq[i + 1]
+        if (has_tanwin(w) or final_nun_sakin(w)) and \
+                first_base(nw) in NAQIS_RECEIVERS:
+            pairs.append((pos, npos))
+    return pairs
 
 # ── main ──────────────────────────────────────────────────────────────────────
 db = sqlite3.connect(DB)
@@ -161,12 +283,46 @@ for surah, a0, a1 in PILOT:
                         "INSERT OR IGNORE INTO word_tajweed VALUES (2,?,?,?,?,"
                         "'khalaf-delta',?)", (surah, ayah, p, kind, cite))
 
-        # 2. rule-engine candidates (sakt / imalah)
-        for pos, kind, desc, cite in detect(surah, ayah, words):
+        # 2. rule-engine candidates (sakt / imalah / major idgham)
+        nxt_row = db.execute(
+            "SELECT arabic FROM words WHERE surah=? AND ayah=? AND position=1",
+            (surah, ayah + 1)).fetchone()
+        next_first = ((ayah + 1, 1), nxt_row[0]) if nxt_row else None
+        ayah_count = db.execute(
+            "SELECT ayah_count FROM surahs WHERE id=?", (surah,)).fetchone()[0]
+        for pos, kind, desc, cite in detect(surah, ayah, words, next_first,
+                                            surah_ends=(ayah == ayah_count)):
             add_delta(surah, ayah, pos, kind, dict(words)[pos], desc, cite)
+            rule = "idgham_bila_ghunnah" if kind == "idgham" else kind
             db.execute(
-                "INSERT OR IGNORE INTO word_tajweed VALUES (2,?,?,?,?,"
-                "'khalaf-delta',?)", (surah, ayah, pos, kind, cite))
+                "INSERT OR REPLACE INTO word_tajweed VALUES (2,?,?,?,?,"
+                "'khalaf-delta',?)", (surah, ayah, pos, rule, cite))
+            if kind == "idgham":
+                # the receiving word is colored too (M2 pairs: قَدْ جَآءَنَا…)
+                rpos = pos + 1 if any(p == pos + 1 for p, _ in words) else None
+                if rpos:
+                    db.execute(
+                        "INSERT OR REPLACE INTO word_tajweed VALUES (2,?,?,?,"
+                        "'idgham_bila_ghunnah','khalaf-delta',?)",
+                        (surah, ayah, rpos, cite + " (receiving word)"))
+
+        # 2b. edition-policy idghām nāqiṣ pairs (M1/M3) — both sides colored
+        for gpos, rkey in edition_idgham_pairs(words, next_first):
+            note = "edition policy: idgham naqis pair (giver+receiver colored)"
+            db.execute(
+                "INSERT OR REPLACE INTO word_tajweed VALUES (2,?,?,?,"
+                "'idgham_ghunnah','edition-policy',?)",
+                (surah, ayah, gpos, note))
+            if isinstance(rkey, int):
+                db.execute(
+                    "INSERT OR REPLACE INTO word_tajweed VALUES (2,?,?,?,"
+                    "'idgham_ghunnah','edition-policy',?)",
+                    (surah, ayah, rkey, note))
+            else:
+                db.execute(
+                    "INSERT OR REPLACE INTO word_tajweed VALUES (2,?,?,?,"
+                    "'idgham_ghunnah','edition-policy',?)",
+                    (surah, rkey[0], rkey[1], note))
 
         # 3. Khalaf recitation text = transformed words joined
         text = " ".join(transformed[p] for p, _ in words)

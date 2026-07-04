@@ -38,8 +38,10 @@ PAGES = [1, 562, 582]
 
 KIND2LEGEND = dict(vocalization="hafs_diff", rasm="hafs_diff",
                    madd="hafs_diff", tashil="hafs_diff", naql="hafs_diff",
-                   imalah="imalah", sakt="sakt", ishmam="ishmam")
-IDGHAM_RULES = ("idgham_ghunnah", "idgham_bila_ghunnah")
+                   imalah="imalah", sakt="sakt", ishmam="ishmam",
+                   idgham="idgham")
+RULE2LEGEND = dict(idgham_ghunnah="idgham", idgham_bila_ghunnah="idgham",
+                   sakt="sakt", imalah="imalah", ishmam="ishmam")
 
 
 def main():
@@ -55,11 +57,17 @@ def main():
             continue
         deltas.setdefault((s, a, p), []).append((KIND2LEGEND[kind], kind, cit))
 
-    idgham = set()
-    for s, a, p in db.execute(
-            f"""SELECT DISTINCT surah, ayah, position FROM word_tajweed
-                WHERE rule IN {IDGHAM_RULES}"""):
-        idgham.add((s, a, p))
+    # Khalaf marks + edition-policy pair marks (rec 2). The span-derived
+    # Hafs copy is deliberately excluded: the edition colors only what the
+    # script doesn't already show (pilot finding M1/M3).
+    marks = {}
+    for s, a, p, rule, note in db.execute(
+            "SELECT surah, ayah, position, rule, COALESCE(note,'') "
+            "FROM word_tajweed WHERE recitation_id=2 "
+            "AND source IN ('khalaf-delta','edition-policy')"):
+        legend = RULE2LEGEND.get(rule)
+        if legend:
+            marks.setdefault((s, a, p), {})[legend] = note or rule
 
     pages_out, adj, adj_id = {}, [], 0
     tot = dict(words=0, agree=0, a=0, b=0)
@@ -89,9 +97,9 @@ def main():
             for legend, kind, cit in deltas.get(key, []):
                 ours.add(legend)
                 expl[legend] = cit
-            if key in idgham:
-                ours.add("idgham")
-                expl["idgham"] = "span-derived Hafs idgham layer"
+            for legend, note in marks.get(key, {}).items():
+                ours.add(legend)
+                expl.setdefault(legend, note)
             counts["words"] += 1
             if pdf_cls == ours:
                 counts["agree"] += 1

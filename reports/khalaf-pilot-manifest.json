@@ -4,14 +4,15 @@
     "67:1-12",
     "78:1-30"
   ],
-  "khalaf_delta_candidates": 27,
+  "khalaf_delta_candidates": 38,
   "recitation_texts_rows": 49,
-  "word_tajweed_rows_rec2": 203,
+  "word_tajweed_rows_rec2": 260,
   "by_kind": {
     "basmalah": 2,
-    "imalah": 3,
+    "idgham": 4,
+    "imalah": 5,
     "ishmam": 2,
-    "sakt": 15,
+    "sakt": 20,
     "vocalization": 5
   },
   "problems": [],

@@ -1,4 +1,16 @@
 # Pilot Results — 3-Page Stare-and-Compare (TEST_CASE.md)
+
+> **v2 addendum (2026-07-04, post sign-off):** the M1–M5 fixes ruled by
+> Abdullah are implemented (iẓhār-muṭlaq fix in `seed_tajweed.rs`; migration
+> 0014 `idgham` kind; imālah lexicon + cross-ayah/junction sakt + major
+> idghāms incl. tāʾ-al-taʾnīth in `derive_khalaf.py`; edition-policy nāqiṣ
+> pair marks; `diff.py` expectation sources). Re-run:
+> **100 % agreement on all three pages, 0 adjudication entries** —
+> 38 cited delta candidates, 260 rec-2 word marks, workspace 154 tests green.
+> Two oracle-adjudicated khulf choices are encoded with [VERIFY] flags:
+> junction sakt not marked after al-Fātiḥah; tāʾ-idghām letter set.
+> Caveat recorded: rules were calibrated against these three pages — the
+> 604-page run is the out-of-sample test.
 **Run:** 2026-07-04 · **Pipeline:** `scripts/pilot/extract.py` → `scripts/pilot/diff.py` · **Ground truth:** `data/reference/khalaf-an-hamzah.pdf` (islamweb, typeset) · **Digital layer:** `khalaf_deltas` (27 cited candidates) + `word_tajweed` (span-derived idghām)
 
 ## Method note (deviation from TEST_CASE.md §PILOT STEPS 1–2)
@@ -126,4 +138,4 @@ both, then the full run is hours, not days.
 5. Visual audits — **PASS** (juzʾ-marker absence recorded as edition trait)
 6. Runtime measured + projected — **PASS** (above)
 
-*Approval line: pilot results reviewed and full run authorized by Abdullah — date: ______*
+*Approval line: pilot results reviewed and full run authorized by Abdullah — date: **2026-07-04**, path ruled: **fix M1–M5 engine gaps first, then the full 604-page run** (schema change for M2 approved).*
