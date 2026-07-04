@@ -1,0 +1,1881 @@
+{
+ "audit": "R7 khalaf audio provenance verification",
+ "recitation": "khalaf_abdur_rashid_sufi (mp3quran server16)",
+ "date": "2026-07-04",
+ "read_only": true,
+ "params": {
+  "lead_noise_db": -40,
+  "lead_min_sil_ms": 300,
+  "lead_min_burst_ms": 400,
+  "sakt_noise_db": -35,
+  "sakt_min_sil_ms": 150,
+  "cut_window_ms": 150,
+  "cut_speech_db": -35.0
+ },
+ "check1_basmalah_leadins": {
+  "surahs_checked": 112,
+  "flagged": 109,
+  "results": [
+   {
+    "surah": 2,
+    "lead_ms": 25500,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 25500,
+      "dur_ms": 25500
+     }
+    ],
+    "speech_ms": 25500,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 3,
+    "lead_ms": 15650,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 15650,
+      "dur_ms": 15650
+     }
+    ],
+    "speech_ms": 15650,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 4,
+    "lead_ms": 19050,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 19050,
+      "dur_ms": 19050
+     }
+    ],
+    "speech_ms": 19050,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 5,
+    "lead_ms": 15200,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 15200,
+      "dur_ms": 15200
+     }
+    ],
+    "speech_ms": 15200,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 6,
+    "lead_ms": 23750,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 23750,
+      "dur_ms": 23750
+     }
+    ],
+    "speech_ms": 23750,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 7,
+    "lead_ms": 8850,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 8850,
+      "dur_ms": 8850
+     }
+    ],
+    "speech_ms": 8850,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 8,
+    "lead_ms": 16250,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 16250,
+      "dur_ms": 16250
+     }
+    ],
+    "speech_ms": 16250,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 10,
+    "lead_ms": 10600,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 10600,
+      "dur_ms": 10600
+     }
+    ],
+    "speech_ms": 10600,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 11,
+    "lead_ms": 8200,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 8200,
+      "dur_ms": 8200
+     }
+    ],
+    "speech_ms": 8200,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 12,
+    "lead_ms": 14500,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 14500,
+      "dur_ms": 14500
+     }
+    ],
+    "speech_ms": 14500,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 13,
+    "lead_ms": 21800,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 21800,
+      "dur_ms": 21800
+     }
+    ],
+    "speech_ms": 21800,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 14,
+    "lead_ms": 29150,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 29150,
+      "dur_ms": 29150
+     }
+    ],
+    "speech_ms": 29150,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 15,
+    "lead_ms": 14100,
+    "bursts": [
+     {
+      "start_ms": 335,
+      "end_ms": 14100,
+      "dur_ms": 13765
+     }
+    ],
+    "speech_ms": 13765,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 16,
+    "lead_ms": 32500,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 32500,
+      "dur_ms": 32500
+     }
+    ],
+    "speech_ms": 32500,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 17,
+    "lead_ms": 4300,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 4300,
+      "dur_ms": 4300
+     }
+    ],
+    "speech_ms": 4300,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 18,
+    "lead_ms": 13700,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 13700,
+      "dur_ms": 13700
+     }
+    ],
+    "speech_ms": 13700,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 19,
+    "lead_ms": 22250,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 22250,
+      "dur_ms": 22250
+     }
+    ],
+    "speech_ms": 22250,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 20,
+    "lead_ms": 10800,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 10800,
+      "dur_ms": 10800
+     }
+    ],
+    "speech_ms": 10800,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 21,
+    "lead_ms": 3050,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 3050,
+      "dur_ms": 3050
+     }
+    ],
+    "speech_ms": 3050,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 22,
+    "lead_ms": 13250,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 13250,
+      "dur_ms": 13250
+     }
+    ],
+    "speech_ms": 13250,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 23,
+    "lead_ms": 4150,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 4150,
+      "dur_ms": 4150
+     }
+    ],
+    "speech_ms": 4150,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 24,
+    "lead_ms": 14050,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 14050,
+      "dur_ms": 14050
+     }
+    ],
+    "speech_ms": 14050,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 25,
+    "lead_ms": 2350,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 2350,
+      "dur_ms": 2350
+     }
+    ],
+    "speech_ms": 2350,
+    "verdict": "SHORT_PHRASE_UNCLEAR",
+    "confidence": "low"
+   },
+   {
+    "surah": 26,
+    "lead_ms": 12050,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 12050,
+      "dur_ms": 12050
+     }
+    ],
+    "speech_ms": 12050,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 27,
+    "lead_ms": 21550,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 21550,
+      "dur_ms": 21550
+     }
+    ],
+    "speech_ms": 21550,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 28,
+    "lead_ms": 16850,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 16850,
+      "dur_ms": 16850
+     }
+    ],
+    "speech_ms": 16850,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 29,
+    "lead_ms": 12450,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 12450,
+      "dur_ms": 12450
+     }
+    ],
+    "speech_ms": 12450,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 30,
+    "lead_ms": 16950,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 16950,
+      "dur_ms": 16950
+     }
+    ],
+    "speech_ms": 16950,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 31,
+    "lead_ms": 17750,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 17750,
+      "dur_ms": 17750
+     }
+    ],
+    "speech_ms": 17750,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 32,
+    "lead_ms": 14600,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 14600,
+      "dur_ms": 14600
+     }
+    ],
+    "speech_ms": 14600,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 33,
+    "lead_ms": 21150,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 21150,
+      "dur_ms": 21150
+     }
+    ],
+    "speech_ms": 21150,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 34,
+    "lead_ms": 17612,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 17612,
+      "dur_ms": 17612
+     }
+    ],
+    "speech_ms": 17612,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 35,
+    "lead_ms": 16750,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 16750,
+      "dur_ms": 16750
+     }
+    ],
+    "speech_ms": 16750,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 36,
+    "lead_ms": 17400,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 17400,
+      "dur_ms": 17400
+     }
+    ],
+    "speech_ms": 17400,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 37,
+    "lead_ms": 4700,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 4700,
+      "dur_ms": 4700
+     }
+    ],
+    "speech_ms": 4700,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 38,
+    "lead_ms": 9900,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 9900,
+      "dur_ms": 9900
+     }
+    ],
+    "speech_ms": 9900,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 39,
+    "lead_ms": 29350,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 29350,
+      "dur_ms": 29350
+     }
+    ],
+    "speech_ms": 29350,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 40,
+    "lead_ms": 19550,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 19550,
+      "dur_ms": 19550
+     }
+    ],
+    "speech_ms": 19550,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 41,
+    "lead_ms": 13800,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 13800,
+      "dur_ms": 13800
+     }
+    ],
+    "speech_ms": 13800,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 42,
+    "lead_ms": 23900,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 23900,
+      "dur_ms": 23900
+     }
+    ],
+    "speech_ms": 23900,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 43,
+    "lead_ms": 20900,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 20900,
+      "dur_ms": 20900
+     }
+    ],
+    "speech_ms": 20900,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 44,
+    "lead_ms": 9250,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 9250,
+      "dur_ms": 9250
+     }
+    ],
+    "speech_ms": 9250,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 45,
+    "lead_ms": 1350,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 1350,
+      "dur_ms": 1350
+     }
+    ],
+    "speech_ms": 1350,
+    "verdict": "SHORT_PHRASE_UNCLEAR",
+    "confidence": "low"
+   },
+   {
+    "surah": 46,
+    "lead_ms": 3750,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 3750,
+      "dur_ms": 3750
+     }
+    ],
+    "speech_ms": 3750,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 47,
+    "lead_ms": 28200,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 28200,
+      "dur_ms": 28200
+     }
+    ],
+    "speech_ms": 28200,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 48,
+    "lead_ms": 11100,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 11100,
+      "dur_ms": 11100
+     }
+    ],
+    "speech_ms": 11100,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 49,
+    "lead_ms": 25500,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 25500,
+      "dur_ms": 25500
+     }
+    ],
+    "speech_ms": 25500,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 50,
+    "lead_ms": 27150,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 27150,
+      "dur_ms": 27150
+     }
+    ],
+    "speech_ms": 27150,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 51,
+    "lead_ms": 9450,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 9450,
+      "dur_ms": 9450
+     }
+    ],
+    "speech_ms": 9450,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 52,
+    "lead_ms": 8550,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 8550,
+      "dur_ms": 8550
+     }
+    ],
+    "speech_ms": 8550,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 53,
+    "lead_ms": 21250,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 21250,
+      "dur_ms": 21250
+     }
+    ],
+    "speech_ms": 21250,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 54,
+    "lead_ms": 7800,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 7800,
+      "dur_ms": 7800
+     }
+    ],
+    "speech_ms": 7800,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 55,
+    "lead_ms": 8950,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 8950,
+      "dur_ms": 8950
+     }
+    ],
+    "speech_ms": 8950,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 56,
+    "lead_ms": 50,
+    "bursts": [],
+    "speech_ms": 0,
+    "verdict": "NO_ROOM_FOR_BASMALAH",
+    "confidence": "high",
+    "seg1_dur_ms": 4300,
+    "seg1_bursts": [
+     {
+      "start_ms": 0,
+      "dur_ms": 4300
+     }
+    ]
+   },
+   {
+    "surah": 57,
+    "lead_ms": 9200,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 9200,
+      "dur_ms": 9200
+     }
+    ],
+    "speech_ms": 9200,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 58,
+    "lead_ms": 4450,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 4450,
+      "dur_ms": 4450
+     }
+    ],
+    "speech_ms": 4450,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 59,
+    "lead_ms": 12250,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 12250,
+      "dur_ms": 12250
+     }
+    ],
+    "speech_ms": 12250,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 60,
+    "lead_ms": 41700,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 41700,
+      "dur_ms": 41700
+     }
+    ],
+    "speech_ms": 41700,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 61,
+    "lead_ms": 21100,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 21100,
+      "dur_ms": 21100
+     }
+    ],
+    "speech_ms": 21100,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 62,
+    "lead_ms": 38450,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 38450,
+      "dur_ms": 38450
+     }
+    ],
+    "speech_ms": 38450,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 63,
+    "lead_ms": 21050,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 21050,
+      "dur_ms": 21050
+     }
+    ],
+    "speech_ms": 21050,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 64,
+    "lead_ms": 9050,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 9050,
+      "dur_ms": 9050
+     }
+    ],
+    "speech_ms": 9050,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 65,
+    "lead_ms": 25300,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 25300,
+      "dur_ms": 25300
+     }
+    ],
+    "speech_ms": 25300,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 66,
+    "lead_ms": 6600,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 6600,
+      "dur_ms": 6600
+     }
+    ],
+    "speech_ms": 6600,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 67,
+    "lead_ms": 4300,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 4300,
+      "dur_ms": 4300
+     }
+    ],
+    "speech_ms": 4300,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 68,
+    "lead_ms": 14900,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 14900,
+      "dur_ms": 14900
+     }
+    ],
+    "speech_ms": 14900,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 69,
+    "lead_ms": 12750,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 12750,
+      "dur_ms": 12750
+     }
+    ],
+    "speech_ms": 12750,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 70,
+    "lead_ms": 11250,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 11250,
+      "dur_ms": 11250
+     }
+    ],
+    "speech_ms": 11250,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 71,
+    "lead_ms": 10500,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 10500,
+      "dur_ms": 10500
+     }
+    ],
+    "speech_ms": 10500,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 72,
+    "lead_ms": 29750,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 29750,
+      "dur_ms": 29750
+     }
+    ],
+    "speech_ms": 29750,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 73,
+    "lead_ms": 10750,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 10750,
+      "dur_ms": 10750
+     }
+    ],
+    "speech_ms": 10750,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 74,
+    "lead_ms": 9950,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 9950,
+      "dur_ms": 9950
+     }
+    ],
+    "speech_ms": 9950,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 75,
+    "lead_ms": 10550,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 10550,
+      "dur_ms": 10550
+     }
+    ],
+    "speech_ms": 10550,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 76,
+    "lead_ms": 9250,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 9250,
+      "dur_ms": 9250
+     }
+    ],
+    "speech_ms": 9250,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 77,
+    "lead_ms": 4650,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 4650,
+      "dur_ms": 4650
+     }
+    ],
+    "speech_ms": 4650,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 78,
+    "lead_ms": 4350,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 4350,
+      "dur_ms": 4350
+     }
+    ],
+    "speech_ms": 4350,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 79,
+    "lead_ms": 10300,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 10300,
+      "dur_ms": 10300
+     }
+    ],
+    "speech_ms": 10300,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 80,
+    "lead_ms": 5000,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 5000,
+      "dur_ms": 5000
+     }
+    ],
+    "speech_ms": 5000,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 81,
+    "lead_ms": 9150,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 9150,
+      "dur_ms": 9150
+     }
+    ],
+    "speech_ms": 9150,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 82,
+    "lead_ms": 19400,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 19400,
+      "dur_ms": 19400
+     }
+    ],
+    "speech_ms": 19400,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 83,
+    "lead_ms": 6200,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 6200,
+      "dur_ms": 6200
+     }
+    ],
+    "speech_ms": 6200,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 84,
+    "lead_ms": 10900,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 10900,
+      "dur_ms": 10900
+     }
+    ],
+    "speech_ms": 10900,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 85,
+    "lead_ms": 6000,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 6000,
+      "dur_ms": 6000
+     }
+    ],
+    "speech_ms": 6000,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 86,
+    "lead_ms": 13500,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 13500,
+      "dur_ms": 13500
+     }
+    ],
+    "speech_ms": 13500,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 87,
+    "lead_ms": 9850,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 9850,
+      "dur_ms": 9850
+     }
+    ],
+    "speech_ms": 9850,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 88,
+    "lead_ms": 4400,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 4400,
+      "dur_ms": 4400
+     }
+    ],
+    "speech_ms": 4400,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 89,
+    "lead_ms": 50,
+    "bursts": [],
+    "speech_ms": 0,
+    "verdict": "NO_ROOM_FOR_BASMALAH",
+    "confidence": "high",
+    "seg1_dur_ms": 9000,
+    "seg1_bursts": [
+     {
+      "start_ms": 0,
+      "dur_ms": 9000
+     }
+    ]
+   },
+   {
+    "surah": 90,
+    "lead_ms": 8950,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 8950,
+      "dur_ms": 8950
+     }
+    ],
+    "speech_ms": 8950,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 91,
+    "lead_ms": 3200,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 3200,
+      "dur_ms": 3200
+     }
+    ],
+    "speech_ms": 3200,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 92,
+    "lead_ms": 6950,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 6950,
+      "dur_ms": 6950
+     }
+    ],
+    "speech_ms": 6950,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 93,
+    "lead_ms": 3900,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 3900,
+      "dur_ms": 3900
+     }
+    ],
+    "speech_ms": 3900,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 94,
+    "lead_ms": 5700,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 5700,
+      "dur_ms": 5700
+     }
+    ],
+    "speech_ms": 5700,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 95,
+    "lead_ms": 6400,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 6400,
+      "dur_ms": 6400
+     }
+    ],
+    "speech_ms": 6400,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 96,
+    "lead_ms": 8900,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 8900,
+      "dur_ms": 8900
+     }
+    ],
+    "speech_ms": 8900,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 97,
+    "lead_ms": 4800,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 4800,
+      "dur_ms": 4800
+     }
+    ],
+    "speech_ms": 4800,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 98,
+    "lead_ms": 100,
+    "bursts": [],
+    "speech_ms": 0,
+    "verdict": "NO_ROOM_FOR_BASMALAH",
+    "confidence": "high",
+    "seg1_dur_ms": 17750,
+    "seg1_bursts": [
+     {
+      "start_ms": 0,
+      "dur_ms": 17750
+     }
+    ]
+   },
+   {
+    "surah": 99,
+    "lead_ms": 8650,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 8650,
+      "dur_ms": 8650
+     }
+    ],
+    "speech_ms": 8650,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 100,
+    "lead_ms": 9600,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 9600,
+      "dur_ms": 9600
+     }
+    ],
+    "speech_ms": 9600,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 101,
+    "lead_ms": 3200,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 3200,
+      "dur_ms": 3200
+     }
+    ],
+    "speech_ms": 3200,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 102,
+    "lead_ms": 7800,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 7800,
+      "dur_ms": 7800
+     }
+    ],
+    "speech_ms": 7800,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 103,
+    "lead_ms": 9500,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 9500,
+      "dur_ms": 9500
+     }
+    ],
+    "speech_ms": 9500,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 104,
+    "lead_ms": 8650,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 8650,
+      "dur_ms": 8650
+     }
+    ],
+    "speech_ms": 8650,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 105,
+    "lead_ms": 9500,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 9500,
+      "dur_ms": 9500
+     }
+    ],
+    "speech_ms": 9500,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 106,
+    "lead_ms": 7700,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 7700,
+      "dur_ms": 7700
+     }
+    ],
+    "speech_ms": 7700,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 107,
+    "lead_ms": 10600,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 10600,
+      "dur_ms": 10600
+     }
+    ],
+    "speech_ms": 10600,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 108,
+    "lead_ms": 10150,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 10150,
+      "dur_ms": 10150
+     }
+    ],
+    "speech_ms": 10150,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 109,
+    "lead_ms": 3450,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 3450,
+      "dur_ms": 3450
+     }
+    ],
+    "speech_ms": 3450,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 110,
+    "lead_ms": 10900,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 10900,
+      "dur_ms": 10900
+     }
+    ],
+    "speech_ms": 10900,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 111,
+    "lead_ms": 5900,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 5900,
+      "dur_ms": 5900
+     }
+    ],
+    "speech_ms": 5900,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 112,
+    "lead_ms": 9450,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 9450,
+      "dur_ms": 9450
+     }
+    ],
+    "speech_ms": 9450,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 113,
+    "lead_ms": 9350,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 9350,
+      "dur_ms": 9350
+     }
+    ],
+    "speech_ms": 9350,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   },
+   {
+    "surah": 114,
+    "lead_ms": 6150,
+    "bursts": [
+     {
+      "start_ms": 0,
+      "end_ms": 6150,
+      "dur_ms": 6150
+     }
+    ],
+    "speech_ms": 6150,
+    "verdict": "ONE_PHRASE_LIKELY_BASMALAH",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "check2_sakt_sites": [
+  {
+   "site": "18:1",
+   "note": "Hafs sakt at junction 18:1→18:2 (ʿiwajā ۜ qayyimā)",
+   "segment_ms": [
+    13700,
+    30000
+   ],
+   "window_ms": [
+    13700,
+    33000
+   ],
+   "pauses": [
+    {
+     "abs_start": "0:30.004",
+     "abs_end": "0:30.382",
+     "abs_start_ms": 30004,
+     "dur_ms": 378,
+     "location": "junction 1->2"
+    }
+   ],
+   "verdict": "PAUSES_FOUND"
+  },
+  {
+   "site": "36:52",
+   "note": "Hafs sakt mid-ayah (min marqadinā ۜ hādhā)",
+   "segment_ms": [
+    539900,
+    550900
+   ],
+   "window_ms": [
+    539900,
+    553900
+   ],
+   "pauses": [],
+   "verdict": "NO_MID_PAUSE"
+  },
+  {
+   "site": "69:28",
+   "note": "Hafs sakt at junction 69:28→69:29 (māliyah ۜ halaka)",
+   "segment_ms": [
+    205800,
+    209000
+   ],
+   "window_ms": [
+    205800,
+    212000
+   ],
+   "pauses": [],
+   "verdict": "NO_MID_PAUSE"
+  },
+  {
+   "site": "75:27",
+   "note": "Hafs sakt mid-ayah (man ۜ rāq)",
+   "segment_ms": [
+    145250,
+    151250
+   ],
+   "window_ms": [
+    145250,
+    154250
+   ],
+   "pauses": [],
+   "verdict": "NO_MID_PAUSE"
+  },
+  {
+   "site": "83:14",
+   "note": "Hafs sakt mid-ayah (bal ۜ rāna)",
+   "segment_ms": [
+    96600,
+    106350
+   ],
+   "window_ms": [
+    96600,
+    109350
+   ],
+   "pauses": [],
+   "verdict": "NO_MID_PAUSE"
+  }
+ ],
+ "check3_boundaries": [
+  {
+   "surah": 1,
+   "segments": 7,
+   "gap_ms": {
+    "min": 532,
+    "median": 720,
+    "max": 973
+   },
+   "overlaps": [],
+   "cuts_in_speech": [
+    {
+     "boundary": "1->2",
+     "cut": "start",
+     "at_ms": 10015,
+     "at": "0:10.015",
+     "outside_window_mean_db": -25.0,
+     "severity": "likely_speech"
+    },
+    {
+     "boundary": "2->3",
+     "cut": "start",
+     "at_ms": 14758,
+     "at": "0:14.758",
+     "outside_window_mean_db": -30.7,
+     "severity": "likely_speech"
+    },
+    {
+     "boundary": "3->4",
+     "cut": "start",
+     "at_ms": 18750,
+     "at": "0:18.750",
+     "outside_window_mean_db": -34.8,
+     "severity": "marginal"
+    },
+    {
+     "boundary": "4->5",
+     "cut": "start",
+     "at_ms": 22806,
+     "at": "0:22.806",
+     "outside_window_mean_db": -28.9,
+     "severity": "likely_speech"
+    },
+    {
+     "boundary": "5->6",
+     "cut": "start",
+     "at_ms": 28209,
+     "at": "0:28.209",
+     "outside_window_mean_db": -30.8,
+     "severity": "likely_speech"
+    }
+   ],
+   "verdict": "FLAG"
+  },
+  {
+   "surah": 18,
+   "segments": 110,
+   "gap_ms": {
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "overlaps": [],
+   "cuts_in_speech": [],
+   "verdict": "PASS"
+  },
+  {
+   "surah": 36,
+   "segments": 83,
+   "gap_ms": {
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "overlaps": [],
+   "cuts_in_speech": [
+    {
+     "boundary": "14->15",
+     "cut": "start",
+     "at_ms": 180900,
+     "at": "3:00.900",
+     "outside_window_mean_db": -34.5,
+     "severity": "marginal"
+    },
+    {
+     "boundary": "33->34",
+     "cut": "start",
+     "at_ms": 384200,
+     "at": "6:24.200",
+     "outside_window_mean_db": -34.2,
+     "severity": "marginal"
+    },
+    {
+     "boundary": "42->43",
+     "cut": "start",
+     "at_ms": 454950,
+     "at": "7:34.950",
+     "outside_window_mean_db": -34.2,
+     "severity": "marginal"
+    },
+    {
+     "boundary": "50->51",
+     "cut": "start",
+     "at_ms": 530550,
+     "at": "8:50.550",
+     "outside_window_mean_db": -34.2,
+     "severity": "marginal"
+    },
+    {
+     "boundary": "54->55",
+     "cut": "start",
+     "at_ms": 560250,
+     "at": "9:20.250",
+     "outside_window_mean_db": -34.4,
+     "severity": "marginal"
+    },
+    {
+     "boundary": "65->66",
+     "cut": "start",
+     "at_ms": 672050,
+     "at": "11:12.050",
+     "outside_window_mean_db": -34.8,
+     "severity": "marginal"
+    }
+   ],
+   "verdict": "PASS"
+  },
+  {
+   "surah": 67,
+   "segments": 30,
+   "gap_ms": {
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "overlaps": [],
+   "cuts_in_speech": [],
+   "verdict": "PASS"
+  },
+  {
+   "surah": 78,
+   "segments": 40,
+   "gap_ms": {
+    "min": 0,
+    "median": 0,
+    "max": 0
+   },
+   "overlaps": [],
+   "cuts_in_speech": [
+    {
+     "boundary": "2->3",
+     "cut": "start",
+     "at_ms": 12750,
+     "at": "0:12.750",
+     "outside_window_mean_db": -34.3,
+     "severity": "marginal"
+    },
+    {
+     "boundary": "9->10",
+     "cut": "start",
+     "at_ms": 58350,
+     "at": "0:58.350",
+     "outside_window_mean_db": -34.8,
+     "severity": "marginal"
+    },
+    {
+     "boundary": "10->11",
+     "cut": "start",
+     "at_ms": 63000,
+     "at": "1:03.000",
+     "outside_window_mean_db": -34.9,
+     "severity": "marginal"
+    },
+    {
+     "boundary": "11->12",
+     "cut": "start",
+     "at_ms": 72600,
+     "at": "1:12.600",
+     "outside_window_mean_db": -34.8,
+     "severity": "marginal"
+    },
+    {
+     "boundary": "14->15",
+     "cut": "start",
+     "at_ms": 88100,
+     "at": "1:28.100",
+     "outside_window_mean_db": -34.6,
+     "severity": "marginal"
+    },
+    {
+     "boundary": "18->19",
+     "cut": "start",
+     "at_ms": 114450,
+     "at": "1:54.450",
+     "outside_window_mean_db": -33.6,
+     "severity": "marginal"
+    },
+    {
+     "boundary": "32->33",
+     "cut": "start",
+     "at_ms": 210100,
+     "at": "3:30.100",
+     "outside_window_mean_db": -34.5,
+     "severity": "marginal"
+    }
+   ],
+   "verdict": "PASS"
+  }
+ ]
+}
