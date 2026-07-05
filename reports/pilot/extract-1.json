@@ -51,54 +51,39 @@
  ],
  "unknown_colors": [],
  "merge_log": {
-  "rows": [
+  "segments": [
    {
-    "row": 1,
-    "boxes": 5,
-    "want": 5,
-    "action": "none",
-    "ambiguous": false
+    "segment": "p1s1",
+    "delta": 1,
+    "action": "dp_merge",
+    "cost": 8.253
    },
    {
-    "row": 2,
-    "boxes": 9,
-    "want": 8,
-    "action": "merge",
-    "max_chosen_gap": 3.26,
-    "min_rejected_gap": 3.28,
-    "ambiguous": false
+    "segment": "p1s3",
+    "delta": 1,
+    "action": "dp_merge",
+    "cost": 5.505
    },
    {
-    "row": 3,
-    "boxes": 10,
-    "want": 9,
-    "action": "merge",
-    "max_chosen_gap": 3.27,
-    "min_rejected_gap": 3.28,
-    "ambiguous": false
-   },
-   {
-    "row": 4,
-    "boxes": 9,
-    "want": 8,
-    "action": "merge",
-    "max_chosen_gap": 3.26,
-    "min_rejected_gap": 3.27,
-    "ambiguous": false
-   },
-   {
-    "row": 5,
-    "boxes": 7,
-    "want": 6,
-    "action": "merge",
-    "max_chosen_gap": 3.26,
-    "min_rejected_gap": 3.28,
-    "ambiguous": false
+    "segment": "p1s6",
+    "delta": 2,
+    "action": "dp_merge",
+    "cost": 2.728
    }
   ],
-  "ambiguous": false
+  "furniture_dropped": [
+   {
+    "reason": "title row",
+    "n_glyphs": 22
+   },
+   {
+    "reason": "ayah-count row",
+    "n_glyphs": 27
+   }
+  ],
+  "flags": []
  },
- "runtime_sec": 0.18,
+ "runtime_sec": 0.19,
  "pairs": [
   {
    "index": 0,
