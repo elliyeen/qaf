@@ -1,0 +1,8548 @@
+{
+ "meta": {
+  "source_pdf": "khalaf-an-hamzah.pdf",
+  "sha256": "a3f274188ea74f324f741584389460beed25996f0fdb091efad26fc73146d0a8",
+  "generated": "2026-07-05",
+  "generator": "scripts/build_page_map.py",
+  "method": "HQPB2 0xA7/0xA8 medallion count, running Kufi walk",
+  "gates": {
+   "G1_pdf_identity": true,
+   "G2_half_glyphs_agree": true,
+   "G3_total_and_nonzero": true,
+   "G4_split_medallions_pair": true,
+   "G5_pinned_landmarks": true,
+   "G6_full_coverage": true
+  },
+  "notes": [
+   "start/end are inclusive [surah, ayah] of ayah TEXT on the page.",
+   "end_medallion_on_next_page: last ayah's end-token prints on the next page — word_layout alignment must drop that 'end' row here and add it to the next page.",
+   "matches_qpc compares against word_layout's Madani ranges; false = re-flowed page (R5), see reports/page-map/RESULTS.md."
+  ]
+ },
+ "pages": [
+  {
+   "page": 1,
+   "start": [
+    1,
+    1
+   ],
+   "end": [
+    1,
+    7
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 2,
+   "start": [
+    2,
+    1
+   ],
+   "end": [
+    2,
+    5
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 3,
+   "start": [
+    2,
+    6
+   ],
+   "end": [
+    2,
+    16
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 4,
+   "start": [
+    2,
+    17
+   ],
+   "end": [
+    2,
+    24
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 5,
+   "start": [
+    2,
+    25
+   ],
+   "end": [
+    2,
+    29
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 6,
+   "start": [
+    2,
+    30
+   ],
+   "end": [
+    2,
+    37
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 7,
+   "start": [
+    2,
+    38
+   ],
+   "end": [
+    2,
+    48
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 8,
+   "start": [
+    2,
+    49
+   ],
+   "end": [
+    2,
+    57
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 9,
+   "start": [
+    2,
+    58
+   ],
+   "end": [
+    2,
+    61
+   ],
+   "medallions": 4,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 10,
+   "start": [
+    2,
+    62
+   ],
+   "end": [
+    2,
+    69
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 11,
+   "start": [
+    2,
+    70
+   ],
+   "end": [
+    2,
+    76
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 12,
+   "start": [
+    2,
+    77
+   ],
+   "end": [
+    2,
+    83
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 13,
+   "start": [
+    2,
+    84
+   ],
+   "end": [
+    2,
+    88
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 14,
+   "start": [
+    2,
+    89
+   ],
+   "end": [
+    2,
+    93
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 15,
+   "start": [
+    2,
+    94
+   ],
+   "end": [
+    2,
+    101
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 16,
+   "start": [
+    2,
+    102
+   ],
+   "end": [
+    2,
+    105
+   ],
+   "medallions": 4,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 17,
+   "start": [
+    2,
+    106
+   ],
+   "end": [
+    2,
+    112
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 18,
+   "start": [
+    2,
+    113
+   ],
+   "end": [
+    2,
+    119
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 19,
+   "start": [
+    2,
+    120
+   ],
+   "end": [
+    2,
+    126
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 20,
+   "start": [
+    2,
+    127
+   ],
+   "end": [
+    2,
+    134
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 21,
+   "start": [
+    2,
+    135
+   ],
+   "end": [
+    2,
+    141
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 22,
+   "start": [
+    2,
+    142
+   ],
+   "end": [
+    2,
+    145
+   ],
+   "medallions": 4,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 23,
+   "start": [
+    2,
+    146
+   ],
+   "end": [
+    2,
+    153
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 24,
+   "start": [
+    2,
+    154
+   ],
+   "end": [
+    2,
+    163
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 25,
+   "start": [
+    2,
+    164
+   ],
+   "end": [
+    2,
+    169
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 26,
+   "start": [
+    2,
+    170
+   ],
+   "end": [
+    2,
+    176
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 27,
+   "start": [
+    2,
+    177
+   ],
+   "end": [
+    2,
+    181
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 28,
+   "start": [
+    2,
+    182
+   ],
+   "end": [
+    2,
+    186
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 29,
+   "start": [
+    2,
+    187
+   ],
+   "end": [
+    2,
+    190
+   ],
+   "medallions": 4,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 30,
+   "start": [
+    2,
+    191
+   ],
+   "end": [
+    2,
+    196
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 31,
+   "start": [
+    2,
+    197
+   ],
+   "end": [
+    2,
+    202
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 32,
+   "start": [
+    2,
+    203
+   ],
+   "end": [
+    2,
+    210
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 33,
+   "start": [
+    2,
+    211
+   ],
+   "end": [
+    2,
+    215
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 34,
+   "start": [
+    2,
+    216
+   ],
+   "end": [
+    2,
+    219
+   ],
+   "medallions": 4,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 35,
+   "start": [
+    2,
+    220
+   ],
+   "end": [
+    2,
+    224
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 36,
+   "start": [
+    2,
+    225
+   ],
+   "end": [
+    2,
+    230
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 37,
+   "start": [
+    2,
+    231
+   ],
+   "end": [
+    2,
+    233
+   ],
+   "medallions": 3,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 38,
+   "start": [
+    2,
+    234
+   ],
+   "end": [
+    2,
+    237
+   ],
+   "medallions": 4,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 39,
+   "start": [
+    2,
+    238
+   ],
+   "end": [
+    2,
+    245
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 40,
+   "start": [
+    2,
+    246
+   ],
+   "end": [
+    2,
+    248
+   ],
+   "medallions": 3,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 41,
+   "start": [
+    2,
+    249
+   ],
+   "end": [
+    2,
+    252
+   ],
+   "medallions": 4,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 42,
+   "start": [
+    2,
+    253
+   ],
+   "end": [
+    2,
+    256
+   ],
+   "medallions": 4,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 43,
+   "start": [
+    2,
+    257
+   ],
+   "end": [
+    2,
+    259
+   ],
+   "medallions": 3,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 44,
+   "start": [
+    2,
+    260
+   ],
+   "end": [
+    2,
+    264
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 45,
+   "start": [
+    2,
+    265
+   ],
+   "end": [
+    2,
+    269
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 46,
+   "start": [
+    2,
+    270
+   ],
+   "end": [
+    2,
+    274
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 47,
+   "start": [
+    2,
+    275
+   ],
+   "end": [
+    2,
+    281
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 48,
+   "start": [
+    2,
+    282
+   ],
+   "end": [
+    2,
+    282
+   ],
+   "medallions": 1,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 49,
+   "start": [
+    2,
+    283
+   ],
+   "end": [
+    2,
+    286
+   ],
+   "medallions": 4,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 50,
+   "start": [
+    3,
+    1
+   ],
+   "end": [
+    3,
+    9
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 51,
+   "start": [
+    3,
+    10
+   ],
+   "end": [
+    3,
+    15
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 52,
+   "start": [
+    3,
+    16
+   ],
+   "end": [
+    3,
+    22
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 53,
+   "start": [
+    3,
+    23
+   ],
+   "end": [
+    3,
+    29
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 54,
+   "start": [
+    3,
+    30
+   ],
+   "end": [
+    3,
+    37
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 55,
+   "start": [
+    3,
+    38
+   ],
+   "end": [
+    3,
+    45
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 56,
+   "start": [
+    3,
+    46
+   ],
+   "end": [
+    3,
+    52
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 57,
+   "start": [
+    3,
+    53
+   ],
+   "end": [
+    3,
+    61
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 58,
+   "start": [
+    3,
+    62
+   ],
+   "end": [
+    3,
+    70
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 59,
+   "start": [
+    3,
+    71
+   ],
+   "end": [
+    3,
+    77
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 60,
+   "start": [
+    3,
+    78
+   ],
+   "end": [
+    3,
+    83
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 61,
+   "start": [
+    3,
+    84
+   ],
+   "end": [
+    3,
+    91
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 62,
+   "start": [
+    3,
+    92
+   ],
+   "end": [
+    3,
+    100
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 63,
+   "start": [
+    3,
+    101
+   ],
+   "end": [
+    3,
+    108
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 64,
+   "start": [
+    3,
+    109
+   ],
+   "end": [
+    3,
+    115
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 65,
+   "start": [
+    3,
+    116
+   ],
+   "end": [
+    3,
+    121
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 66,
+   "start": [
+    3,
+    122
+   ],
+   "end": [
+    3,
+    132
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 67,
+   "start": [
+    3,
+    133
+   ],
+   "end": [
+    3,
+    140
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 68,
+   "start": [
+    3,
+    141
+   ],
+   "end": [
+    3,
+    148
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 69,
+   "start": [
+    3,
+    149
+   ],
+   "end": [
+    3,
+    153
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 70,
+   "start": [
+    3,
+    154
+   ],
+   "end": [
+    3,
+    157
+   ],
+   "medallions": 4,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 71,
+   "start": [
+    3,
+    158
+   ],
+   "end": [
+    3,
+    165
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 72,
+   "start": [
+    3,
+    166
+   ],
+   "end": [
+    3,
+    173
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 73,
+   "start": [
+    3,
+    174
+   ],
+   "end": [
+    3,
+    180
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 74,
+   "start": [
+    3,
+    181
+   ],
+   "end": [
+    3,
+    186
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 75,
+   "start": [
+    3,
+    187
+   ],
+   "end": [
+    3,
+    194
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 76,
+   "start": [
+    3,
+    195
+   ],
+   "end": [
+    3,
+    200
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 77,
+   "start": [
+    4,
+    1
+   ],
+   "end": [
+    4,
+    6
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 78,
+   "start": [
+    4,
+    7
+   ],
+   "end": [
+    4,
+    11
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 79,
+   "start": [
+    4,
+    12
+   ],
+   "end": [
+    4,
+    14
+   ],
+   "medallions": 3,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 80,
+   "start": [
+    4,
+    15
+   ],
+   "end": [
+    4,
+    19
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 81,
+   "start": [
+    4,
+    20
+   ],
+   "end": [
+    4,
+    23
+   ],
+   "medallions": 4,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 82,
+   "start": [
+    4,
+    24
+   ],
+   "end": [
+    4,
+    26
+   ],
+   "medallions": 3,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 83,
+   "start": [
+    4,
+    27
+   ],
+   "end": [
+    4,
+    33
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 84,
+   "start": [
+    4,
+    34
+   ],
+   "end": [
+    4,
+    37
+   ],
+   "medallions": 4,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 85,
+   "start": [
+    4,
+    38
+   ],
+   "end": [
+    4,
+    44
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 86,
+   "start": [
+    4,
+    45
+   ],
+   "end": [
+    4,
+    51
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 87,
+   "start": [
+    4,
+    52
+   ],
+   "end": [
+    4,
+    59
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 88,
+   "start": [
+    4,
+    60
+   ],
+   "end": [
+    4,
+    65
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 89,
+   "start": [
+    4,
+    66
+   ],
+   "end": [
+    4,
+    74
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 90,
+   "start": [
+    4,
+    75
+   ],
+   "end": [
+    4,
+    79
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 91,
+   "start": [
+    4,
+    80
+   ],
+   "end": [
+    4,
+    86
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 92,
+   "start": [
+    4,
+    87
+   ],
+   "end": [
+    4,
+    91
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 93,
+   "start": [
+    4,
+    92
+   ],
+   "end": [
+    4,
+    94
+   ],
+   "medallions": 3,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 94,
+   "start": [
+    4,
+    95
+   ],
+   "end": [
+    4,
+    101
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 95,
+   "start": [
+    4,
+    102
+   ],
+   "end": [
+    4,
+    105
+   ],
+   "medallions": 4,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 96,
+   "start": [
+    4,
+    106
+   ],
+   "end": [
+    4,
+    113
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 97,
+   "start": [
+    4,
+    114
+   ],
+   "end": [
+    4,
+    121
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 98,
+   "start": [
+    4,
+    122
+   ],
+   "end": [
+    4,
+    127
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 99,
+   "start": [
+    4,
+    128
+   ],
+   "end": [
+    4,
+    134
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 100,
+   "start": [
+    4,
+    135
+   ],
+   "end": [
+    4,
+    140
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 101,
+   "start": [
+    4,
+    141
+   ],
+   "end": [
+    4,
+    147
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 102,
+   "start": [
+    4,
+    148
+   ],
+   "end": [
+    4,
+    154
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 103,
+   "start": [
+    4,
+    155
+   ],
+   "end": [
+    4,
+    162
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 104,
+   "start": [
+    4,
+    163
+   ],
+   "end": [
+    4,
+    170
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 105,
+   "start": [
+    4,
+    171
+   ],
+   "end": [
+    4,
+    175
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 106,
+   "start": [
+    4,
+    176
+   ],
+   "end": [
+    5,
+    2
+   ],
+   "medallions": 3,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 107,
+   "start": [
+    5,
+    3
+   ],
+   "end": [
+    5,
+    5
+   ],
+   "medallions": 3,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 108,
+   "start": [
+    5,
+    6
+   ],
+   "end": [
+    5,
+    9
+   ],
+   "medallions": 4,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 109,
+   "start": [
+    5,
+    10
+   ],
+   "end": [
+    5,
+    13
+   ],
+   "medallions": 4,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 110,
+   "start": [
+    5,
+    14
+   ],
+   "end": [
+    5,
+    17
+   ],
+   "medallions": 4,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 111,
+   "start": [
+    5,
+    18
+   ],
+   "end": [
+    5,
+    23
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 112,
+   "start": [
+    5,
+    24
+   ],
+   "end": [
+    5,
+    31
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 113,
+   "start": [
+    5,
+    32
+   ],
+   "end": [
+    5,
+    36
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 114,
+   "start": [
+    5,
+    37
+   ],
+   "end": [
+    5,
+    41
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 115,
+   "start": [
+    5,
+    42
+   ],
+   "end": [
+    5,
+    45
+   ],
+   "medallions": 4,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 116,
+   "start": [
+    5,
+    46
+   ],
+   "end": [
+    5,
+    50
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 117,
+   "start": [
+    5,
+    51
+   ],
+   "end": [
+    5,
+    57
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 118,
+   "start": [
+    5,
+    58
+   ],
+   "end": [
+    5,
+    64
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 119,
+   "start": [
+    5,
+    65
+   ],
+   "end": [
+    5,
+    70
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 120,
+   "start": [
+    5,
+    71
+   ],
+   "end": [
+    5,
+    76
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 121,
+   "start": [
+    5,
+    77
+   ],
+   "end": [
+    5,
+    82
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 122,
+   "start": [
+    5,
+    83
+   ],
+   "end": [
+    5,
+    89
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 123,
+   "start": [
+    5,
+    90
+   ],
+   "end": [
+    5,
+    95
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 124,
+   "start": [
+    5,
+    96
+   ],
+   "end": [
+    5,
+    103
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 125,
+   "start": [
+    5,
+    104
+   ],
+   "end": [
+    5,
+    108
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 126,
+   "start": [
+    5,
+    109
+   ],
+   "end": [
+    5,
+    113
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 127,
+   "start": [
+    5,
+    114
+   ],
+   "end": [
+    5,
+    120
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 128,
+   "start": [
+    6,
+    1
+   ],
+   "end": [
+    6,
+    8
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 129,
+   "start": [
+    6,
+    9
+   ],
+   "end": [
+    6,
+    18
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 130,
+   "start": [
+    6,
+    19
+   ],
+   "end": [
+    6,
+    27
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 131,
+   "start": [
+    6,
+    28
+   ],
+   "end": [
+    6,
+    35
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 132,
+   "start": [
+    6,
+    36
+   ],
+   "end": [
+    6,
+    44
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 133,
+   "start": [
+    6,
+    45
+   ],
+   "end": [
+    6,
+    52
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 134,
+   "start": [
+    6,
+    53
+   ],
+   "end": [
+    6,
+    59
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 135,
+   "start": [
+    6,
+    60
+   ],
+   "end": [
+    6,
+    68
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 136,
+   "start": [
+    6,
+    69
+   ],
+   "end": [
+    6,
+    73
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 137,
+   "start": [
+    6,
+    74
+   ],
+   "end": [
+    6,
+    81
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 138,
+   "start": [
+    6,
+    82
+   ],
+   "end": [
+    6,
+    90
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 139,
+   "start": [
+    6,
+    91
+   ],
+   "end": [
+    6,
+    94
+   ],
+   "medallions": 4,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 140,
+   "start": [
+    6,
+    95
+   ],
+   "end": [
+    6,
+    101
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 141,
+   "start": [
+    6,
+    102
+   ],
+   "end": [
+    6,
+    110
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 142,
+   "start": [
+    6,
+    111
+   ],
+   "end": [
+    6,
+    118
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 143,
+   "start": [
+    6,
+    119
+   ],
+   "end": [
+    6,
+    124
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 144,
+   "start": [
+    6,
+    125
+   ],
+   "end": [
+    6,
+    131
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 145,
+   "start": [
+    6,
+    132
+   ],
+   "end": [
+    6,
+    137
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 146,
+   "start": [
+    6,
+    138
+   ],
+   "end": [
+    6,
+    142
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 147,
+   "start": [
+    6,
+    143
+   ],
+   "end": [
+    6,
+    146
+   ],
+   "medallions": 4,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 148,
+   "start": [
+    6,
+    147
+   ],
+   "end": [
+    6,
+    151
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 149,
+   "start": [
+    6,
+    152
+   ],
+   "end": [
+    6,
+    157
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 150,
+   "start": [
+    6,
+    158
+   ],
+   "end": [
+    6,
+    165
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 151,
+   "start": [
+    7,
+    1
+   ],
+   "end": [
+    7,
+    11
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 152,
+   "start": [
+    7,
+    12
+   ],
+   "end": [
+    7,
+    22
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 153,
+   "start": [
+    7,
+    23
+   ],
+   "end": [
+    7,
+    30
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 154,
+   "start": [
+    7,
+    31
+   ],
+   "end": [
+    7,
+    37
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 155,
+   "start": [
+    7,
+    38
+   ],
+   "end": [
+    7,
+    43
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 156,
+   "start": [
+    7,
+    44
+   ],
+   "end": [
+    7,
+    51
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 157,
+   "start": [
+    7,
+    52
+   ],
+   "end": [
+    7,
+    57
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 158,
+   "start": [
+    7,
+    58
+   ],
+   "end": [
+    7,
+    67
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 159,
+   "start": [
+    7,
+    68
+   ],
+   "end": [
+    7,
+    73
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 160,
+   "start": [
+    7,
+    74
+   ],
+   "end": [
+    7,
+    81
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 161,
+   "start": [
+    7,
+    82
+   ],
+   "end": [
+    7,
+    87
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 162,
+   "start": [
+    7,
+    88
+   ],
+   "end": [
+    7,
+    95
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 163,
+   "start": [
+    7,
+    96
+   ],
+   "end": [
+    7,
+    104
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 164,
+   "start": [
+    7,
+    105
+   ],
+   "end": [
+    7,
+    120
+   ],
+   "medallions": 16,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 165,
+   "start": [
+    7,
+    121
+   ],
+   "end": [
+    7,
+    130
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 166,
+   "start": [
+    7,
+    131
+   ],
+   "end": [
+    7,
+    137
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 167,
+   "start": [
+    7,
+    138
+   ],
+   "end": [
+    7,
+    143
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 168,
+   "start": [
+    7,
+    144
+   ],
+   "end": [
+    7,
+    149
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 169,
+   "start": [
+    7,
+    150
+   ],
+   "end": [
+    7,
+    155
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 170,
+   "start": [
+    7,
+    156
+   ],
+   "end": [
+    7,
+    159
+   ],
+   "medallions": 4,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 171,
+   "start": [
+    7,
+    160
+   ],
+   "end": [
+    7,
+    163
+   ],
+   "medallions": 4,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 172,
+   "start": [
+    7,
+    164
+   ],
+   "end": [
+    7,
+    170
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 173,
+   "start": [
+    7,
+    171
+   ],
+   "end": [
+    7,
+    178
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 174,
+   "start": [
+    7,
+    179
+   ],
+   "end": [
+    7,
+    187
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 175,
+   "start": [
+    7,
+    188
+   ],
+   "end": [
+    7,
+    195
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 176,
+   "start": [
+    7,
+    196
+   ],
+   "end": [
+    7,
+    206
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 177,
+   "start": [
+    8,
+    1
+   ],
+   "end": [
+    8,
+    8
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 178,
+   "start": [
+    8,
+    9
+   ],
+   "end": [
+    8,
+    16
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 179,
+   "start": [
+    8,
+    17
+   ],
+   "end": [
+    8,
+    25
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 180,
+   "start": [
+    8,
+    26
+   ],
+   "end": [
+    8,
+    33
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 181,
+   "start": [
+    8,
+    34
+   ],
+   "end": [
+    8,
+    40
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 182,
+   "start": [
+    8,
+    41
+   ],
+   "end": [
+    8,
+    45
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 183,
+   "start": [
+    8,
+    46
+   ],
+   "end": [
+    8,
+    52
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 184,
+   "start": [
+    8,
+    53
+   ],
+   "end": [
+    8,
+    61
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 185,
+   "start": [
+    8,
+    62
+   ],
+   "end": [
+    8,
+    69
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 186,
+   "start": [
+    8,
+    70
+   ],
+   "end": [
+    8,
+    75
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 187,
+   "start": [
+    9,
+    1
+   ],
+   "end": [
+    9,
+    6
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 188,
+   "start": [
+    9,
+    7
+   ],
+   "end": [
+    9,
+    13
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 189,
+   "start": [
+    9,
+    14
+   ],
+   "end": [
+    9,
+    20
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 190,
+   "start": [
+    9,
+    21
+   ],
+   "end": [
+    9,
+    26
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 191,
+   "start": [
+    9,
+    27
+   ],
+   "end": [
+    9,
+    31
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 192,
+   "start": [
+    9,
+    32
+   ],
+   "end": [
+    9,
+    36
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 193,
+   "start": [
+    9,
+    37
+   ],
+   "end": [
+    9,
+    40
+   ],
+   "medallions": 4,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 194,
+   "start": [
+    9,
+    41
+   ],
+   "end": [
+    9,
+    47
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 195,
+   "start": [
+    9,
+    48
+   ],
+   "end": [
+    9,
+    54
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 196,
+   "start": [
+    9,
+    55
+   ],
+   "end": [
+    9,
+    61
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 197,
+   "start": [
+    9,
+    62
+   ],
+   "end": [
+    9,
+    68
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 198,
+   "start": [
+    9,
+    69
+   ],
+   "end": [
+    9,
+    72
+   ],
+   "medallions": 4,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 199,
+   "start": [
+    9,
+    73
+   ],
+   "end": [
+    9,
+    79
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 200,
+   "start": [
+    9,
+    80
+   ],
+   "end": [
+    9,
+    86
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 201,
+   "start": [
+    9,
+    87
+   ],
+   "end": [
+    9,
+    93
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 202,
+   "start": [
+    9,
+    94
+   ],
+   "end": [
+    9,
+    99
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 203,
+   "start": [
+    9,
+    100
+   ],
+   "end": [
+    9,
+    106
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 204,
+   "start": [
+    9,
+    107
+   ],
+   "end": [
+    9,
+    111
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 205,
+   "start": [
+    9,
+    112
+   ],
+   "end": [
+    9,
+    117
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 206,
+   "start": [
+    9,
+    118
+   ],
+   "end": [
+    9,
+    122
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 207,
+   "start": [
+    9,
+    123
+   ],
+   "end": [
+    9,
+    129
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 208,
+   "start": [
+    10,
+    1
+   ],
+   "end": [
+    10,
+    6
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 209,
+   "start": [
+    10,
+    7
+   ],
+   "end": [
+    10,
+    14
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 210,
+   "start": [
+    10,
+    15
+   ],
+   "end": [
+    10,
+    20
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 211,
+   "start": [
+    10,
+    21
+   ],
+   "end": [
+    10,
+    25
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 212,
+   "start": [
+    10,
+    26
+   ],
+   "end": [
+    10,
+    33
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 213,
+   "start": [
+    10,
+    34
+   ],
+   "end": [
+    10,
+    42
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 214,
+   "start": [
+    10,
+    43
+   ],
+   "end": [
+    10,
+    53
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 215,
+   "start": [
+    10,
+    54
+   ],
+   "end": [
+    10,
+    61
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 216,
+   "start": [
+    10,
+    62
+   ],
+   "end": [
+    10,
+    70
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 217,
+   "start": [
+    10,
+    71
+   ],
+   "end": [
+    10,
+    78
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 218,
+   "start": [
+    10,
+    79
+   ],
+   "end": [
+    10,
+    88
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 219,
+   "start": [
+    10,
+    89
+   ],
+   "end": [
+    10,
+    97
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 220,
+   "start": [
+    10,
+    98
+   ],
+   "end": [
+    10,
+    106
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 221,
+   "start": [
+    10,
+    107
+   ],
+   "end": [
+    11,
+    5
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 222,
+   "start": [
+    11,
+    6
+   ],
+   "end": [
+    11,
+    12
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 223,
+   "start": [
+    11,
+    13
+   ],
+   "end": [
+    11,
+    19
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 224,
+   "start": [
+    11,
+    20
+   ],
+   "end": [
+    11,
+    28
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 225,
+   "start": [
+    11,
+    29
+   ],
+   "end": [
+    11,
+    37
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 226,
+   "start": [
+    11,
+    38
+   ],
+   "end": [
+    11,
+    45
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 227,
+   "start": [
+    11,
+    46
+   ],
+   "end": [
+    11,
+    53
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 228,
+   "start": [
+    11,
+    54
+   ],
+   "end": [
+    11,
+    62
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 229,
+   "start": [
+    11,
+    63
+   ],
+   "end": [
+    11,
+    71
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 230,
+   "start": [
+    11,
+    72
+   ],
+   "end": [
+    11,
+    81
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 231,
+   "start": [
+    11,
+    82
+   ],
+   "end": [
+    11,
+    88
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 232,
+   "start": [
+    11,
+    89
+   ],
+   "end": [
+    11,
+    97
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 233,
+   "start": [
+    11,
+    98
+   ],
+   "end": [
+    11,
+    108
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 234,
+   "start": [
+    11,
+    109
+   ],
+   "end": [
+    11,
+    117
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 235,
+   "start": [
+    11,
+    118
+   ],
+   "end": [
+    12,
+    4
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 236,
+   "start": [
+    12,
+    5
+   ],
+   "end": [
+    12,
+    14
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 237,
+   "start": [
+    12,
+    15
+   ],
+   "end": [
+    12,
+    22
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 238,
+   "start": [
+    12,
+    23
+   ],
+   "end": [
+    12,
+    30
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 239,
+   "start": [
+    12,
+    31
+   ],
+   "end": [
+    12,
+    37
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 240,
+   "start": [
+    12,
+    38
+   ],
+   "end": [
+    12,
+    43
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 241,
+   "start": [
+    12,
+    44
+   ],
+   "end": [
+    12,
+    52
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 242,
+   "start": [
+    12,
+    53
+   ],
+   "end": [
+    12,
+    63
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 243,
+   "start": [
+    12,
+    64
+   ],
+   "end": [
+    12,
+    69
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 244,
+   "start": [
+    12,
+    70
+   ],
+   "end": [
+    12,
+    78
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 245,
+   "start": [
+    12,
+    79
+   ],
+   "end": [
+    12,
+    86
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 246,
+   "start": [
+    12,
+    87
+   ],
+   "end": [
+    12,
+    95
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 247,
+   "start": [
+    12,
+    96
+   ],
+   "end": [
+    12,
+    103
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 248,
+   "start": [
+    12,
+    104
+   ],
+   "end": [
+    12,
+    111
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 249,
+   "start": [
+    13,
+    1
+   ],
+   "end": [
+    13,
+    5
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 250,
+   "start": [
+    13,
+    6
+   ],
+   "end": [
+    13,
+    13
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 251,
+   "start": [
+    13,
+    14
+   ],
+   "end": [
+    13,
+    18
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 252,
+   "start": [
+    13,
+    19
+   ],
+   "end": [
+    13,
+    28
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 253,
+   "start": [
+    13,
+    29
+   ],
+   "end": [
+    13,
+    34
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 254,
+   "start": [
+    13,
+    35
+   ],
+   "end": [
+    13,
+    43
+   ],
+   "medallions": 9,
+   "matches_qpc": false,
+   "flags": [],
+   "probes": [
+    "probe-254-bottom.png",
+    "probe-255-top.png"
+   ]
+  },
+  {
+   "page": 255,
+   "start": [
+    14,
+    1
+   ],
+   "end": [
+    14,
+    5
+   ],
+   "medallions": 5,
+   "matches_qpc": false,
+   "flags": [],
+   "probes": [
+    "probe-255-bottom.png",
+    "probe-256-top.png"
+   ]
+  },
+  {
+   "page": 256,
+   "start": [
+    14,
+    6
+   ],
+   "end": [
+    14,
+    10
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 257,
+   "start": [
+    14,
+    11
+   ],
+   "end": [
+    14,
+    18
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 258,
+   "start": [
+    14,
+    19
+   ],
+   "end": [
+    14,
+    24
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 259,
+   "start": [
+    14,
+    25
+   ],
+   "end": [
+    14,
+    33
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 260,
+   "start": [
+    14,
+    34
+   ],
+   "end": [
+    14,
+    42
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 261,
+   "start": [
+    14,
+    43
+   ],
+   "end": [
+    14,
+    52
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 262,
+   "start": [
+    15,
+    1
+   ],
+   "end": [
+    15,
+    15
+   ],
+   "medallions": 15,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 263,
+   "start": [
+    15,
+    16
+   ],
+   "end": [
+    15,
+    31
+   ],
+   "medallions": 16,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 264,
+   "start": [
+    15,
+    32
+   ],
+   "end": [
+    15,
+    51
+   ],
+   "medallions": 20,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 265,
+   "start": [
+    15,
+    52
+   ],
+   "end": [
+    15,
+    70
+   ],
+   "medallions": 19,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 266,
+   "start": [
+    15,
+    71
+   ],
+   "end": [
+    15,
+    90
+   ],
+   "medallions": 20,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 267,
+   "start": [
+    15,
+    91
+   ],
+   "end": [
+    16,
+    6
+   ],
+   "medallions": 15,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 268,
+   "start": [
+    16,
+    7
+   ],
+   "end": [
+    16,
+    14
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 269,
+   "start": [
+    16,
+    15
+   ],
+   "end": [
+    16,
+    26
+   ],
+   "medallions": 12,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 270,
+   "start": [
+    16,
+    27
+   ],
+   "end": [
+    16,
+    34
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 271,
+   "start": [
+    16,
+    35
+   ],
+   "end": [
+    16,
+    42
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 272,
+   "start": [
+    16,
+    43
+   ],
+   "end": [
+    16,
+    54
+   ],
+   "medallions": 12,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 273,
+   "start": [
+    16,
+    55
+   ],
+   "end": [
+    16,
+    64
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 274,
+   "start": [
+    16,
+    65
+   ],
+   "end": [
+    16,
+    72
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 275,
+   "start": [
+    16,
+    73
+   ],
+   "end": [
+    16,
+    79
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 276,
+   "start": [
+    16,
+    80
+   ],
+   "end": [
+    16,
+    87
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 277,
+   "start": [
+    16,
+    88
+   ],
+   "end": [
+    16,
+    93
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 278,
+   "start": [
+    16,
+    94
+   ],
+   "end": [
+    16,
+    102
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 279,
+   "start": [
+    16,
+    103
+   ],
+   "end": [
+    16,
+    110
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 280,
+   "start": [
+    16,
+    111
+   ],
+   "end": [
+    16,
+    118
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 281,
+   "start": [
+    16,
+    119
+   ],
+   "end": [
+    16,
+    128
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 282,
+   "start": [
+    17,
+    1
+   ],
+   "end": [
+    17,
+    7
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 283,
+   "start": [
+    17,
+    8
+   ],
+   "end": [
+    17,
+    17
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 284,
+   "start": [
+    17,
+    18
+   ],
+   "end": [
+    17,
+    27
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 285,
+   "start": [
+    17,
+    28
+   ],
+   "end": [
+    17,
+    38
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 286,
+   "start": [
+    17,
+    39
+   ],
+   "end": [
+    17,
+    49
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 287,
+   "start": [
+    17,
+    50
+   ],
+   "end": [
+    17,
+    58
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 288,
+   "start": [
+    17,
+    59
+   ],
+   "end": [
+    17,
+    66
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 289,
+   "start": [
+    17,
+    67
+   ],
+   "end": [
+    17,
+    75
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 290,
+   "start": [
+    17,
+    76
+   ],
+   "end": [
+    17,
+    86
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 291,
+   "start": [
+    17,
+    87
+   ],
+   "end": [
+    17,
+    96
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 292,
+   "start": [
+    17,
+    97
+   ],
+   "end": [
+    17,
+    104
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 293,
+   "start": [
+    17,
+    105
+   ],
+   "end": [
+    18,
+    4
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 294,
+   "start": [
+    18,
+    5
+   ],
+   "end": [
+    18,
+    15
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 295,
+   "start": [
+    18,
+    16
+   ],
+   "end": [
+    18,
+    20
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 296,
+   "start": [
+    18,
+    21
+   ],
+   "end": [
+    18,
+    27
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 297,
+   "start": [
+    18,
+    28
+   ],
+   "end": [
+    18,
+    34
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 298,
+   "start": [
+    18,
+    35
+   ],
+   "end": [
+    18,
+    45
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 299,
+   "start": [
+    18,
+    46
+   ],
+   "end": [
+    18,
+    53
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 300,
+   "start": [
+    18,
+    54
+   ],
+   "end": [
+    18,
+    61
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 301,
+   "start": [
+    18,
+    62
+   ],
+   "end": [
+    18,
+    74
+   ],
+   "medallions": 13,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 302,
+   "start": [
+    18,
+    75
+   ],
+   "end": [
+    18,
+    83
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 303,
+   "start": [
+    18,
+    84
+   ],
+   "end": [
+    18,
+    97
+   ],
+   "medallions": 14,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 304,
+   "start": [
+    18,
+    98
+   ],
+   "end": [
+    18,
+    110
+   ],
+   "medallions": 13,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 305,
+   "start": [
+    19,
+    1
+   ],
+   "end": [
+    19,
+    11
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 306,
+   "start": [
+    19,
+    12
+   ],
+   "end": [
+    19,
+    25
+   ],
+   "medallions": 14,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 307,
+   "start": [
+    19,
+    26
+   ],
+   "end": [
+    19,
+    38
+   ],
+   "medallions": 13,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 308,
+   "start": [
+    19,
+    39
+   ],
+   "end": [
+    19,
+    51
+   ],
+   "medallions": 13,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 309,
+   "start": [
+    19,
+    52
+   ],
+   "end": [
+    19,
+    64
+   ],
+   "medallions": 13,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 310,
+   "start": [
+    19,
+    65
+   ],
+   "end": [
+    19,
+    76
+   ],
+   "medallions": 12,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 311,
+   "start": [
+    19,
+    77
+   ],
+   "end": [
+    19,
+    95
+   ],
+   "medallions": 19,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 312,
+   "start": [
+    19,
+    96
+   ],
+   "end": [
+    20,
+    12
+   ],
+   "medallions": 15,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 313,
+   "start": [
+    20,
+    13
+   ],
+   "end": [
+    20,
+    37
+   ],
+   "medallions": 25,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 314,
+   "start": [
+    20,
+    38
+   ],
+   "end": [
+    20,
+    51
+   ],
+   "medallions": 14,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 315,
+   "start": [
+    20,
+    52
+   ],
+   "end": [
+    20,
+    64
+   ],
+   "medallions": 13,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 316,
+   "start": [
+    20,
+    65
+   ],
+   "end": [
+    20,
+    76
+   ],
+   "medallions": 12,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 317,
+   "start": [
+    20,
+    77
+   ],
+   "end": [
+    20,
+    87
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 318,
+   "start": [
+    20,
+    88
+   ],
+   "end": [
+    20,
+    98
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 319,
+   "start": [
+    20,
+    99
+   ],
+   "end": [
+    20,
+    113
+   ],
+   "medallions": 15,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 320,
+   "start": [
+    20,
+    114
+   ],
+   "end": [
+    20,
+    125
+   ],
+   "medallions": 12,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 321,
+   "start": [
+    20,
+    126
+   ],
+   "end": [
+    20,
+    135
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 322,
+   "start": [
+    21,
+    1
+   ],
+   "end": [
+    21,
+    10
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 323,
+   "start": [
+    21,
+    11
+   ],
+   "end": [
+    21,
+    24
+   ],
+   "medallions": 14,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 324,
+   "start": [
+    21,
+    25
+   ],
+   "end": [
+    21,
+    35
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 325,
+   "start": [
+    21,
+    36
+   ],
+   "end": [
+    21,
+    44
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 326,
+   "start": [
+    21,
+    45
+   ],
+   "end": [
+    21,
+    57
+   ],
+   "medallions": 13,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 327,
+   "start": [
+    21,
+    58
+   ],
+   "end": [
+    21,
+    72
+   ],
+   "medallions": 15,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 328,
+   "start": [
+    21,
+    73
+   ],
+   "end": [
+    21,
+    81
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 329,
+   "start": [
+    21,
+    82
+   ],
+   "end": [
+    21,
+    90
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 330,
+   "start": [
+    21,
+    91
+   ],
+   "end": [
+    21,
+    101
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 331,
+   "start": [
+    21,
+    102
+   ],
+   "end": [
+    21,
+    112
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 332,
+   "start": [
+    22,
+    1
+   ],
+   "end": [
+    22,
+    5
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 333,
+   "start": [
+    22,
+    6
+   ],
+   "end": [
+    22,
+    15
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 334,
+   "start": [
+    22,
+    16
+   ],
+   "end": [
+    22,
+    23
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 335,
+   "start": [
+    22,
+    24
+   ],
+   "end": [
+    22,
+    30
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 336,
+   "start": [
+    22,
+    31
+   ],
+   "end": [
+    22,
+    38
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 337,
+   "start": [
+    22,
+    39
+   ],
+   "end": [
+    22,
+    46
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 338,
+   "start": [
+    22,
+    47
+   ],
+   "end": [
+    22,
+    55
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 339,
+   "start": [
+    22,
+    56
+   ],
+   "end": [
+    22,
+    64
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 340,
+   "start": [
+    22,
+    65
+   ],
+   "end": [
+    22,
+    72
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 341,
+   "start": [
+    22,
+    73
+   ],
+   "end": [
+    22,
+    78
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 342,
+   "start": [
+    23,
+    1
+   ],
+   "end": [
+    23,
+    17
+   ],
+   "medallions": 17,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 343,
+   "start": [
+    23,
+    18
+   ],
+   "end": [
+    23,
+    27
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 344,
+   "start": [
+    23,
+    28
+   ],
+   "end": [
+    23,
+    42
+   ],
+   "medallions": 15,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 345,
+   "start": [
+    23,
+    43
+   ],
+   "end": [
+    23,
+    59
+   ],
+   "medallions": 17,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 346,
+   "start": [
+    23,
+    60
+   ],
+   "end": [
+    23,
+    74
+   ],
+   "medallions": 15,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 347,
+   "start": [
+    23,
+    75
+   ],
+   "end": [
+    23,
+    89
+   ],
+   "medallions": 15,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 348,
+   "start": [
+    23,
+    90
+   ],
+   "end": [
+    23,
+    104
+   ],
+   "medallions": 15,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 349,
+   "start": [
+    23,
+    105
+   ],
+   "end": [
+    23,
+    118
+   ],
+   "medallions": 14,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 350,
+   "start": [
+    24,
+    1
+   ],
+   "end": [
+    24,
+    10
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 351,
+   "start": [
+    24,
+    11
+   ],
+   "end": [
+    24,
+    20
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 352,
+   "start": [
+    24,
+    21
+   ],
+   "end": [
+    24,
+    27
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 353,
+   "start": [
+    24,
+    28
+   ],
+   "end": [
+    24,
+    31
+   ],
+   "medallions": 4,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 354,
+   "start": [
+    24,
+    32
+   ],
+   "end": [
+    24,
+    36
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 355,
+   "start": [
+    24,
+    37
+   ],
+   "end": [
+    24,
+    43
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 356,
+   "start": [
+    24,
+    44
+   ],
+   "end": [
+    24,
+    53
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 357,
+   "start": [
+    24,
+    54
+   ],
+   "end": [
+    24,
+    58
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 358,
+   "start": [
+    24,
+    59
+   ],
+   "end": [
+    24,
+    61
+   ],
+   "medallions": 3,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 359,
+   "start": [
+    24,
+    62
+   ],
+   "end": [
+    25,
+    2
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 360,
+   "start": [
+    25,
+    3
+   ],
+   "end": [
+    25,
+    11
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 361,
+   "start": [
+    25,
+    12
+   ],
+   "end": [
+    25,
+    20
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 362,
+   "start": [
+    25,
+    21
+   ],
+   "end": [
+    25,
+    32
+   ],
+   "medallions": 12,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 363,
+   "start": [
+    25,
+    33
+   ],
+   "end": [
+    25,
+    43
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 364,
+   "start": [
+    25,
+    44
+   ],
+   "end": [
+    25,
+    55
+   ],
+   "medallions": 12,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 365,
+   "start": [
+    25,
+    56
+   ],
+   "end": [
+    25,
+    67
+   ],
+   "medallions": 12,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 366,
+   "start": [
+    25,
+    68
+   ],
+   "end": [
+    25,
+    77
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 367,
+   "start": [
+    26,
+    1
+   ],
+   "end": [
+    26,
+    19
+   ],
+   "medallions": 19,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 368,
+   "start": [
+    26,
+    20
+   ],
+   "end": [
+    26,
+    39
+   ],
+   "medallions": 20,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 369,
+   "start": [
+    26,
+    40
+   ],
+   "end": [
+    26,
+    60
+   ],
+   "medallions": 21,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 370,
+   "start": [
+    26,
+    61
+   ],
+   "end": [
+    26,
+    83
+   ],
+   "medallions": 23,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 371,
+   "start": [
+    26,
+    84
+   ],
+   "end": [
+    26,
+    111
+   ],
+   "medallions": 28,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 372,
+   "start": [
+    26,
+    112
+   ],
+   "end": [
+    26,
+    136
+   ],
+   "medallions": 25,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 373,
+   "start": [
+    26,
+    137
+   ],
+   "end": [
+    26,
+    159
+   ],
+   "medallions": 23,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 374,
+   "start": [
+    26,
+    160
+   ],
+   "end": [
+    26,
+    183
+   ],
+   "medallions": 24,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 375,
+   "start": [
+    26,
+    184
+   ],
+   "end": [
+    26,
+    206
+   ],
+   "medallions": 23,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 376,
+   "start": [
+    26,
+    207
+   ],
+   "end": [
+    26,
+    227
+   ],
+   "medallions": 21,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 377,
+   "start": [
+    27,
+    1
+   ],
+   "end": [
+    27,
+    13
+   ],
+   "medallions": 13,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 378,
+   "start": [
+    27,
+    14
+   ],
+   "end": [
+    27,
+    22
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 379,
+   "start": [
+    27,
+    23
+   ],
+   "end": [
+    27,
+    35
+   ],
+   "medallions": 13,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 380,
+   "start": [
+    27,
+    36
+   ],
+   "end": [
+    27,
+    44
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 381,
+   "start": [
+    27,
+    45
+   ],
+   "end": [
+    27,
+    55
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 382,
+   "start": [
+    27,
+    56
+   ],
+   "end": [
+    27,
+    63
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 383,
+   "start": [
+    27,
+    64
+   ],
+   "end": [
+    27,
+    76
+   ],
+   "medallions": 13,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 384,
+   "start": [
+    27,
+    77
+   ],
+   "end": [
+    27,
+    88
+   ],
+   "medallions": 12,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 385,
+   "start": [
+    27,
+    89
+   ],
+   "end": [
+    28,
+    5
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 386,
+   "start": [
+    28,
+    6
+   ],
+   "end": [
+    28,
+    13
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 387,
+   "start": [
+    28,
+    14
+   ],
+   "end": [
+    28,
+    21
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 388,
+   "start": [
+    28,
+    22
+   ],
+   "end": [
+    28,
+    28
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 389,
+   "start": [
+    28,
+    29
+   ],
+   "end": [
+    28,
+    35
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 390,
+   "start": [
+    28,
+    36
+   ],
+   "end": [
+    28,
+    43
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 391,
+   "start": [
+    28,
+    44
+   ],
+   "end": [
+    28,
+    50
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 392,
+   "start": [
+    28,
+    51
+   ],
+   "end": [
+    28,
+    59
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 393,
+   "start": [
+    28,
+    60
+   ],
+   "end": [
+    28,
+    70
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 394,
+   "start": [
+    28,
+    71
+   ],
+   "end": [
+    28,
+    77
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 395,
+   "start": [
+    28,
+    78
+   ],
+   "end": [
+    28,
+    84
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 396,
+   "start": [
+    28,
+    85
+   ],
+   "end": [
+    29,
+    6
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 397,
+   "start": [
+    29,
+    7
+   ],
+   "end": [
+    29,
+    14
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 398,
+   "start": [
+    29,
+    15
+   ],
+   "end": [
+    29,
+    23
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 399,
+   "start": [
+    29,
+    24
+   ],
+   "end": [
+    29,
+    30
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 400,
+   "start": [
+    29,
+    31
+   ],
+   "end": [
+    29,
+    38
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 401,
+   "start": [
+    29,
+    39
+   ],
+   "end": [
+    29,
+    45
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 402,
+   "start": [
+    29,
+    46
+   ],
+   "end": [
+    29,
+    52
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 403,
+   "start": [
+    29,
+    53
+   ],
+   "end": [
+    29,
+    63
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 404,
+   "start": [
+    29,
+    64
+   ],
+   "end": [
+    30,
+    5
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 405,
+   "start": [
+    30,
+    6
+   ],
+   "end": [
+    30,
+    15
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 406,
+   "start": [
+    30,
+    16
+   ],
+   "end": [
+    30,
+    24
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 407,
+   "start": [
+    30,
+    25
+   ],
+   "end": [
+    30,
+    32
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 408,
+   "start": [
+    30,
+    33
+   ],
+   "end": [
+    30,
+    41
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 409,
+   "start": [
+    30,
+    42
+   ],
+   "end": [
+    30,
+    50
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 410,
+   "start": [
+    30,
+    51
+   ],
+   "end": [
+    30,
+    60
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 411,
+   "start": [
+    31,
+    1
+   ],
+   "end": [
+    31,
+    11
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 412,
+   "start": [
+    31,
+    12
+   ],
+   "end": [
+    31,
+    19
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 413,
+   "start": [
+    31,
+    20
+   ],
+   "end": [
+    31,
+    28
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 414,
+   "start": [
+    31,
+    29
+   ],
+   "end": [
+    31,
+    34
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 415,
+   "start": [
+    32,
+    1
+   ],
+   "end": [
+    32,
+    11
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 416,
+   "start": [
+    32,
+    12
+   ],
+   "end": [
+    32,
+    20
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 417,
+   "start": [
+    32,
+    21
+   ],
+   "end": [
+    32,
+    30
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 418,
+   "start": [
+    33,
+    1
+   ],
+   "end": [
+    33,
+    6
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 419,
+   "start": [
+    33,
+    7
+   ],
+   "end": [
+    33,
+    15
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 420,
+   "start": [
+    33,
+    16
+   ],
+   "end": [
+    33,
+    22
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 421,
+   "start": [
+    33,
+    23
+   ],
+   "end": [
+    33,
+    30
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 422,
+   "start": [
+    33,
+    31
+   ],
+   "end": [
+    33,
+    35
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 423,
+   "start": [
+    33,
+    36
+   ],
+   "end": [
+    33,
+    43
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 424,
+   "start": [
+    33,
+    44
+   ],
+   "end": [
+    33,
+    50
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 425,
+   "start": [
+    33,
+    51
+   ],
+   "end": [
+    33,
+    54
+   ],
+   "medallions": 4,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 426,
+   "start": [
+    33,
+    55
+   ],
+   "end": [
+    33,
+    62
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 427,
+   "start": [
+    33,
+    63
+   ],
+   "end": [
+    33,
+    73
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 428,
+   "start": [
+    34,
+    1
+   ],
+   "end": [
+    34,
+    7
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 429,
+   "start": [
+    34,
+    8
+   ],
+   "end": [
+    34,
+    14
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 430,
+   "start": [
+    34,
+    15
+   ],
+   "end": [
+    34,
+    22
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 431,
+   "start": [
+    34,
+    23
+   ],
+   "end": [
+    34,
+    31
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 432,
+   "start": [
+    34,
+    32
+   ],
+   "end": [
+    34,
+    39
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 433,
+   "start": [
+    34,
+    40
+   ],
+   "end": [
+    34,
+    48
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 434,
+   "start": [
+    34,
+    49
+   ],
+   "end": [
+    35,
+    3
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 435,
+   "start": [
+    35,
+    4
+   ],
+   "end": [
+    35,
+    11
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 436,
+   "start": [
+    35,
+    12
+   ],
+   "end": [
+    35,
+    18
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 437,
+   "start": [
+    35,
+    19
+   ],
+   "end": [
+    35,
+    30
+   ],
+   "medallions": 12,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 438,
+   "start": [
+    35,
+    31
+   ],
+   "end": [
+    35,
+    38
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 439,
+   "start": [
+    35,
+    39
+   ],
+   "end": [
+    35,
+    44
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 440,
+   "start": [
+    35,
+    45
+   ],
+   "end": [
+    36,
+    12
+   ],
+   "medallions": 13,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 441,
+   "start": [
+    36,
+    13
+   ],
+   "end": [
+    36,
+    27
+   ],
+   "medallions": 15,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 442,
+   "start": [
+    36,
+    28
+   ],
+   "end": [
+    36,
+    40
+   ],
+   "medallions": 13,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 443,
+   "start": [
+    36,
+    41
+   ],
+   "end": [
+    36,
+    54
+   ],
+   "medallions": 14,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 444,
+   "start": [
+    36,
+    55
+   ],
+   "end": [
+    36,
+    70
+   ],
+   "medallions": 16,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 445,
+   "start": [
+    36,
+    71
+   ],
+   "end": [
+    36,
+    83
+   ],
+   "medallions": 13,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 446,
+   "start": [
+    37,
+    1
+   ],
+   "end": [
+    37,
+    24
+   ],
+   "medallions": 24,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 447,
+   "start": [
+    37,
+    25
+   ],
+   "end": [
+    37,
+    51
+   ],
+   "medallions": 27,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 448,
+   "start": [
+    37,
+    52
+   ],
+   "end": [
+    37,
+    76
+   ],
+   "medallions": 25,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 449,
+   "start": [
+    37,
+    77
+   ],
+   "end": [
+    37,
+    102
+   ],
+   "medallions": 26,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 450,
+   "start": [
+    37,
+    103
+   ],
+   "end": [
+    37,
+    126
+   ],
+   "medallions": 24,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 451,
+   "start": [
+    37,
+    127
+   ],
+   "end": [
+    37,
+    153
+   ],
+   "medallions": 27,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 452,
+   "start": [
+    37,
+    154
+   ],
+   "end": [
+    37,
+    182
+   ],
+   "medallions": 29,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 453,
+   "start": [
+    38,
+    1
+   ],
+   "end": [
+    38,
+    16
+   ],
+   "medallions": 16,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 454,
+   "start": [
+    38,
+    17
+   ],
+   "end": [
+    38,
+    26
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 455,
+   "start": [
+    38,
+    27
+   ],
+   "end": [
+    38,
+    42
+   ],
+   "medallions": 16,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 456,
+   "start": [
+    38,
+    43
+   ],
+   "end": [
+    38,
+    61
+   ],
+   "medallions": 19,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 457,
+   "start": [
+    38,
+    62
+   ],
+   "end": [
+    38,
+    83
+   ],
+   "medallions": 22,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 458,
+   "start": [
+    38,
+    84
+   ],
+   "end": [
+    39,
+    5
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 459,
+   "start": [
+    39,
+    6
+   ],
+   "end": [
+    39,
+    10
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 460,
+   "start": [
+    39,
+    11
+   ],
+   "end": [
+    39,
+    21
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 461,
+   "start": [
+    39,
+    22
+   ],
+   "end": [
+    39,
+    31
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 462,
+   "start": [
+    39,
+    32
+   ],
+   "end": [
+    39,
+    40
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 463,
+   "start": [
+    39,
+    41
+   ],
+   "end": [
+    39,
+    47
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 464,
+   "start": [
+    39,
+    48
+   ],
+   "end": [
+    39,
+    56
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 465,
+   "start": [
+    39,
+    57
+   ],
+   "end": [
+    39,
+    67
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 466,
+   "start": [
+    39,
+    68
+   ],
+   "end": [
+    39,
+    75
+   ],
+   "medallions": 8,
+   "matches_qpc": false,
+   "flags": [],
+   "probes": [
+    "probe-466-bottom.png",
+    "probe-467-top.png"
+   ]
+  },
+  {
+   "page": 467,
+   "start": [
+    40,
+    1
+   ],
+   "end": [
+    40,
+    7
+   ],
+   "medallions": 7,
+   "matches_qpc": false,
+   "flags": [],
+   "probes": [
+    "probe-467-bottom.png",
+    "probe-468-top.png"
+   ]
+  },
+  {
+   "page": 468,
+   "start": [
+    40,
+    8
+   ],
+   "end": [
+    40,
+    16
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 469,
+   "start": [
+    40,
+    17
+   ],
+   "end": [
+    40,
+    25
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 470,
+   "start": [
+    40,
+    26
+   ],
+   "end": [
+    40,
+    33
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 471,
+   "start": [
+    40,
+    34
+   ],
+   "end": [
+    40,
+    40
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 472,
+   "start": [
+    40,
+    41
+   ],
+   "end": [
+    40,
+    49
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 473,
+   "start": [
+    40,
+    50
+   ],
+   "end": [
+    40,
+    58
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 474,
+   "start": [
+    40,
+    59
+   ],
+   "end": [
+    40,
+    66
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 475,
+   "start": [
+    40,
+    67
+   ],
+   "end": [
+    40,
+    77
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 476,
+   "start": [
+    40,
+    78
+   ],
+   "end": [
+    40,
+    85
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 477,
+   "start": [
+    41,
+    1
+   ],
+   "end": [
+    41,
+    11
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 478,
+   "start": [
+    41,
+    12
+   ],
+   "end": [
+    41,
+    20
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 479,
+   "start": [
+    41,
+    21
+   ],
+   "end": [
+    41,
+    29
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 480,
+   "start": [
+    41,
+    30
+   ],
+   "end": [
+    41,
+    38
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 481,
+   "start": [
+    41,
+    39
+   ],
+   "end": [
+    41,
+    46
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 482,
+   "start": [
+    41,
+    47
+   ],
+   "end": [
+    41,
+    54
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 483,
+   "start": [
+    42,
+    1
+   ],
+   "end": [
+    42,
+    10
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 484,
+   "start": [
+    42,
+    11
+   ],
+   "end": [
+    42,
+    15
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 485,
+   "start": [
+    42,
+    16
+   ],
+   "end": [
+    42,
+    22
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 486,
+   "start": [
+    42,
+    23
+   ],
+   "end": [
+    42,
+    31
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 487,
+   "start": [
+    42,
+    32
+   ],
+   "end": [
+    42,
+    44
+   ],
+   "medallions": 13,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 488,
+   "start": [
+    42,
+    45
+   ],
+   "end": [
+    42,
+    51
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 489,
+   "start": [
+    42,
+    52
+   ],
+   "end": [
+    43,
+    10
+   ],
+   "medallions": 12,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 490,
+   "start": [
+    43,
+    11
+   ],
+   "end": [
+    43,
+    22
+   ],
+   "medallions": 12,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 491,
+   "start": [
+    43,
+    23
+   ],
+   "end": [
+    43,
+    33
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 492,
+   "start": [
+    43,
+    34
+   ],
+   "end": [
+    43,
+    47
+   ],
+   "medallions": 14,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 493,
+   "start": [
+    43,
+    48
+   ],
+   "end": [
+    43,
+    60
+   ],
+   "medallions": 13,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 494,
+   "start": [
+    43,
+    61
+   ],
+   "end": [
+    43,
+    73
+   ],
+   "medallions": 13,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 495,
+   "start": [
+    43,
+    74
+   ],
+   "end": [
+    43,
+    89
+   ],
+   "medallions": 16,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 496,
+   "start": [
+    44,
+    1
+   ],
+   "end": [
+    44,
+    18
+   ],
+   "medallions": 18,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 497,
+   "start": [
+    44,
+    19
+   ],
+   "end": [
+    44,
+    39
+   ],
+   "medallions": 21,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 498,
+   "start": [
+    44,
+    40
+   ],
+   "end": [
+    44,
+    59
+   ],
+   "medallions": 20,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 499,
+   "start": [
+    45,
+    1
+   ],
+   "end": [
+    45,
+    13
+   ],
+   "medallions": 12,
+   "matches_qpc": true,
+   "flags": [
+    "end_medallion_on_next_page"
+   ]
+  },
+  {
+   "page": 500,
+   "start": [
+    45,
+    14
+   ],
+   "end": [
+    45,
+    22
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": [
+    "leading_medallion_of_previous_ayah"
+   ]
+  },
+  {
+   "page": 501,
+   "start": [
+    45,
+    23
+   ],
+   "end": [
+    45,
+    32
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 502,
+   "start": [
+    45,
+    33
+   ],
+   "end": [
+    46,
+    5
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 503,
+   "start": [
+    46,
+    6
+   ],
+   "end": [
+    46,
+    14
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 504,
+   "start": [
+    46,
+    15
+   ],
+   "end": [
+    46,
+    20
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 505,
+   "start": [
+    46,
+    21
+   ],
+   "end": [
+    46,
+    28
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 506,
+   "start": [
+    46,
+    29
+   ],
+   "end": [
+    46,
+    35
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 507,
+   "start": [
+    47,
+    1
+   ],
+   "end": [
+    47,
+    11
+   ],
+   "medallions": 11,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 508,
+   "start": [
+    47,
+    12
+   ],
+   "end": [
+    47,
+    19
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 509,
+   "start": [
+    47,
+    20
+   ],
+   "end": [
+    47,
+    29
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 510,
+   "start": [
+    47,
+    30
+   ],
+   "end": [
+    47,
+    38
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 511,
+   "start": [
+    48,
+    1
+   ],
+   "end": [
+    48,
+    9
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 512,
+   "start": [
+    48,
+    10
+   ],
+   "end": [
+    48,
+    15
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 513,
+   "start": [
+    48,
+    16
+   ],
+   "end": [
+    48,
+    23
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 514,
+   "start": [
+    48,
+    24
+   ],
+   "end": [
+    48,
+    28
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 515,
+   "start": [
+    48,
+    29
+   ],
+   "end": [
+    49,
+    4
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 516,
+   "start": [
+    49,
+    5
+   ],
+   "end": [
+    49,
+    11
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 517,
+   "start": [
+    49,
+    12
+   ],
+   "end": [
+    49,
+    18
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 518,
+   "start": [
+    50,
+    1
+   ],
+   "end": [
+    50,
+    15
+   ],
+   "medallions": 15,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 519,
+   "start": [
+    50,
+    16
+   ],
+   "end": [
+    50,
+    35
+   ],
+   "medallions": 20,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 520,
+   "start": [
+    50,
+    36
+   ],
+   "end": [
+    51,
+    6
+   ],
+   "medallions": 16,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 521,
+   "start": [
+    51,
+    7
+   ],
+   "end": [
+    51,
+    30
+   ],
+   "medallions": 24,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 522,
+   "start": [
+    51,
+    31
+   ],
+   "end": [
+    51,
+    51
+   ],
+   "medallions": 21,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 523,
+   "start": [
+    51,
+    52
+   ],
+   "end": [
+    52,
+    14
+   ],
+   "medallions": 23,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 524,
+   "start": [
+    52,
+    15
+   ],
+   "end": [
+    52,
+    31
+   ],
+   "medallions": 17,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 525,
+   "start": [
+    52,
+    32
+   ],
+   "end": [
+    52,
+    49
+   ],
+   "medallions": 18,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 526,
+   "start": [
+    53,
+    1
+   ],
+   "end": [
+    53,
+    26
+   ],
+   "medallions": 26,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 527,
+   "start": [
+    53,
+    27
+   ],
+   "end": [
+    53,
+    44
+   ],
+   "medallions": 18,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 528,
+   "start": [
+    53,
+    45
+   ],
+   "end": [
+    54,
+    6
+   ],
+   "medallions": 24,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 529,
+   "start": [
+    54,
+    7
+   ],
+   "end": [
+    54,
+    27
+   ],
+   "medallions": 21,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 530,
+   "start": [
+    54,
+    28
+   ],
+   "end": [
+    54,
+    49
+   ],
+   "medallions": 22,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 531,
+   "start": [
+    54,
+    50
+   ],
+   "end": [
+    55,
+    16
+   ],
+   "medallions": 22,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 532,
+   "start": [
+    55,
+    17
+   ],
+   "end": [
+    55,
+    40
+   ],
+   "medallions": 24,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 533,
+   "start": [
+    55,
+    41
+   ],
+   "end": [
+    55,
+    69
+   ],
+   "medallions": 29,
+   "matches_qpc": false,
+   "flags": [],
+   "probes": [
+    "probe-533-bottom.png",
+    "probe-534-top.png"
+   ]
+  },
+  {
+   "page": 534,
+   "start": [
+    55,
+    70
+   ],
+   "end": [
+    56,
+    16
+   ],
+   "medallions": 25,
+   "matches_qpc": false,
+   "flags": [],
+   "probes": [
+    "probe-534-bottom.png",
+    "probe-535-top.png"
+   ]
+  },
+  {
+   "page": 535,
+   "start": [
+    56,
+    17
+   ],
+   "end": [
+    56,
+    50
+   ],
+   "medallions": 34,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 536,
+   "start": [
+    56,
+    51
+   ],
+   "end": [
+    56,
+    75
+   ],
+   "medallions": 25,
+   "matches_qpc": false,
+   "flags": [],
+   "probes": [
+    "probe-536-bottom.png",
+    "probe-537-top.png"
+   ]
+  },
+  {
+   "page": 537,
+   "start": [
+    56,
+    76
+   ],
+   "end": [
+    57,
+    3
+   ],
+   "medallions": 24,
+   "matches_qpc": false,
+   "flags": [],
+   "probes": [
+    "probe-537-bottom.png",
+    "probe-538-top.png"
+   ]
+  },
+  {
+   "page": 538,
+   "start": [
+    57,
+    4
+   ],
+   "end": [
+    57,
+    11
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 539,
+   "start": [
+    57,
+    12
+   ],
+   "end": [
+    57,
+    18
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 540,
+   "start": [
+    57,
+    19
+   ],
+   "end": [
+    57,
+    24
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 541,
+   "start": [
+    57,
+    25
+   ],
+   "end": [
+    57,
+    29
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 542,
+   "start": [
+    58,
+    1
+   ],
+   "end": [
+    58,
+    6
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 543,
+   "start": [
+    58,
+    7
+   ],
+   "end": [
+    58,
+    11
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 544,
+   "start": [
+    58,
+    12
+   ],
+   "end": [
+    58,
+    21
+   ],
+   "medallions": 10,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 545,
+   "start": [
+    58,
+    22
+   ],
+   "end": [
+    59,
+    3
+   ],
+   "medallions": 4,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 546,
+   "start": [
+    59,
+    4
+   ],
+   "end": [
+    59,
+    9
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 547,
+   "start": [
+    59,
+    10
+   ],
+   "end": [
+    59,
+    16
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 548,
+   "start": [
+    59,
+    17
+   ],
+   "end": [
+    59,
+    24
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 549,
+   "start": [
+    60,
+    1
+   ],
+   "end": [
+    60,
+    5
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 550,
+   "start": [
+    60,
+    6
+   ],
+   "end": [
+    60,
+    11
+   ],
+   "medallions": 6,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 551,
+   "start": [
+    60,
+    12
+   ],
+   "end": [
+    61,
+    5
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 552,
+   "start": [
+    61,
+    6
+   ],
+   "end": [
+    61,
+    14
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 553,
+   "start": [
+    62,
+    1
+   ],
+   "end": [
+    62,
+    8
+   ],
+   "medallions": 8,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 554,
+   "start": [
+    62,
+    9
+   ],
+   "end": [
+    63,
+    4
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 555,
+   "start": [
+    63,
+    5
+   ],
+   "end": [
+    63,
+    11
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 556,
+   "start": [
+    64,
+    1
+   ],
+   "end": [
+    64,
+    9
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 557,
+   "start": [
+    64,
+    10
+   ],
+   "end": [
+    64,
+    18
+   ],
+   "medallions": 9,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 558,
+   "start": [
+    65,
+    1
+   ],
+   "end": [
+    65,
+    5
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 559,
+   "start": [
+    65,
+    6
+   ],
+   "end": [
+    65,
+    12
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 560,
+   "start": [
+    66,
+    1
+   ],
+   "end": [
+    66,
+    7
+   ],
+   "medallions": 7,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 561,
+   "start": [
+    66,
+    8
+   ],
+   "end": [
+    66,
+    12
+   ],
+   "medallions": 5,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 562,
+   "start": [
+    67,
+    1
+   ],
+   "end": [
+    67,
+    10
+   ],
+   "medallions": 10,
+   "matches_qpc": false,
+   "flags": [],
+   "probes": [
+    "probe-562-bottom.png",
+    "probe-563-top.png"
+   ]
+  },
+  {
+   "page": 563,
+   "start": [
+    67,
+    11
+   ],
+   "end": [
+    67,
+    26
+   ],
+   "medallions": 16,
+   "matches_qpc": false,
+   "flags": [],
+   "probes": [
+    "probe-563-bottom.png",
+    "probe-564-top.png"
+   ]
+  },
+  {
+   "page": 564,
+   "start": [
+    67,
+    27
+   ],
+   "end": [
+    68,
+    15
+   ],
+   "medallions": 19,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 565,
+   "start": [
+    68,
+    16
+   ],
+   "end": [
+    68,
+    42
+   ],
+   "medallions": 27,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 566,
+   "start": [
+    68,
+    43
+   ],
+   "end": [
+    69,
+    8
+   ],
+   "medallions": 18,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 567,
+   "start": [
+    69,
+    9
+   ],
+   "end": [
+    69,
+    34
+   ],
+   "medallions": 26,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 568,
+   "start": [
+    69,
+    35
+   ],
+   "end": [
+    70,
+    10
+   ],
+   "medallions": 28,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 569,
+   "start": [
+    70,
+    11
+   ],
+   "end": [
+    70,
+    39
+   ],
+   "medallions": 29,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 570,
+   "start": [
+    70,
+    40
+   ],
+   "end": [
+    71,
+    10
+   ],
+   "medallions": 15,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 571,
+   "start": [
+    71,
+    11
+   ],
+   "end": [
+    71,
+    28
+   ],
+   "medallions": 18,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 572,
+   "start": [
+    72,
+    1
+   ],
+   "end": [
+    72,
+    13
+   ],
+   "medallions": 13,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 573,
+   "start": [
+    72,
+    14
+   ],
+   "end": [
+    72,
+    28
+   ],
+   "medallions": 15,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 574,
+   "start": [
+    73,
+    1
+   ],
+   "end": [
+    73,
+    19
+   ],
+   "medallions": 19,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 575,
+   "start": [
+    73,
+    20
+   ],
+   "end": [
+    74,
+    17
+   ],
+   "medallions": 18,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 576,
+   "start": [
+    74,
+    18
+   ],
+   "end": [
+    74,
+    47
+   ],
+   "medallions": 30,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 577,
+   "start": [
+    74,
+    48
+   ],
+   "end": [
+    75,
+    19
+   ],
+   "medallions": 28,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 578,
+   "start": [
+    75,
+    20
+   ],
+   "end": [
+    76,
+    4
+   ],
+   "medallions": 25,
+   "matches_qpc": false,
+   "flags": [],
+   "probes": [
+    "probe-578-bottom.png",
+    "probe-579-top.png"
+   ]
+  },
+  {
+   "page": 579,
+   "start": [
+    76,
+    5
+   ],
+   "end": [
+    76,
+    25
+   ],
+   "medallions": 21,
+   "matches_qpc": false,
+   "flags": [],
+   "probes": [
+    "probe-579-bottom.png",
+    "probe-580-top.png"
+   ]
+  },
+  {
+   "page": 580,
+   "start": [
+    76,
+    26
+   ],
+   "end": [
+    77,
+    19
+   ],
+   "medallions": 25,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 581,
+   "start": [
+    77,
+    20
+   ],
+   "end": [
+    77,
+    50
+   ],
+   "medallions": 31,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 582,
+   "start": [
+    78,
+    1
+   ],
+   "end": [
+    78,
+    30
+   ],
+   "medallions": 30,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 583,
+   "start": [
+    78,
+    31
+   ],
+   "end": [
+    79,
+    15
+   ],
+   "medallions": 25,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 584,
+   "start": [
+    79,
+    16
+   ],
+   "end": [
+    79,
+    46
+   ],
+   "medallions": 31,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 585,
+   "start": [
+    80,
+    1
+   ],
+   "end": [
+    80,
+    42
+   ],
+   "medallions": 42,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 586,
+   "start": [
+    81,
+    1
+   ],
+   "end": [
+    81,
+    29
+   ],
+   "medallions": 29,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 587,
+   "start": [
+    82,
+    1
+   ],
+   "end": [
+    83,
+    6
+   ],
+   "medallions": 25,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 588,
+   "start": [
+    83,
+    7
+   ],
+   "end": [
+    83,
+    36
+   ],
+   "medallions": 30,
+   "matches_qpc": false,
+   "flags": [],
+   "probes": [
+    "probe-588-bottom.png",
+    "probe-589-top.png"
+   ]
+  },
+  {
+   "page": 589,
+   "start": [
+    84,
+    1
+   ],
+   "end": [
+    84,
+    25
+   ],
+   "medallions": 25,
+   "matches_qpc": false,
+   "flags": [],
+   "probes": [
+    "probe-589-bottom.png",
+    "probe-590-top.png"
+   ]
+  },
+  {
+   "page": 590,
+   "start": [
+    85,
+    1
+   ],
+   "end": [
+    85,
+    22
+   ],
+   "medallions": 22,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 591,
+   "start": [
+    86,
+    1
+   ],
+   "end": [
+    87,
+    15
+   ],
+   "medallions": 32,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 592,
+   "start": [
+    87,
+    16
+   ],
+   "end": [
+    88,
+    26
+   ],
+   "medallions": 30,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 593,
+   "start": [
+    89,
+    1
+   ],
+   "end": [
+    89,
+    23
+   ],
+   "medallions": 23,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 594,
+   "start": [
+    89,
+    24
+   ],
+   "end": [
+    90,
+    20
+   ],
+   "medallions": 27,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 595,
+   "start": [
+    91,
+    1
+   ],
+   "end": [
+    92,
+    14
+   ],
+   "medallions": 29,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 596,
+   "start": [
+    92,
+    15
+   ],
+   "end": [
+    94,
+    8
+   ],
+   "medallions": 26,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 597,
+   "start": [
+    95,
+    1
+   ],
+   "end": [
+    96,
+    19
+   ],
+   "medallions": 27,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 598,
+   "start": [
+    97,
+    1
+   ],
+   "end": [
+    98,
+    7
+   ],
+   "medallions": 12,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 599,
+   "start": [
+    98,
+    8
+   ],
+   "end": [
+    100,
+    11
+   ],
+   "medallions": 20,
+   "matches_qpc": false,
+   "flags": [],
+   "probes": [
+    "probe-599-bottom.png",
+    "probe-600-top.png"
+   ]
+  },
+  {
+   "page": 600,
+   "start": [
+    101,
+    1
+   ],
+   "end": [
+    102,
+    8
+   ],
+   "medallions": 19,
+   "matches_qpc": false,
+   "flags": [],
+   "probes": [
+    "probe-600-bottom.png",
+    "probe-601-top.png"
+   ]
+  },
+  {
+   "page": 601,
+   "start": [
+    103,
+    1
+   ],
+   "end": [
+    105,
+    5
+   ],
+   "medallions": 17,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 602,
+   "start": [
+    106,
+    1
+   ],
+   "end": [
+    108,
+    3
+   ],
+   "medallions": 14,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 603,
+   "start": [
+    109,
+    1
+   ],
+   "end": [
+    111,
+    5
+   ],
+   "medallions": 14,
+   "matches_qpc": true,
+   "flags": []
+  },
+  {
+   "page": 604,
+   "start": [
+    112,
+    1
+   ],
+   "end": [
+    114,
+    6
+   ],
+   "medallions": 15,
+   "matches_qpc": true,
+   "flags": []
+  }
+ ]
+}

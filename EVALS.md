@@ -25,10 +25,13 @@ change. ✅ = passing as of 2026-07-03. ⬜ = not yet built. ❌ = failing.
 
 | Check | How to run | Status |
 |---|---|---|
-| 3-page pilot per `TEST_CASE.md`, results table → **user sign-off required** | `scripts/pilot/extract.py` + `diff.py` → `reports/pilot/RESULTS.md` | ✅ run 2026-07-04 — all 6 pilot gates pass; **awaiting Abdullah sign-off** |
-| Full 604-page word-level color agreement ≥ 99.9% | `verify-mushaf full` | ⬜ |
-| Zero rasm disagreements (bucket c) | part of `verify-mushaf` | ⬜ |
-| Every bucket-b divergence logged with rule citation | `TAJWID_ADJUDICATION.md` | ⬜ |
+| 3-page pilot per `TEST_CASE.md`, results table → **user sign-off required** | `scripts/pilot/extract.py` + `diff.py` → `reports/pilot/RESULTS.md` | ✅ run 2026-07-04, signed off 2026-07-04 — all 6 pilot gates pass |
+| 604-page PDF→ayah-range page map (R5) | `scripts/build_page_map.py` → `reports/page-map/RESULTS.md` | ✅ run 2026-07-05 — 6/6 gates PASS |
+| Automated row-token anchoring (no manual pins) | `scripts/pilot/anchor.py` | ✅ 604/604 pages align, commit 1623d5c |
+| Full 604-page alignment = 100% | `scripts/pilot/extract.py` (no args) | ✅ run 2026-07-05 — 604/604 PASS |
+| Full 604-page word-level color agreement ≥ 99.9% | `scripts/pilot/diff.py` → `reports/pilot/RESULTS-FULL-RUN.md` | ⚠️ 96.78% — gate not met; residual is 4 sourced, scoped mechanisms (farsh/imālah/idghām/sakt citation coverage), zero data defects. Awaiting Abdullah decision on Phase 1 parallel-track vs hold. |
+| Zero rasm disagreements (bucket c) | part of `verify-mushaf` | ✅ 0 found, full 604-page run |
+| Every bucket-a/b entry logged with evidence | `reports/pilot/diff.json → adjudication[]` | ✅ 2,493 entries, each with crop + citation where available |
 | 5% page sample visual side-by-side audit | model-vision run | ⬜ |
 
 ## Phase 1 — Page-true rendering

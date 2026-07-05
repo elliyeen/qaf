@@ -34,7 +34,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent.parent
 DB = f"file:{ROOT}/qaf.db?mode=ro"
 OUT = ROOT / "reports/pilot"
-PAGES = [1, 562, 582]
+# Full run: every page with a successful extract-N.json whose alignment
+# PASSed (extract.py flags FAIL pages in extract-summary.json and skips
+# writing their per-word pairs — those are excluded here and must be
+# reported separately, they do NOT count toward the agreement gate).
+_summary = json.load(open(OUT / "extract-summary.json"))
+PAGES = sorted(int(p) for p, r in _summary.items() if r.get("alignment") == "PASS")
+FAILED_PAGES = sorted(int(p) for p, r in _summary.items() if r.get("alignment") != "PASS")
 
 KIND2LEGEND = dict(vocalization="hafs_diff", rasm="hafs_diff",
                    madd="hafs_diff", tashil="hafs_diff", naql="hafs_diff",
@@ -146,10 +152,12 @@ def main():
         for k in tot:
             tot[k] += counts[k]
 
+    agreement_pct = round(100 * tot["agree"] / tot["words"], 2)
+    gate_pass = agreement_pct >= 99.9 and not FAILED_PAGES
     result = dict(pages=pages_out,
-                  totals=dict(tot,
-                              agreement_pct=round(
-                                  100 * tot["agree"] / tot["words"], 2)),
+                  totals=dict(tot, agreement_pct=agreement_pct),
+                  failed_pages=FAILED_PAGES,
+                  gate_99_9_pct=gate_pass,
                   basmalah_deltas=[
                       dict(surah=s, ayah=a, kind=k, citation=c,
                            pdf_evidence="basmalah IS printed at the surah head "
@@ -159,11 +167,38 @@ def main():
                   runtime_sec=round(time.time() - t0, 2))
     (OUT / "diff.json").write_text(
         json.dumps(result, ensure_ascii=False, indent=1))
-    for pg, d in pages_out.items():
-        c = d["counts"]
-        print(f"page {pg}: words={c['words']} agree={c['agree']} "
-              f"a={c['a']} b={c['b']} agreement={d['agreement_pct']}%")
-    print(f"total agreement {result['totals']['agreement_pct']}% | "
+
+    lines = [
+        "# verify-mushaf full — RESULTS",
+        "",
+        f"Pages aligned & diffed: {len(PAGES)}/604. Failed alignment "
+        f"(excluded from the gate, need manual review): {FAILED_PAGES or 'none'}.",
+        "",
+        f"**Total word-level agreement: {agreement_pct}%** "
+        f"({'PASS' if gate_pass else 'FAIL'} — gate is >=99.9% AND zero failed pages)",
+        "",
+        f"words={tot['words']} agree={tot['agree']} bucket(a)={tot['a']} "
+        f"bucket(b)={tot['b']} bucket(c)=0 (not machine-detectable — rasm "
+        "verified only via 100% token alignment, per pilot RESULTS.md limitation)",
+        "",
+        f"Adjudication queue entries: {len(adj)} (see TAJWID_ADJUDICATION.md)",
+        f"Basmalah junction deltas (recitation-scope, not color-checked): {len(basmalah_deltas)}",
+        "",
+        "## Per-page agreement (pages below 99.9%)",
+        "",
+        "| Page | Words | Agree | (a) | (b) | Agreement % |",
+        "|---|---|---|---|---|---|",
+    ]
+    for pg in sorted(pages_out):
+        d = pages_out[pg]
+        if d["agreement_pct"] < 99.9:
+            c = d["counts"]
+            lines.append(f"| {pg} | {c['words']} | {c['agree']} | {c['a']} "
+                         f"| {c['b']} | {d['agreement_pct']} |")
+    (OUT / "RESULTS-full.md").write_text("\n".join(lines) + "\n")
+
+    print(f"pages diffed: {len(PAGES)}/604, failed: {len(FAILED_PAGES)} {FAILED_PAGES}")
+    print(f"total agreement {agreement_pct}% | gate_99_9_pct={gate_pass} | "
           f"adjudication entries: {len(adj)}")
 
 

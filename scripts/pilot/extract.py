@@ -44,7 +44,7 @@ PDF = ROOT / "data/reference/khalaf-an-hamzah.pdf"
 DB = f"file:{ROOT}/qaf.db?mode=ro"
 OUT = ROOT / "reports/pilot"
 
-PAGES = [1, 562, 582, 563]
+PAGE_MAP_PATH = ROOT / "data/reference/khalaf-page-map.json"
 BODY = dict(y_lo=90, y_hi=680, x_lo=80, x_hi=532)
 BLACK = 0x231F20
 LEGEND = {  # pinned from footer legend dots, RTL label order
@@ -55,14 +55,24 @@ LEGEND = {  # pinned from footer legend dots, RTL label order
     "ishmam":    (0xF2, 0x67, 0x22),   # إشمام الصاد صوت الزاي
 }
 COLOR_TOL = 40  # max RGB distance to accept a legend class
-# lines of page furniture to skip before mushaf text begins
 
-# R5 REALIZED: the islamweb edition re-flows text within surahs, so PDF page
-# N does not always hold QPC page N's ayah range (it re-syncs at surah/juz
-# boundaries). Pinned from visual evidence: PDF p562 ends at 67:10 ۝١٠
-# (probe-pdf561.png) and PDF p563 opens at 67:11 (probe-pdf562.png), while
-# QPC p562 = 67:1-12. Pages 1 and 582 match their QPC ranges.
-PDF_CONTENT = {562: ((67, 1), (67, 10)), 563: ((67, 11), (67, 26))}
+# R5: the islamweb edition re-flows text within surahs, so PDF page N does
+# not always hold QPC page N's ayah range (it re-syncs at surah/juz
+# boundaries). scripts/build_page_map.py (6/6 gates PASS, see
+# reports/page-map/RESULTS.md) computed the true per-PDF-page ayah range
+# for all 604 pages via medallion counting — load it instead of hand-pinning.
+def load_page_map():
+    m = json.loads(PAGE_MAP_PATH.read_text())
+    assert all(m["meta"]["gates"].values()), "page map gates not all PASS"
+    return {p["page"]: p for p in m["pages"]}
+
+
+PAGE_MAP = load_page_map()
+PAGES = sorted(PAGE_MAP)  # default: full 604-page run; override via CLI args
+if len(sys.argv) > 1:
+    PAGES = [int(a) for a in sys.argv[1:]]
+PDF_CONTENT = {p: (tuple(e["start"]), tuple(e["end"]))
+              for p, e in PAGE_MAP.items()}
 
 
 
@@ -134,6 +144,18 @@ def raw_boxes(rows):
         if why:
             dropped.append(dict(reason=why, n_glyphs=len(row_glyphs)))
             continue
+        # TimesNewRomanPSMT never appears in Quranic word text document-wide
+        # (surveyed all 604 pages: body-region uses of this font are only
+        # the ayah-count "(N)" parenthetical — already dropped whole-row
+        # above — plus exactly one stray artifact period, p531). Any
+        # instance reaching here is page-furniture noise, not word content.
+        row = [[g for g in f if g.get("font") != "TimesNewRomanPSMT"]
+              for f in row]
+        row = [f for f in row if f]
+        if not row:
+            dropped.append(dict(reason="stray non-Quranic glyph",
+                               n_glyphs=len(row_glyphs)))
+            continue
         words = []
         for frag in sorted(row, key=lambda f: -max(g["x1"] for g in f)):
             w = []
@@ -187,6 +209,21 @@ def main() -> int:
                 "  AND (surah < ? OR (surah = ? AND ayah <= ?)) "
                 "ORDER BY surah, ayah, position",
                 (s0, s0, a0, s1, s1, a1)).fetchall()
+            flags = PAGE_MAP.get(mushaf_page, {}).get("flags", [])
+            if "end_medallion_on_next_page" in flags:
+                # this page's last ayah's end-medallion prints at the TOP of
+                # the next page (khalaf-page-map.json note) — drop it here
+                assert expected and expected[-1][3] == "end"
+                expected = expected[:-1]
+            if "leading_medallion_of_previous_ayah" in flags:
+                # the end-medallion belonging to the PREVIOUS page's last
+                # ayah renders at the top of this page — prepend it
+                prev_end = db.execute(
+                    "SELECT surah, ayah, position, char_type, text "
+                    "FROM word_layout WHERE surah=? AND ayah=? "
+                    "AND char_type='end'", (s0, a0 - 1)).fetchall()
+                assert len(prev_end) == 1
+                expected = prev_end + expected
         else:
             expected = db.execute(
                 "SELECT surah, ayah, position, char_type, text FROM word_layout "

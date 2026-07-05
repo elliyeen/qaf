@@ -1,22 +1,33 @@
 #!/usr/bin/env python3
-"""R2: derive the Khalaf ʿan Ḥamzah data layer for the PILOT pages only
-(TEST_CASE.md — page 1 = 1:1-7, page 562 = 67:1-12, page 582 = 78:1-30).
+"""R2: derive the Khalaf ʿan Ḥamzah data layer for the FULL Qurʾān (all 114
+surahs, 6,236 ayahs). Pilot scope (TEST_CASE.md — page 1 = 1:1-7,
+page 562 = 67:1-12, page 582 = 78:1-30) is signed off (100% agreement,
+M1–M5 fixed, commit 1608271); this run widens the same engine to every surah.
 
 Path per RISKS.md R2 ruling: derive from the Hafs base + qirāʾah rules; the
 PDF is the independent oracle. EVERY divergence is one khalaf_deltas row with
 a citation and status='candidate' — nothing is 'confirmed' until adjudicated
 against the PDF by Abdullah (TEST_CASE.md Table 3).
 
+Scope split (ruled 2026-07-05, full-run authorization):
+  - Pattern rules (sakt, imālah-by-suffix/word-list, major/tāʾ idghām, edition
+    idghām-nāqiṣ policy, surah-junction basmalah) are GENERIC — they scan
+    every word in every ayah, so widening PILOT to the whole muṣḥaf is
+    mechanical and adds no new scholarly claims.
+  - STATIC (word-specific farsh al-ḥurūf vocalization deltas) stays FROZEN at
+    its 6 pilot-scope, [VERIFY]-tagged entries. Extending it further requires
+    a citable farsh source (a Shāṭibiyyah commentary or existing khilāf
+    compilation) — not yet supplied. Do not add STATIC rows from memory.
+
 ALL CITATIONS BELOW ARE FROM MEMORY AND MUST BE VERIFIED against a printed
-Shāṭibiyyah before any status moves to 'confirmed'. The full 604-page
-derivation stays gated on pilot sign-off.
+Shāṭibiyyah before any status moves to 'confirmed'.
 
 Produces:
   - khalaf_deltas rows (candidates, cited)
-  - recitation_texts rows for recitation_id=2 (pilot ayahs)
+  - recitation_texts rows for recitation_id=2 (all 6,236 ayahs)
   - word_tajweed rows for recitation_id=2 (copied Hafs layer + Khalaf marks)
   - TAJWID_ADJUDICATION.md (the adjudication queue)
-  - reports/khalaf-pilot-manifest.json
+  - reports/khalaf-full-manifest.json
 """
 import json, sqlite3, sys
 from pathlib import Path
@@ -24,9 +35,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DB = ROOT / "qaf.db"
 QUEUE = ROOT / "TAJWID_ADJUDICATION.md"
-OUT = ROOT / "reports/khalaf-pilot-manifest.json"
+OUT = ROOT / "reports/khalaf-full-manifest.json"
 
-PILOT = [(1, 1, 7), (67, 1, 12), (78, 1, 30)]   # (surah, first ayah, last ayah)
+_db_scope = sqlite3.connect(DB)
+PILOT = [(s, 1, n) for s, n in
+         _db_scope.execute("SELECT id, ayah_count FROM surahs ORDER BY id").fetchall()]
+_db_scope.close()
 
 DAGGER, SHADDA, SUKUN = "ٰ", "ّ", "ْ"
 KASRA, DAMMA = "ِ", "ُ"
@@ -353,12 +367,14 @@ rows = db.execute(
     "SELECT id, surah, ayah, position, kind, hafs, khalaf, citation, status "
     "FROM khalaf_deltas ORDER BY surah, ayah, position").fetchall()
 lines = [
-    "# TAJWID_ADJUDICATION — Khalaf ʿan Ḥamzah delta queue (pilot scope)",
+    "# TAJWID_ADJUDICATION — Khalaf ʿan Ḥamzah delta queue (full Qur'an)",
     "",
     "Every row is a **candidate** derived from qirāʾah rules (RISKS.md R2 path).",
-    "Nothing is applied beyond the pilot until Abdullah confirms it against the",
+    "Nothing is 'confirmed' until Abdullah adjudicates it against the",
     "PDF (`data/reference/khalaf-an-hamzah.pdf`). Citations are from memory and",
     "MUST be verified against a printed Shāṭibiyyah — [VERIFY] marks each one.",
+    "STATIC farsh entries are frozen at the 6 pilot-scope words; pattern-rule",
+    "candidates (sakt/imālah/idghām/basmalah) now span all 114 surahs.",
     "",
     "Rulings: edit `khalaf_deltas.status` → 'confirmed' or 'rejected', then",
     "re-run `scripts/derive_khalaf.py` consumers. Madd lengths (Ḥamzah reads",
@@ -376,7 +392,7 @@ for (i, s, a, p, kind, hafs, khalaf, cite, status) in rows:
 QUEUE.write_text("\n".join(lines) + "\n")
 
 manifest = {
-    "scope": [f"{s}:{a0}-{a1}" for s, a0, a1 in PILOT],
+    "scope": "full Qur'an (114 surahs, 6236 ayahs)",
     "khalaf_delta_candidates": delta_rows,
     "recitation_texts_rows": text_rows,
     "word_tajweed_rows_rec2":
@@ -385,8 +401,10 @@ manifest = {
         "SELECT kind, COUNT(*) FROM khalaf_deltas GROUP BY kind").fetchall()),
     "problems": problems,
     "adjudication_queue": str(QUEUE.relative_to(ROOT)),
-    "note": "full 604-page derivation gated on pilot sign-off (TEST_CASE.md)",
-    "pass": not problems and text_rows == 49 and delta_rows > 0,
+    "note": "STATIC farsh list frozen at pilot's 6 entries — pattern rules "
+            "widened to all 114 surahs; further farsh entries need a citable "
+            "source before being added",
+    "pass": not problems and text_rows == 6236 and delta_rows > 0,
 }
 OUT.write_text(json.dumps(manifest, ensure_ascii=False, indent=2))
 print(f"deltas={delta_rows} texts={text_rows} "

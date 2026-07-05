@@ -16,3 +16,8 @@ data/import/quran-morphology.txt
 # Generated release reports (archive is committed, live reports are not)
 reports/*.md
 reports/archive/
+.venv/
+.venv-pilot/
+node_modules/
+__pycache__/
+*.pyc
