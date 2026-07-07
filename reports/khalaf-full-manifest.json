@@ -1,0 +1,18 @@
+{
+  "scope": "full Qur'an (114 surahs, 6236 ayahs)",
+  "khalaf_delta_candidates": 6234,
+  "recitation_texts_rows": 6236,
+  "word_tajweed_rows_rec2": 63560,
+  "by_kind": {
+    "basmalah": 2,
+    "idgham": 161,
+    "imalah": 1423,
+    "ishmam": 2,
+    "sakt": 4641,
+    "vocalization": 5
+  },
+  "problems": [],
+  "adjudication_queue": "TAJWID_ADJUDICATION.md",
+  "note": "STATIC farsh list frozen at pilot's 6 entries — pattern rules widened to all 114 surahs; further farsh entries need a citable source before being added",
+  "pass": true
+}

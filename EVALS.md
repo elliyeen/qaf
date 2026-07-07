@@ -32,7 +32,7 @@ change. ✅ = passing as of 2026-07-03. ⬜ = not yet built. ❌ = failing.
 | Full 604-page word-level color agreement ≥ 99.9% | `scripts/pilot/diff.py` → `reports/pilot/RESULTS-FULL-RUN.md` | ⚠️ 96.78% — gate not met; residual is 4 sourced, scoped mechanisms (farsh/imālah/idghām/sakt citation coverage), zero data defects. Awaiting Abdullah decision on Phase 1 parallel-track vs hold. |
 | Zero rasm disagreements (bucket c) | part of `verify-mushaf` | ✅ 0 found, full 604-page run |
 | Every bucket-a/b entry logged with evidence | `reports/pilot/diff.json → adjudication[]` | ✅ 2,493 entries, each with crop + citation where available |
-| 5% page sample visual side-by-side audit | model-vision run | ⬜ |
+| 5% page sample visual side-by-side audit | model-vision run → `reports/pilot/visual-audit-full.md` | ✅ run 2026-07-05 — 31/604 pages (5.1%), stratified sample, all PASS |
 
 ## Phase 1 — Page-true rendering
 

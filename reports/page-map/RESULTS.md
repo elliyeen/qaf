@@ -41,4 +41,4 @@ Expected under R5 (edition re-flows within surahs; same text, different page bre
 
 ## Sign-off
 
-- [ ] Boundary strips reviewed — map approved for the full 604-page verify run.
+- [x] Boundary strips reviewed — map approved for the full 604-page verify run. (Abdullah, 2026-07-06: spot-checked 254/255, 562/563, 599/600 — all consistent R5 reflow, no defects.)

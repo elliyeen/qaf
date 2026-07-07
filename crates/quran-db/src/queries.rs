@@ -1280,3 +1280,109 @@ pub async fn recitation_ayah(
 
     Ok(Some((rec, text, source, spans, colors)))
 }
+
+// ─── Audio layer ──────────────────────────────────────────────────────────────
+
+/// Return audio metadata and all ayah-level segments for one surah.
+///
+/// `recitation` is the slug from the `recitations` table, e.g. `"khalaf"`.
+/// Returns `Err` if no audio file has been ingested for that (recitation, surah).
+pub async fn get_surah_audio(
+    pool: &SqlitePool,
+    recitation: &str,
+    surah: i32,
+) -> Result<crate::models::SurahAudio> {
+    // Fetch the audio_file row joined to the recitation slug.
+    let row: Option<(i64, String, Option<String>, Option<i32>)> = sqlx::query_as(
+        "SELECT af.id, af.file_path, af.source_url, af.duration_ms
+         FROM audio_files af
+         JOIN recitations r ON r.id = af.recitation_id
+         WHERE r.name = ? AND af.surah_id = ?",
+    )
+    .bind(recitation)
+    .bind(surah)
+    .fetch_optional(pool)
+    .await
+    .with_context(|| format!("audio_files recitation='{}' surah={}", recitation, surah))?;
+
+    let (file_id, file_path, source_url, duration_ms) = row.ok_or_else(|| {
+        anyhow::anyhow!(
+            "no audio found for recitation='{}' surah={}",
+            recitation,
+            surah
+        )
+    })?;
+
+    // Fetch all ayah-level segments in order.
+    let segments: Vec<crate::models::AudioSegment> = sqlx::query_as(
+        "SELECT ayah_number, start_ms, end_ms
+         FROM audio_segments
+         WHERE audio_file_id = ?
+         ORDER BY ayah_number",
+    )
+    .bind(file_id)
+    .fetch_all(pool)
+    .await
+    .with_context(|| format!("audio_segments file_id={}", file_id))?;
+
+    Ok(crate::models::SurahAudio {
+        recitation: recitation.to_string(),
+        surah,
+        file_path,
+        source_url,
+        duration_ms,
+        segments,
+    })
+}
+
+/// Return the seek data (file path + start/end milliseconds) for a single ayah.
+///
+/// `recitation` is the slug from the `recitations` table, e.g. `"khalaf"`.
+/// Returns `Err` if the segment has not been ingested.
+pub async fn get_ayah_audio(
+    pool: &SqlitePool,
+    recitation: &str,
+    surah: i32,
+    ayah: i32,
+) -> Result<crate::models::AyahAudio> {
+    let row: Option<(String, Option<String>, Option<i32>, i32, i32)> = sqlx::query_as(
+        "SELECT af.file_path, af.source_url, af.duration_ms,
+                seg.start_ms, seg.end_ms
+         FROM audio_files af
+         JOIN recitations   r   ON r.id            = af.recitation_id
+         JOIN audio_segments seg ON seg.audio_file_id = af.id
+         WHERE r.name = ? AND af.surah_id = ? AND seg.ayah_number = ?",
+    )
+    .bind(recitation)
+    .bind(surah)
+    .bind(ayah)
+    .fetch_optional(pool)
+    .await
+    .with_context(|| {
+        format!(
+            "ayah_audio recitation='{}' {}:{}",
+            recitation, surah, ayah
+        )
+    })?;
+
+    let (file_path, source_url, duration_ms, start_ms, end_ms) =
+        row.ok_or_else(|| {
+            anyhow::anyhow!(
+                "no audio found for recitation='{}' {}:{}",
+                recitation,
+                surah,
+                ayah
+            )
+        })?;
+
+    Ok(crate::models::AyahAudio {
+        recitation: recitation.to_string(),
+        surah,
+        ayah,
+        file_path,
+        source_url,
+        duration_ms,
+        start_ms,
+        end_ms,
+    })
+}

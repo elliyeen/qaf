@@ -21,3 +21,9 @@ reports/archive/
 node_modules/
 __pycache__/
 *.pyc
+
+# Regenerable per-page debug artifacts from scripts/pilot/extract.py + anchor.py
+# (curated summaries — RESULTS*.md, diff.json, blobs.json, visual-audit*.md — stay tracked)
+reports/pilot/extract-*.json
+reports/pilot/crops/
+reports/pilot/*.png
