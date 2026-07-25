@@ -1,0 +1,920 @@
+{
+ "recitation": "khalaf_abdur_rashid_sufi",
+ "files": [
+  {
+   "surah": 1,
+   "path": "data/audio/khalaf/001.mp3",
+   "sha256": "e5748e1e3423a2caa97cadc22d26b859d43f6517950e0bdbbd785523706c56ad",
+   "bytes": 830952,
+   "duration_ms": 51461,
+   "segments": 7
+  },
+  {
+   "surah": 2,
+   "path": "data/audio/khalaf/002.mp3",
+   "sha256": "51ab83e1e519b53b772d733cdd92570363ec04bf1acaf93b4dc0e8c6b3f27d6b",
+   "bytes": 124343830,
+   "duration_ms": 7790341,
+   "segments": 286
+  },
+  {
+   "surah": 3,
+   "path": "data/audio/khalaf/003.mp3",
+   "sha256": "6eb2ea91d1546edf1cea5796e6e4707caa111223689b1d61905fcea9618ec6a4",
+   "bytes": 70226619,
+   "duration_ms": 4399412,
+   "segments": 200
+  },
+  {
+   "surah": 4,
+   "path": "data/audio/khalaf/004.mp3",
+   "sha256": "8fe96c9dbc5d536aa209ee69025a00b15883989cd00fa1168ea71fd06eeb3eb1",
+   "bytes": 71788909,
+   "duration_ms": 4497319,
+   "segments": 176
+  },
+  {
+   "surah": 5,
+   "path": "data/audio/khalaf/005.mp3",
+   "sha256": "9b22af8c90d8c391f2f9577d9d9f62726caa2e30354a48280af40ba88d974d23",
+   "bytes": 52963870,
+   "duration_ms": 3317655,
+   "segments": 120
+  },
+  {
+   "surah": 6,
+   "path": "data/audio/khalaf/006.mp3",
+   "sha256": "85239ef2eb8766c005ecb8ebb6cb2f1f4b623407873f728e83658c96228d19a7",
+   "bytes": 59110964,
+   "duration_ms": 3702987,
+   "segments": 165
+  },
+  {
+   "surah": 7,
+   "path": "data/audio/khalaf/007.mp3",
+   "sha256": "b8ed596d92f338178bba6b0084415c1de8e7d7c4520c4587986f96a0656de2bf",
+   "bytes": 62462603,
+   "duration_ms": 3912829,
+   "segments": 206
+  },
+  {
+   "surah": 8,
+   "path": "data/audio/khalaf/008.mp3",
+   "sha256": "84562fa56c57668fd9c5df13207f77b6446167c5881e7a729fbe5102569969ee",
+   "bytes": 23513661,
+   "duration_ms": 1472548,
+   "segments": 75
+  },
+  {
+   "surah": 9,
+   "path": "data/audio/khalaf/009.mp3",
+   "sha256": "79f640576e8911199485b0dd9469e9e2accdd4d6c163b4c4468491df36151850",
+   "bytes": 46047712,
+   "duration_ms": 2884597,
+   "segments": 129
+  },
+  {
+   "surah": 10,
+   "path": "data/audio/khalaf/010.mp3",
+   "sha256": "8dda5c76c123a5bdfeb4fc52a52b8336105db99fcd7ccc87ef7e2be9d3ea4688",
+   "bytes": 36246332,
+   "duration_ms": 2270249,
+   "segments": 109
+  },
+  {
+   "surah": 11,
+   "path": "data/audio/khalaf/011.mp3",
+   "sha256": "e40ef38aaada12161f6af42f81c12a934e82d975b88a505a020a40615fdeffc3",
+   "bytes": 36754756,
+   "duration_ms": 2302197,
+   "segments": 123
+  },
+  {
+   "surah": 12,
+   "path": "data/audio/khalaf/012.mp3",
+   "sha256": "ebb618dbeb04c7397520c96e1ee45ee9d81fa115882e09b1ae2cc5549fc8ab1b",
+   "bytes": 33599837,
+   "duration_ms": 2104476,
+   "segments": 111
+  },
+  {
+   "surah": 13,
+   "path": "data/audio/khalaf/013.mp3",
+   "sha256": "0942bafe479f9b0964548f02f77e90a31b00bb4680bbce0b253124c2c0ea7a98",
+   "bytes": 16180505,
+   "duration_ms": 1013211,
+   "segments": 43
+  },
+  {
+   "surah": 14,
+   "path": "data/audio/khalaf/014.mp3",
+   "sha256": "cba5e4148fb690da5fd532396f3a8571b880762fd565512af53c0caa9353163e",
+   "bytes": 15673016,
+   "duration_ms": 981420,
+   "segments": 52
+  },
+  {
+   "surah": 15,
+   "path": "data/audio/khalaf/015.mp3",
+   "sha256": "12a84041e48937a0f4de85b4c4b24fb7d198f4b529b61d38e071b01f4c0e46a7",
+   "bytes": 7917104,
+   "duration_ms": 818618,
+   "segments": 99
+  },
+  {
+   "surah": 16,
+   "path": "data/audio/khalaf/016.mp3",
+   "sha256": "319fd70e4cf2db4878ea923f5ef5a1837b0c306f1ddc2a81401a28e628140593",
+   "bytes": 31712501,
+   "duration_ms": 1986429,
+   "segments": 128
+  },
+  {
+   "surah": 17,
+   "path": "data/audio/khalaf/017.mp3",
+   "sha256": "dcab8aced285ba2e426e0a2994d5bcac99fb7684a2566a23d5a541447ebb0e7e",
+   "bytes": 28444996,
+   "duration_ms": 1781524,
+   "segments": 111
+  },
+  {
+   "surah": 18,
+   "path": "data/audio/khalaf/018.mp3",
+   "sha256": "31f1c86b7e9bc609d92c3ac94b0060710d88c471ff32708ed45c5ee9e8b1a0ee",
+   "bytes": 30915512,
+   "duration_ms": 1936326,
+   "segments": 110
+  },
+  {
+   "surah": 19,
+   "path": "data/audio/khalaf/019.mp3",
+   "sha256": "527f90703f29bb7ceb3aa28f281dc2d4ac7ee2ad4ef35a9e44fbb807fe4738a2",
+   "bytes": 19380457,
+   "duration_ms": 1213648,
+   "segments": 98
+  },
+  {
+   "surah": 20,
+   "path": "data/audio/khalaf/020.mp3",
+   "sha256": "f5c73fb224fefc673c93e313b36d0ca8591b9985514bcb49d937aa0146349745",
+   "bytes": 26197050,
+   "duration_ms": 1640646,
+   "segments": 135
+  },
+  {
+   "surah": 21,
+   "path": "data/audio/khalaf/021.mp3",
+   "sha256": "2ac7d82ea3b2b1245f1998f7342f02ab92c76caf3427c62a75a89951df126dc0",
+   "bytes": 23217908,
+   "duration_ms": 1454001,
+   "segments": 112
+  },
+  {
+   "surah": 22,
+   "path": "data/audio/khalaf/022.mp3",
+   "sha256": "173ed69664d6f7f000cc1995fbbc641c8f80a944473f247133f7d1826ca19047",
+   "bytes": 22893995,
+   "duration_ms": 1433887,
+   "segments": 78
+  },
+  {
+   "surah": 23,
+   "path": "data/audio/khalaf/023.mp3",
+   "sha256": "07b29d932c8f5a4eeeb79be3d296dcafbd528fafbb1c883164305df9f388a483",
+   "bytes": 20990713,
+   "duration_ms": 1314481,
+   "segments": 118
+  },
+  {
+   "surah": 24,
+   "path": "data/audio/khalaf/024.mp3",
+   "sha256": "46daf2ddd24381de90fc1622caff5973efd72dc3be173fa6629e33ab7e031d25",
+   "bytes": 27178879,
+   "duration_ms": 1702112,
+   "segments": 64
+  },
+  {
+   "surah": 25,
+   "path": "data/audio/khalaf/025.mp3",
+   "sha256": "8e7beb8f9a5c988749003d25c2251a2218f1f0940daf748f740afac001644c48",
+   "bytes": 15451072,
+   "duration_ms": 967497,
+   "segments": 77
+  },
+  {
+   "surah": 26,
+   "path": "data/audio/khalaf/026.mp3",
+   "sha256": "660acfc204ff7a4331a75ad218acd91f7ff585fdd5e937d911e7d1f0a9c56432",
+   "bytes": 24392287,
+   "duration_ms": 1527666,
+   "segments": 227
+  },
+  {
+   "surah": 27,
+   "path": "data/audio/khalaf/027.mp3",
+   "sha256": "af98010b5b5a833f50e19afb4da0bd5d01e0c7e92f5615202dde6b2223db5a29",
+   "bytes": 20660546,
+   "duration_ms": 1293740,
+   "segments": 93
+  },
+  {
+   "surah": 28,
+   "path": "data/audio/khalaf/028.mp3",
+   "sha256": "46304ab7a2215014fb4ce494f23bc39d04d8528fd85a6e9fcc77c49e798f2733",
+   "bytes": 27669899,
+   "duration_ms": 1732989,
+   "segments": 88
+  },
+  {
+   "surah": 29,
+   "path": "data/audio/khalaf/029.mp3",
+   "sha256": "98d44d35e69aec7036c40fcf48b59087eb39511daf56b5b26c639af0fe4396e1",
+   "bytes": 19131415,
+   "duration_ms": 1197949,
+   "segments": 69
+  },
+  {
+   "surah": 30,
+   "path": "data/audio/khalaf/030.mp3",
+   "sha256": "d87e5b1d8509f4b46e30d3b37d5a43282035a34bc1b4b24afa8a657efeb90139",
+   "bytes": 16377539,
+   "duration_ms": 1025436,
+   "segments": 60
+  },
+  {
+   "surah": 31,
+   "path": "data/audio/khalaf/031.mp3",
+   "sha256": "f0a9b332718d97da7e41bf965f3a5653437b0e73ad09ddf9f70bdb4963fcc090",
+   "bytes": 9855553,
+   "duration_ms": 616855,
+   "segments": 34
+  },
+  {
+   "surah": 32,
+   "path": "data/audio/khalaf/032.mp3",
+   "sha256": "4bea4701502ab45a1699d305a05ff8851a4d9aa6b2040937766b1e6ce975cc7f",
+   "bytes": 7422990,
+   "duration_ms": 464431,
+   "segments": 30
+  },
+  {
+   "surah": 33,
+   "path": "data/audio/khalaf/033.mp3",
+   "sha256": "9f91c8f9a4468634c876150843d877cdb8d7d5a353a32fa153c867cb06891d36",
+   "bytes": 25408093,
+   "duration_ms": 1591144,
+   "segments": 73
+  },
+  {
+   "surah": 34,
+   "path": "data/audio/khalaf/034.mp3",
+   "sha256": "2674d6e2e021fe0e4f295c7e2a8a8ceb20261ad76df5fde5e4d0b18c2ca3a203",
+   "bytes": 16499091,
+   "duration_ms": 1033012,
+   "segments": 54
+  },
+  {
+   "surah": 35,
+   "path": "data/audio/khalaf/035.mp3",
+   "sha256": "7c170f73f9607acea4ce9fe1516652eb746798346ed3e502d959dd1088faa521",
+   "bytes": 14790329,
+   "duration_ms": 925988,
+   "segments": 45
+  },
+  {
+   "surah": 36,
+   "path": "data/audio/khalaf/036.mp3",
+   "sha256": "129620c49c7789c7a6cab443e70d0767915e081cd7067bcbeb4fd8415e39d243",
+   "bytes": 14223732,
+   "duration_ms": 890514,
+   "segments": 83
+  },
+  {
+   "surah": 37,
+   "path": "data/audio/khalaf/037.mp3",
+   "sha256": "f5a10fc4733a9e421a3a8772b05ecd37fbe83e57069b56f24841c73026a3b1a1",
+   "bytes": 17226867,
+   "duration_ms": 1078700,
+   "segments": 182
+  },
+  {
+   "surah": 38,
+   "path": "data/audio/khalaf/038.mp3",
+   "sha256": "39a86a3674e96822f47e3f0cc7106875bd1f6ffd73f8334290aeade635396d87",
+   "bytes": 14442546,
+   "duration_ms": 904280,
+   "segments": 88
+  },
+  {
+   "surah": 39,
+   "path": "data/audio/khalaf/039.mp3",
+   "sha256": "589da79754bca7bfffb33bc31d63255b2c5f5b22af7260c5ad365a7eb1e3d873",
+   "bytes": 22547993,
+   "duration_ms": 1412075,
+   "segments": 75
+  },
+  {
+   "surah": 40,
+   "path": "data/audio/khalaf/040.mp3",
+   "sha256": "685854249ac711c9f7ab9be225e40df62269575af6306cd5b8b777d50edd0f73",
+   "bytes": 24715555,
+   "duration_ms": 1547859,
+   "segments": 85
+  },
+  {
+   "surah": 41,
+   "path": "data/audio/khalaf/041.mp3",
+   "sha256": "9a0c374905cbb998c871eb301a8d147fe673a0a1078eb0375d521a7190dbd871",
+   "bytes": 17524707,
+   "duration_ms": 1097377,
+   "segments": 54
+  },
+  {
+   "surah": 42,
+   "path": "data/audio/khalaf/042.mp3",
+   "sha256": "564c8b8009c72903eee5e8d341350452ad6e469c615e0187f3e18f39593e7155",
+   "bytes": 16397454,
+   "duration_ms": 1026742,
+   "segments": 53
+  },
+  {
+   "surah": 43,
+   "path": "data/audio/khalaf/043.mp3",
+   "sha256": "7c86bd9fbd8e612bec052d6d6b609954e14071564f7d87cc00c61c79ac6c9ae9",
+   "bytes": 16906300,
+   "duration_ms": 1058638,
+   "segments": 89
+  },
+  {
+   "surah": 44,
+   "path": "data/audio/khalaf/044.mp3",
+   "sha256": "213c50b32d1b9590179960eb820905a65adfa5261605976b1e5b07240447265c",
+   "bytes": 7061764,
+   "duration_ms": 441782,
+   "segments": 59
+  },
+  {
+   "surah": 45,
+   "path": "data/audio/khalaf/045.mp3",
+   "sha256": "d26bb03b0cbb3a15cf91992c155f7789dd0818cd846ddfac96feaffe6152928f",
+   "bytes": 9009051,
+   "duration_ms": 563826,
+   "segments": 37
+  },
+  {
+   "surah": 46,
+   "path": "data/audio/khalaf/046.mp3",
+   "sha256": "b9f822e8c430e533dad14b10c765c826331600c1a2267af81f86e6d6806e0ceb",
+   "bytes": 12726706,
+   "duration_ms": 796734,
+   "segments": 35
+  },
+  {
+   "surah": 47,
+   "path": "data/audio/khalaf/047.mp3",
+   "sha256": "effd587d3108768440117dae00168c7a119ddcc2c48b921e03d04f8b47811ac7",
+   "bytes": 10660470,
+   "duration_ms": 667376,
+   "segments": 38
+  },
+  {
+   "surah": 48,
+   "path": "data/audio/khalaf/048.mp3",
+   "sha256": "9a6de9eea14acaea621dae5216b18a7f81588b58760d9ded63b9368433abfbbe",
+   "bytes": 10376909,
+   "duration_ms": 649534,
+   "segments": 29
+  },
+  {
+   "surah": 49,
+   "path": "data/audio/khalaf/049.mp3",
+   "sha256": "26456d6393a52953e786aedb353601b0cb68f296bfa13a64c031a54aaa76ed94",
+   "bytes": 7151210,
+   "duration_ms": 447582,
+   "segments": 18
+  },
+  {
+   "surah": 50,
+   "path": "data/audio/khalaf/050.mp3",
+   "sha256": "f596ae38daa5df57c1e5fd685fb30b6e3dae2912b265ff30a8c1ef08456bda5c",
+   "bytes": 7374814,
+   "duration_ms": 461453,
+   "segments": 45
+  },
+  {
+   "surah": 51,
+   "path": "data/audio/khalaf/051.mp3",
+   "sha256": "333ab8700f4979f733e9371fc53c690feb903ef4576361ed98264658eb435518",
+   "bytes": 7845726,
+   "duration_ms": 490893,
+   "segments": 60
+  },
+  {
+   "surah": 52,
+   "path": "data/audio/khalaf/052.mp3",
+   "sha256": "66e59bee3a18ff87e1b53e14c842afa890bcfcb75940aa170638b1a3d662f27e",
+   "bytes": 6562921,
+   "duration_ms": 410592,
+   "segments": 49
+  },
+  {
+   "surah": 53,
+   "path": "data/audio/khalaf/053.mp3",
+   "sha256": "7096671f57c117757a035c4a73db9de8e1be14e323e754394964b8a7c3889568",
+   "bytes": 7018704,
+   "duration_ms": 439144,
+   "segments": 62
+  },
+  {
+   "surah": 54,
+   "path": "data/audio/khalaf/054.mp3",
+   "sha256": "d70435705d0c563dcf0fffc49c86c76026f059b0d913ab958041eea6d4892502",
+   "bytes": 7071663,
+   "duration_ms": 442618,
+   "segments": 55
+  },
+  {
+   "surah": 55,
+   "path": "data/audio/khalaf/055.mp3",
+   "sha256": "828d88495e0aa6f40a04e822a9ec9c8936edd387347f60f5c1621d579364b456",
+   "bytes": 9846906,
+   "duration_ms": 616333,
+   "segments": 78
+  },
+  {
+   "surah": 56,
+   "path": "data/audio/khalaf/056.mp3",
+   "sha256": "b30192cb353005d48e26557433b8b99b5d1dbe15fd4eeb666022b85b2a462ca2",
+   "bytes": 5127879,
+   "duration_ms": 639859,
+   "segments": 96
+  },
+  {
+   "surah": 57,
+   "path": "data/audio/khalaf/057.mp3",
+   "sha256": "a5417f8f2201b7a1bf056c3d2a45362ba3ac9623292ba9584d647e47959bdb25",
+   "bytes": 11851423,
+   "duration_ms": 741903,
+   "segments": 29
+  },
+  {
+   "surah": 58,
+   "path": "data/audio/khalaf/058.mp3",
+   "sha256": "f3ac4c8eab2f149cf1845d13c03e6d8cbfe07aeacb02d6782ac9f46e6eaf11f6",
+   "bytes": 9917490,
+   "duration_ms": 620695,
+   "segments": 22
+  },
+  {
+   "surah": 59,
+   "path": "data/audio/khalaf/059.mp3",
+   "sha256": "a7b01f1fdee70eacab504f9204985584ffb9ca995e0d66cb34a15850dfbe8d0e",
+   "bytes": 8776361,
+   "duration_ms": 549250,
+   "segments": 24
+  },
+  {
+   "surah": 60,
+   "path": "data/audio/khalaf/060.mp3",
+   "sha256": "c0b8dbbd53634af1598b4d92b61b1e2402fcfae0445c423ab44dfb9893aa3382",
+   "bytes": 7705203,
+   "duration_ms": 482089,
+   "segments": 13
+  },
+  {
+   "surah": 61,
+   "path": "data/audio/khalaf/061.mp3",
+   "sha256": "7fb9b4a4a4848e48e1caad553497ebbfd452e6f5d8e2826e234750e6ec40e77d",
+   "bytes": 4544018,
+   "duration_ms": 284081,
+   "segments": 14
+  },
+  {
+   "surah": 62,
+   "path": "data/audio/khalaf/062.mp3",
+   "sha256": "f2fdeb3d3d3ae5758b8781b1c51573e35d53c63ffaeced45097bd8e80dfd1831",
+   "bytes": 3463264,
+   "duration_ms": 216398,
+   "segments": 11
+  },
+  {
+   "surah": 63,
+   "path": "data/audio/khalaf/063.mp3",
+   "sha256": "c0848d805308f1c0c8507c140c25a1597272949619d01b4c01940508ecf3a463",
+   "bytes": 3519771,
+   "duration_ms": 219977,
+   "segments": 11
+  },
+  {
+   "surah": 64,
+   "path": "data/audio/khalaf/064.mp3",
+   "sha256": "99c1dd9f2fcfcbb8e8e7f75c9009332fcda3c41aa7d80fcd7c562a6f68b2c54f",
+   "bytes": 4619816,
+   "duration_ms": 288809,
+   "segments": 18
+  },
+  {
+   "surah": 65,
+   "path": "data/audio/khalaf/065.mp3",
+   "sha256": "38795b8d88c8038a52b31640874beff4c0c8d9ac9a439e6a29f7685e25bbd98f",
+   "bytes": 5729550,
+   "duration_ms": 358426,
+   "segments": 12
+  },
+  {
+   "surah": 66,
+   "path": "data/audio/khalaf/066.mp3",
+   "sha256": "923ce70e965f39c6aa10b65718663e380e1cd45f968afb4a425bb7379cfb98d1",
+   "bytes": 5229361,
+   "duration_ms": 327053,
+   "segments": 12
+  },
+  {
+   "surah": 67,
+   "path": "data/audio/khalaf/067.mp3",
+   "sha256": "e113d92d4264e7e624ba427013dd30ab88d8bd19c291027da0e18f86158d3057",
+   "bytes": 6435841,
+   "duration_ms": 402729,
+   "segments": 30
+  },
+  {
+   "surah": 68,
+   "path": "data/audio/khalaf/068.mp3",
+   "sha256": "f84ff971063354ce80299a2c37a356ba3c9449eb241fb4d6572c7ac45779e560",
+   "bytes": 6226406,
+   "duration_ms": 389511,
+   "segments": 52
+  },
+  {
+   "surah": 69,
+   "path": "data/audio/khalaf/069.mp3",
+   "sha256": "578dc1180e614adb01195c845160474a3681e9cd611dc52445e07f931d970d77",
+   "bytes": 6076393,
+   "duration_ms": 380055,
+   "segments": 52
+  },
+  {
+   "surah": 70,
+   "path": "data/audio/khalaf/070.mp3",
+   "sha256": "337c8be7c0a00c712df35cf15e32adb1606022ba177265170dbda97ae8ec248f",
+   "bytes": 5085915,
+   "duration_ms": 318066,
+   "segments": 44
+  },
+  {
+   "surah": 71,
+   "path": "data/audio/khalaf/071.mp3",
+   "sha256": "712330a76f46f8bd3fd22cf80b2e45612691d6514d448e4be1e5095ce9e0fa62",
+   "bytes": 4985198,
+   "duration_ms": 311719,
+   "segments": 28
+  },
+  {
+   "surah": 72,
+   "path": "data/audio/khalaf/072.mp3",
+   "sha256": "59fce508742aed59cca2ceba7734da01af9c7e9ea239eac45ca1e09429c3061e",
+   "bytes": 5878105,
+   "duration_ms": 367673,
+   "segments": 28
+  },
+  {
+   "surah": 73,
+   "path": "data/audio/khalaf/073.mp3",
+   "sha256": "57d3a66f888761c9ce48b06d25a3a74bb854e58b7d24bec83d19926a80db7f76",
+   "bytes": 4262970,
+   "duration_ms": 266475,
+   "segments": 20
+  },
+  {
+   "surah": 74,
+   "path": "data/audio/khalaf/074.mp3",
+   "sha256": "e0c493973d0812bfb89427cceb13aaaf1e2a48f35b1855eec707b5dd167853d1",
+   "bytes": 5548585,
+   "duration_ms": 347010,
+   "segments": 56
+  },
+  {
+   "surah": 75,
+   "path": "data/audio/khalaf/075.mp3",
+   "sha256": "b5157b40cbf70a1b0c958b9b397ae03c8e5614049e4227e13af4582c9843e5d8",
+   "bytes": 3742237,
+   "duration_ms": 233874,
+   "segments": 40
+  },
+  {
+   "surah": 76,
+   "path": "data/audio/khalaf/076.mp3",
+   "sha256": "b4b140a36991b3f5069da0725a31c3a881a9162fb6c41a429f6ac65376a0eca5",
+   "bytes": 5482165,
+   "duration_ms": 342909,
+   "segments": 31
+  },
+  {
+   "surah": 77,
+   "path": "data/audio/khalaf/077.mp3",
+   "sha256": "aa55fe6695fad85f4f9783a30900c5b2935ad0ddd7763ae8c9c53fa25f1b7633",
+   "bytes": 4511396,
+   "duration_ms": 282017,
+   "segments": 50
+  },
+  {
+   "surah": 78,
+   "path": "data/audio/khalaf/078.mp3",
+   "sha256": "37c7422a774c20731d7d4446b150d159d07aa4d1a08225d227cdc436cf5832d4",
+   "bytes": 4437164,
+   "duration_ms": 277368,
+   "segments": 40
+  },
+  {
+   "surah": 79,
+   "path": "data/audio/khalaf/079.mp3",
+   "sha256": "04d2924d7c2a59cffccf942174fbe52652401a040857c2c9e900ddce17d44c22",
+   "bytes": 4249205,
+   "duration_ms": 265613,
+   "segments": 46
+  },
+  {
+   "surah": 80,
+   "path": "data/audio/khalaf/080.mp3",
+   "sha256": "a93b48d49f5a31d0b839fcca36e2c8e4da7fdcea9f096da2f09e3bac3b9a910a",
+   "bytes": 3466070,
+   "duration_ms": 216633,
+   "segments": 42
+  },
+  {
+   "surah": 81,
+   "path": "data/audio/khalaf/081.mp3",
+   "sha256": "4597c77f09e2cd30613ce1e7621d067cbaa0a8d4a2252224538e56c42c5387da",
+   "bytes": 2544924,
+   "duration_ms": 158850,
+   "segments": 29
+  },
+  {
+   "surah": 82,
+   "path": "data/audio/khalaf/082.mp3",
+   "sha256": "1f1eb7054daca631362580c2c078912aac7383122c3799b52f2e7449f77863c0",
+   "bytes": 2092272,
+   "duration_ms": 130533,
+   "segments": 19
+  },
+  {
+   "surah": 83,
+   "path": "data/audio/khalaf/083.mp3",
+   "sha256": "59dabd8fff3da0eb695e76a23c235e28b5619729496cd2c25bec02f0d75c9da6",
+   "bytes": 4219500,
+   "duration_ms": 263732,
+   "segments": 36
+  },
+  {
+   "surah": 84,
+   "path": "data/audio/khalaf/084.mp3",
+   "sha256": "22166fb374fa52035cc36a406a1a0a1a802da6b35ba8316d463a6c9b9c5093a8",
+   "bytes": 2540966,
+   "duration_ms": 158641,
+   "segments": 25
+  },
+  {
+   "surah": 85,
+   "path": "data/audio/khalaf/085.mp3",
+   "sha256": "1283252bcf9f48b79af5a9e1a7fe36503f49c4595847cf7badad4aafed25aa72",
+   "bytes": 2524802,
+   "duration_ms": 157570,
+   "segments": 22
+  },
+  {
+   "surah": 86,
+   "path": "data/audio/khalaf/086.mp3",
+   "sha256": "a94dcd3991247e11a189c5d61a58724e5c177983ed8adcc46c1c00356ac4da85",
+   "bytes": 1622101,
+   "duration_ms": 101041,
+   "segments": 17
+  },
+  {
+   "surah": 87,
+   "path": "data/audio/khalaf/087.mp3",
+   "sha256": "6d8fb4db54580ba9f6ad202940aa0d1174721e81c0f41de4a9b706cd2622d1fa",
+   "bytes": 1672035,
+   "duration_ms": 104150,
+   "segments": 19
+  },
+  {
+   "surah": 88,
+   "path": "data/audio/khalaf/088.mp3",
+   "sha256": "74fa436ee6f594bdfb64b97b699d14ec2db0fd1064bf839b0239dfe2dacff53a",
+   "bytes": 2151178,
+   "duration_ms": 134164,
+   "segments": 26
+  },
+  {
+   "surah": 89,
+   "path": "data/audio/khalaf/089.mp3",
+   "sha256": "920aec0c78fb3bcb0320584acf4842fc447acd9357c5d598e2b993cc008b2be6",
+   "bytes": 3257156,
+   "duration_ms": 203467,
+   "segments": 30
+  },
+  {
+   "surah": 90,
+   "path": "data/audio/khalaf/090.mp3",
+   "sha256": "c662a5059f62f6c54ad925824623c4cbcb0c771374bb14b5959375b764212731",
+   "bytes": 1752101,
+   "duration_ms": 109165,
+   "segments": 20
+  },
+  {
+   "surah": 91,
+   "path": "data/audio/khalaf/091.mp3",
+   "sha256": "92460dc3c33e5f5ee7ad3d85d4c806bca1ddc518a546bd545ad641f915b122c8",
+   "bytes": 1337188,
+   "duration_ms": 83173,
+   "segments": 15
+  },
+  {
+   "surah": 92,
+   "path": "data/audio/khalaf/092.mp3",
+   "sha256": "b624d457634b48b618a84a8d8a0a008f3473c615be85233db2ff8295ed0e3389",
+   "bytes": 1765443,
+   "duration_ms": 110001,
+   "segments": 21
+  },
+  {
+   "surah": 93,
+   "path": "data/audio/khalaf/093.mp3",
+   "sha256": "15cb813e82d3b565bfca329e3aa0c8e6af2d94a2c3d27d9a8f971b61c9cb49e4",
+   "bytes": 1043303,
+   "duration_ms": 64783,
+   "segments": 11
+  },
+  {
+   "surah": 94,
+   "path": "data/audio/khalaf/094.mp3",
+   "sha256": "cd9a1d7eba3163ddb02d40741b75b24903e3c275dca5271505fc5a577083c4d5",
+   "bytes": 721174,
+   "duration_ms": 44643,
+   "segments": 8
+  },
+  {
+   "surah": 95,
+   "path": "data/audio/khalaf/095.mp3",
+   "sha256": "e652db8042943f4df51dfdbf4229e429172ce6ca6a7a64d97d724705fc3d894a",
+   "bytes": 850543,
+   "duration_ms": 52688,
+   "segments": 8
+  },
+  {
+   "surah": 96,
+   "path": "data/audio/khalaf/096.mp3",
+   "sha256": "5d18eb9098d03ed71c1aae775417a70da7d6fcbe1a0a8afce0f43a3e7c6fb9a7",
+   "bytes": 1742093,
+   "duration_ms": 108538,
+   "segments": 19
+  },
+  {
+   "surah": 97,
+   "path": "data/audio/khalaf/097.mp3",
+   "sha256": "a66e26909f5d23b835a82f86e951fa4cee6104cbfc38eab031d9bb246f39ce58",
+   "bytes": 913095,
+   "duration_ms": 56607,
+   "segments": 5
+  },
+  {
+   "surah": 98,
+   "path": "data/audio/khalaf/098.mp3",
+   "sha256": "e95fbc12a124347de4db188cb6e43a4d2887359958d85a3d003ecc27822f2c09",
+   "bytes": 2060270,
+   "duration_ms": 128470,
+   "segments": 8
+  },
+  {
+   "surah": 99,
+   "path": "data/audio/khalaf/099.mp3",
+   "sha256": "1e7db5fc042761935bf7086a84fdfcee8ba808e32fc505e7a5ce706723880aab",
+   "bytes": 946046,
+   "duration_ms": 58671,
+   "segments": 8
+  },
+  {
+   "surah": 100,
+   "path": "data/audio/khalaf/100.mp3",
+   "sha256": "c6b319f488b47d47cfe9e28d00d38e3bcfc4232cf2f1ae99bd84d7465f27fb64",
+   "bytes": 1054047,
+   "duration_ms": 65436,
+   "segments": 11
+  },
+  {
+   "surah": 101,
+   "path": "data/audio/khalaf/101.mp3",
+   "sha256": "240795c25c16085d7ab2559ee76a6d0f04e8773cf3281cdd6d7a7870f7c40028",
+   "bytes": 1001922,
+   "duration_ms": 62171,
+   "segments": 11
+  },
+  {
+   "surah": 102,
+   "path": "data/audio/khalaf/102.mp3",
+   "sha256": "256351081f17016cdeed4e4c12103078c0b251f451973518a2f3c16e35fd0ce9",
+   "bytes": 852638,
+   "duration_ms": 52819,
+   "segments": 8
+  },
+  {
+   "surah": 103,
+   "path": "data/audio/khalaf/103.mp3",
+   "sha256": "20d558a61e98666ac9fa95e417210602bf5356e426aff8817a34c534f9c39ca9",
+   "bytes": 487338,
+   "duration_ms": 29936,
+   "segments": 3
+  },
+  {
+   "surah": 104,
+   "path": "data/audio/khalaf/104.mp3",
+   "sha256": "84e229538e9ab451c696a75d3ff7222e7e2abe673af9cf99ad9e8aa86a2cfcda",
+   "bytes": 1018185,
+   "duration_ms": 63190,
+   "segments": 9
+  },
+  {
+   "surah": 105,
+   "path": "data/audio/khalaf/105.mp3",
+   "sha256": "60aa36fae47cee2f50a6bf2ebbdffa1603e13590e1492ce08bb902e6e384b787",
+   "bytes": 691249,
+   "duration_ms": 42710,
+   "segments": 5
+  },
+  {
+   "surah": 106,
+   "path": "data/audio/khalaf/106.mp3",
+   "sha256": "a599a339f60320db93792b2ca885d8b3318dbf6297a8ba65e14c6c429c009ecd",
+   "bytes": 598677,
+   "duration_ms": 36911,
+   "segments": 4
+  },
+  {
+   "surah": 107,
+   "path": "data/audio/khalaf/107.mp3",
+   "sha256": "64122d3758cc0da2301cd3ec0bf3a4aef1ec94fabfa31c15119d57b06cdd93a9",
+   "bytes": 808847,
+   "duration_ms": 50076,
+   "segments": 7
+  },
+  {
+   "surah": 108,
+   "path": "data/audio/khalaf/108.mp3",
+   "sha256": "c58bc4717bd337cf41ae88cf41be2b89bcf986793c405b62d58743bad9358a1f",
+   "bytes": 416037,
+   "duration_ms": 25469,
+   "segments": 3
+  },
+  {
+   "surah": 109,
+   "path": "data/audio/khalaf/109.mp3",
+   "sha256": "f58bba37288465ecfdffd362d57ad116779d09be22f42b4e174714d645f0a8e5",
+   "bytes": 888081,
+   "duration_ms": 55040,
+   "segments": 6
+  },
+  {
+   "surah": 110,
+   "path": "data/audio/khalaf/110.mp3",
+   "sha256": "2b09b3aa37ccc0b75b49561c70998cb1a31f65b47e18f78a2c30a05e0b705b03",
+   "bytes": 608268,
+   "duration_ms": 37511,
+   "segments": 3
+  },
+  {
+   "surah": 111,
+   "path": "data/audio/khalaf/111.mp3",
+   "sha256": "24a09145dca63cc5947e760e66b2b307049e67a175952c4bad3ec0bd9b2eadee",
+   "bytes": 648302,
+   "duration_ms": 40019,
+   "segments": 5
+  },
+  {
+   "surah": 112,
+   "path": "data/audio/khalaf/112.mp3",
+   "sha256": "f012633364cef0703dbba37413faab280c96e0f63a8c33d2a99b30d385db1bed",
+   "bytes": 416035,
+   "duration_ms": 25469,
+   "segments": 4
+  },
+  {
+   "surah": 113,
+   "path": "data/audio/khalaf/113.mp3",
+   "sha256": "420484095b4be1a203fe514e51446e161ad0601c8c2f774696073eac3f831f4a",
+   "bytes": 588671,
+   "duration_ms": 36284,
+   "segments": 5
+  },
+  {
+   "surah": 114,
+   "path": "data/audio/khalaf/114.mp3",
+   "sha256": "74c6487c283b5a98a190301ec9f4ecc09bd4a03c7796a2e0224bbd9e1be59dd9",
+   "bytes": 657206,
+   "duration_ms": 40568,
+   "segments": 6
+  }
+ ],
+ "total_segments": 6236,
+ "pass": true,
+ "failures": []
+}

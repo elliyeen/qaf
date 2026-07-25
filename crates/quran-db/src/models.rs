@@ -315,6 +315,61 @@ pub struct TajweedSpan {
     pub note: Option<String>,
 }
 
+// ─── Audio layer ─────────────────────────────────────────────────────────────
+
+/// Per-ayah timestamp within a surah audio file (from `audio_segments`).
+#[derive(Debug, Clone, Serialize, Deserialize, sqlx::FromRow)]
+pub struct AudioSegment {
+    /// Ayah number within the surah (1-based).
+    pub ayah_number: i32,
+    /// Millisecond offset from the start of the file where this ayah begins.
+    pub start_ms: i32,
+    /// Millisecond offset where this ayah ends.
+    pub end_ms: i32,
+}
+
+/// Full audio context for one surah — file location, total duration, and the
+/// ordered list of ayah-level segment boundaries.  Returned by
+/// `GET /audio/:recitation/:surah`.
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct SurahAudio {
+    /// Recitation slug, e.g. `"khalaf"`.
+    pub recitation: String,
+    /// Surah number, 1–114.
+    pub surah: i32,
+    /// Path to the MP3 file relative to the project root.
+    pub file_path: String,
+    /// Original download URL.
+    pub source_url: Option<String>,
+    /// Total file duration in milliseconds.
+    pub duration_ms: Option<i32>,
+    /// Ayah segments in ayah-number order.
+    pub segments: Vec<AudioSegment>,
+}
+
+/// Audio seek data for a single ayah — everything the player needs to jump
+/// directly to one ayah inside the surah MP3.  Returned by
+/// `GET /audio/:recitation/:surah/:ayah`.
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct AyahAudio {
+    /// Recitation slug, e.g. `"khalaf"`.
+    pub recitation: String,
+    /// Surah number, 1–114.
+    pub surah: i32,
+    /// Ayah number within the surah.
+    pub ayah: i32,
+    /// Path to the MP3 file relative to the project root.
+    pub file_path: String,
+    /// Original download URL.
+    pub source_url: Option<String>,
+    /// Total file duration in milliseconds.
+    pub duration_ms: Option<i32>,
+    /// Millisecond offset where this ayah begins.
+    pub start_ms: i32,
+    /// Millisecond offset where this ayah ends.
+    pub end_ms: i32,
+}
+
 /// `queries::tadabbur_page`.
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct TadabburPage {

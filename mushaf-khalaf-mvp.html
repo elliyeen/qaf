@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مصحف · خلف عن حمزة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Amiri+Quran&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg:         #ffffff;
+      --ink:        #000000;
+      --muted:      #555555;
+      --active-bg:  rgba(0, 0, 0, 0.07);
+      --mark-color: #000000;
+      --border-line:#000000;
+      --gold:       #c8a800;
+      --chrome:     #1e1e1e;
+      --chrome-text:#f0ece4;
+      --player-h:   68px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      height: 100%;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Amiri Quran', 'Amiri', serif;
+    }
+
+    /* ── Nav bar ── */
+    #nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      height: 52px;
+      background: var(--chrome);
+      color: var(--chrome-text);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 0 14px;
+      z-index: 100;
+      border-bottom: 2px solid var(--gold);
+    }
+    #nav button {
+      background: none;
+      border: 1px solid rgba(200,168,0,0.4);
+      color: var(--chrome-text);
+      font-size: 18px;
+      width: 34px; height: 34px;
+      border-radius: 4px;
+      cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      transition: background 0.15s;
+      flex-shrink: 0;
+    }
+    #nav button:hover    { background: rgba(200,168,0,0.18); }
+    #nav button:disabled { opacity: 0.3; cursor: default; }
+    #surah-select {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(200,168,0,0.4);
+      color: var(--chrome-text);
+      font-family: 'Amiri', serif;
+      font-size: 15px;
+      padding: 3px 8px;
+      border-radius: 4px;
+      cursor: pointer;
+      direction: rtl;
+      max-width: 185px;
+    }
+    #surah-info {
+      flex: 1;
+      text-align: center;
+      font-size: 13px;
+      color: rgba(240,236,228,0.6);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      font-family: Georgia, serif;
+      direction: ltr;
+    }
+
+    /* ── Page content ── */
+    #content {
+      margin-top: 52px;
+      margin-bottom: var(--player-h);
+      padding: 32px 40px 28px;
+      max-width: 860px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* ── Surah header (PDF-style) ── */
+    #surah-header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .surah-frame {
+      display: inline-block;
+      border: 1.5px solid var(--border-line);
+      border-radius: 2px;
+      padding: 8px 40px 10px;
+      margin-bottom: 8px;
+      position: relative;
+    }
+    /* Corner ornaments */
+    .surah-frame::before,
+    .surah-frame::after {
+      content: '❧';
+      position: absolute;
+      top: 50%; transform: translateY(-50%);
+      font-size: 18px;
+      color: var(--ink);
+    }
+    .surah-frame::before { right: 8px; }
+    .surah-frame::after  { left: 8px; content: '❦'; }
+
+    .hdr-name-ar {
+      font-family: 'Amiri', serif;
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--ink);
+      display: block;
+      letter-spacing: 0.02em;
+    }
+    .hdr-sub {
+      font-family: 'Amiri', serif;
+      font-size: 15px;
+      color: var(--ink);
+      display: block;
+      margin-top: 4px;
+    }
+    .hdr-divider {
+      width: 60%;
+      margin: 10px auto 0;
+      border: none;
+      border-top: 1px solid var(--border-line);
+    }
+
+    /* ── Bismillah ── */
+    .bismillah {
+      text-align: center;
+      font-family: 'Amiri Quran', 'Amiri', serif;
+      font-size: 26px;
+      color: var(--ink);
+      margin: 18px 0 20px;
+      line-height: 2;
+      letter-spacing: 0.01em;
+    }
+
+    /* ── Continuous Mushaf text ── */
+    .mushaf-text {
+      direction: rtl;
+      text-align: justify;
+      font-family: 'Amiri Quran', 'Amiri', serif;
+      font-size: 26px;
+      line-height: 2.7;
+      color: var(--ink);
+      /* Improve Arabic justification */
+      -webkit-hyphens: none;
+      hyphens: none;
+      word-spacing: 0.05em;
+    }
+
+    /* Each ayah is an inline span — highlight active one */
+    .ayah-wrap {
+      display: inline;
+      cursor: pointer;
+      border-radius: 3px;
+      padding: 0 1px;
+      -webkit-box-decoration-break: clone;
+      box-decoration-break: clone;
+      transition: background 0.18s;
+    }
+    .ayah-wrap:hover  { background: rgba(0,0,0,0.05); }
+    .ayah-wrap.active {
+      background: rgba(0,0,0,0.08);
+      -webkit-box-decoration-break: clone;
+      box-decoration-break: clone;
+    }
+
+    /* Individual word spans (for tooltips) */
+    .word-span {
+      display: inline;
+    }
+    .word-span.has-tooltip { cursor: help; }
+    .word-span.has-tooltip:hover { background: rgba(0,0,0,0.1); border-radius: 2px; }
+
+    /* Ayah end marker — small circle with Eastern Arabic number */
+    .ayah-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 1.75em;
+      height: 1.75em;
+      border-radius: 50%;
+      border: 1px solid var(--ink);
+      color: var(--ink);
+      font-size: 0.52em;
+      margin: 0 4px;
+      vertical-align: middle;
+      font-family: 'Amiri', serif;
+      background: transparent;
+      flex-shrink: 0;
+    }
+
+    /* ── Tooltip ── */
+    #tooltip {
+      position: fixed;
+      display: none;
+      background: var(--chrome);
+      color: var(--chrome-text);
+      border: 1px solid var(--gold);
+      border-radius: 5px;
+      padding: 7px 11px;
+      font-size: 13px;
+      font-family: Georgia, serif;
+      direction: ltr;
+      max-width: 210px;
+      z-index: 200;
+      pointer-events: none;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.3);
+    }
+    #tooltip .tip-ar {
+      font-family: 'Amiri', serif;
+      font-size: 17px;
+      direction: rtl;
+      color: #f5c842;
+      margin-bottom: 3px;
+    }
+    #tooltip .tip-translit { margin-bottom: 2px; }
+    #tooltip .tip-root     { color: rgba(240,236,228,0.55); font-size: 12px; }
+
+    /* ── Player bar ── */
+    #player {
+      position: fixed;
+      bottom: 0; left: 0; right: 0;
+      height: var(--player-h);
+      background: var(--chrome);
+      border-top: 2px solid var(--gold);
+      display: flex;
+      align-items: center;
+      padding: 0 14px;
+      gap: 8px;
+      z-index: 100;
+    }
+    .player-btn {
+      background: none;
+      border: 1px solid rgba(200,168,0,0.3);
+      color: var(--chrome-text);
+      border-radius: 50%;
+      cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      transition: background 0.15s, transform 0.1s;
+      flex-shrink: 0;
+      width: 34px; height: 34px;
+      font-size: 12px;
+    }
+    .player-btn.play-btn {
+      width: 44px; height: 44px;
+      font-size: 17px;
+      border-color: var(--gold);
+    }
+    .player-btn:hover  { background: rgba(200,168,0,0.15); }
+    .player-btn:active { transform: scale(0.92); }
+    #progress-wrap {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+    #progress {
+      flex: 1;
+      height: 4px;
+      background: rgba(200,168,0,0.2);
+      border-radius: 2px;
+      cursor: pointer;
+      min-width: 0;
+    }
+    #progress-fill {
+      height: 100%;
+      background: var(--gold);
+      border-radius: 2px;
+      width: 0%;
+      pointer-events: none;
+    }
+    #time-display {
+      font-size: 12px;
+      color: rgba(240,236,228,0.5);
+      font-family: monospace;
+      white-space: nowrap;
+      direction: ltr;
+      flex-shrink: 0;
+    }
+    #ayah-counter {
+      font-size: 12px;
+      color: rgba(240,236,228,0.5);
+      white-space: nowrap;
+      flex-shrink: 0;
+      font-family: 'Amiri', serif;
+    }
+    #recitation-label {
+      font-size: 11px;
+      color: rgba(240,236,228,0.38);
+      white-space: nowrap;
+      font-family: 'Amiri', serif;
+      direction: rtl;
+      flex-shrink: 0;
+    }
+
+    /* ── Loading overlay ── */
+    #loading {
+      position: fixed;
+      inset: 0;
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      z-index: 300;
+    }
+    #loading.hidden { display: none; }
+    .spinner {
+      width: 46px; height: 46px;
+      border: 3px solid rgba(0,0,0,0.1);
+      border-top-color: #000;
+      border-radius: 50%;
+      animation: spin 0.75s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    #loading p {
+      margin-top: 16px;
+      color: var(--muted);
+      font-family: Georgia, serif;
+      font-size: 14px;
+    }
+
+    /* ── Error card ── */
+    #error {
+      display: none;
+      position: fixed;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      background: #fff;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      padding: 22px 26px;
+      max-width: 460px;
+      width: 90%;
+      z-index: 301;
+      box-shadow: 0 6px 28px rgba(0,0,0,0.12);
+      direction: ltr;
+    }
+    #error h3 { font-family: Georgia, serif; color: #333; margin-bottom: 10px; }
+    #error p  { font-family: Georgia, serif; font-size: 14px; color: #666; margin-bottom: 6px; }
+    #error pre {
+      background: #f5f5f5;
+      padding: 10px 12px;
+      border-radius: 4px;
+      font-size: 12px;
+      white-space: pre-wrap;
+      color: #222;
+      margin: 4px 0 0;
+    }
+
+    /* ── Responsive ── */
+    @media (max-width: 640px) {
+      #content          { padding: 20px 16px 16px; }
+      .mushaf-text      { font-size: 20px; line-height: 2.8; }
+      .bismillah        { font-size: 20px; }
+      .hdr-name-ar      { font-size: 22px; }
+      .surah-frame      { padding: 6px 28px 8px; }
+      #recitation-label { display: none; }
+      #surah-info       { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── Navigation bar ── -->
+<header id="nav">
+  <button id="btn-next" title="Next surah">&#8249;</button>
+  <select id="surah-select" title="Select surah"></select>
+  <button id="btn-prev" title="Previous surah">&#8250;</button>
+  <span id="surah-info"></span>
+</header>
+
+<!-- ── Quran text area ── -->
+<main id="content">
+  <div id="surah-header" style="display:none">
+    <div class="surah-frame">
+      <span class="hdr-name-ar" id="hdr-name-ar"></span>
+    </div>
+    <span class="hdr-sub" id="hdr-sub"></span>
+    <hr class="hdr-divider">
+  </div>
+  <div id="ayahs"></div>
+</main>
+
+<!-- ── Word tooltip ── -->
+<div id="tooltip">
+  <div class="tip-ar"       id="tip-ar"></div>
+  <div class="tip-translit" id="tip-translit"></div>
+  <div class="tip-root"     id="tip-root"></div>
+</div>
+
+<!-- ── Audio player bar ── -->
+<footer id="player">
+  <button class="player-btn"          id="btn-prev-ayah" title="Previous ayah">&#9664;&#9664;</button>
+  <button class="player-btn play-btn" id="btn-play"      title="Play / Pause">&#9654;</button>
+  <button class="player-btn"          id="btn-next-ayah" title="Next ayah">&#9654;&#9654;</button>
+  <div id="progress-wrap">
+    <div id="progress"><div id="progress-fill"></div></div>
+  </div>
+  <span id="time-display">0:00</span>
+  <span id="ayah-counter"></span>
+  <span id="recitation-label">رواية خلف عن حمزة</span>
+</footer>
+
+<!-- ── Loading overlay ── -->
+<div id="loading">
+  <div class="spinner"></div>
+  <p>Loading…</p>
+</div>
+
+<!-- ── Error card ── -->
+<div id="error">
+  <h3>Could not connect to API</h3>
+  <p>Start the Qaf API server:</p>
+  <pre>DATABASE_URL=sqlite:qaf.db cargo run -p quran-api</pre>
+  <p id="err-detail" style="margin-top:8px;font-size:12px;color:#888;"></p>
+</div>
+
+<script>
+// ─── Surah list (all 114) ─────────────────────────────────────────────────────
+const SURAHS = [
+  [1,"الفاتحة","Al-Fatihah"],[2,"البقرة","Al-Baqarah"],[3,"آل عمران","Ali 'Imran"],
+  [4,"النساء","An-Nisa"],[5,"المائدة","Al-Ma'idah"],[6,"الأنعام","Al-An'am"],
+  [7,"الأعراف","Al-A'raf"],[8,"الأنفال","Al-Anfal"],[9,"التوبة","At-Tawbah"],
+  [10,"يونس","Yunus"],[11,"هود","Hud"],[12,"يوسف","Yusuf"],
+  [13,"الرعد","Ar-Ra'd"],[14,"إبراهيم","Ibrahim"],[15,"الحجر","Al-Hijr"],
+  [16,"النحل","An-Nahl"],[17,"الإسراء","Al-Isra"],[18,"الكهف","Al-Kahf"],
+  [19,"مريم","Maryam"],[20,"طه","Ta-Ha"],[21,"الأنبياء","Al-Anbiya"],
+  [22,"الحج","Al-Hajj"],[23,"المؤمنون","Al-Mu'minun"],[24,"النور","An-Nur"],
+  [25,"الفرقان","Al-Furqan"],[26,"الشعراء","Ash-Shu'ara"],[27,"النمل","An-Naml"],
+  [28,"القصص","Al-Qasas"],[29,"العنكبوت","Al-'Ankabut"],[30,"الروم","Ar-Rum"],
+  [31,"لقمان","Luqman"],[32,"السجدة","As-Sajdah"],[33,"الأحزاب","Al-Ahzab"],
+  [34,"سبأ","Saba"],[35,"فاطر","Fatir"],[36,"يس","Ya-Sin"],
+  [37,"الصافات","As-Saffat"],[38,"ص","Sad"],[39,"الزمر","Az-Zumar"],
+  [40,"غافر","Ghafir"],[41,"فصلت","Fussilat"],[42,"الشورى","Ash-Shura"],
+  [43,"الزخرف","Az-Zukhruf"],[44,"الدخان","Ad-Dukhan"],[45,"الجاثية","Al-Jathiyah"],
+  [46,"الأحقاف","Al-Ahqaf"],[47,"محمد","Muhammad"],[48,"الفتح","Al-Fath"],
+  [49,"الحجرات","Al-Hujurat"],[50,"ق","Qaf"],[51,"الذاريات","Adh-Dhariyat"],
+  [52,"الطور","At-Tur"],[53,"النجم","An-Najm"],[54,"القمر","Al-Qamar"],
+  [55,"الرحمن","Ar-Rahman"],[56,"الواقعة","Al-Waqi'ah"],[57,"الحديد","Al-Hadid"],
+  [58,"المجادلة","Al-Mujadila"],[59,"الحشر","Al-Hashr"],[60,"الممتحنة","Al-Mumtahanah"],
+  [61,"الصف","As-Saf"],[62,"الجمعة","Al-Jumu'ah"],[63,"المنافقون","Al-Munafiqun"],
+  [64,"التغابن","At-Taghabun"],[65,"الطلاق","At-Talaq"],[66,"التحريم","At-Tahrim"],
+  [67,"الملك","Al-Mulk"],[68,"القلم","Al-Qalam"],[69,"الحاقة","Al-Haqqah"],
+  [70,"المعارج","Al-Ma'arij"],[71,"نوح","Nuh"],[72,"الجن","Al-Jinn"],
+  [73,"المزمل","Al-Muzzammil"],[74,"المدثر","Al-Muddaththir"],[75,"القيامة","Al-Qiyamah"],
+  [76,"الإنسان","Al-Insan"],[77,"المرسلات","Al-Mursalat"],[78,"النبأ","An-Naba"],
+  [79,"النازعات","An-Nazi'at"],[80,"عبس","'Abasa"],[81,"التكوير","At-Takwir"],
+  [82,"الانفطار","Al-Infitar"],[83,"المطففين","Al-Mutaffifin"],[84,"الانشقاق","Al-Inshiqaq"],
+  [85,"البروج","Al-Buruj"],[86,"الطارق","At-Tariq"],[87,"الأعلى","Al-A'la"],
+  [88,"الغاشية","Al-Ghashiyah"],[89,"الفجر","Al-Fajr"],[90,"البلد","Al-Balad"],
+  [91,"الشمس","Ash-Shams"],[92,"الليل","Al-Layl"],[93,"الضحى","Ad-Duha"],
+  [94,"الشرح","Ash-Sharh"],[95,"التين","At-Tin"],[96,"العلق","Al-'Alaq"],
+  [97,"القدر","Al-Qadr"],[98,"البينة","Al-Bayyinah"],[99,"الزلزلة","Az-Zalzalah"],
+  [100,"العاديات","Al-'Adiyat"],[101,"القارعة","Al-Qari'ah"],[102,"التكاثر","At-Takathur"],
+  [103,"العصر","Al-'Asr"],[104,"الهمزة","Al-Humazah"],[105,"الفيل","Al-Fil"],
+  [106,"قريش","Quraysh"],[107,"الماعون","Al-Ma'un"],[108,"الكوثر","Al-Kawthar"],
+  [109,"الكافرون","Al-Kafirun"],[110,"النصر","An-Nasr"],[111,"المسد","Al-Masad"],
+  [112,"الإخلاص","Al-Ikhlas"],[113,"الفلق","Al-Falaq"],[114,"الناس","An-Nas"]
+];
+
+// Bismillah in Uthmani script — shown before every surah except Al-Fatiha (it IS ayah 1)
+// and At-Tawbah (surah 9 has no Bismillah by scholarly consensus).
+const BISMILLAH = 'بِسۡمِ ٱللَّهِ ٱلرَّحۡمَـٰنِ ٱلرَّحِيمِ';
+
+// ─── Helpers ─────────────────────────────────────────────────────────────────
+function toEA(n) {
+  return String(n).replace(/[0-9]/g, d => '٠١٢٣٤٥٦٧٨٩'[+d]);
+}
+function fmtTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = Math.floor(sec % 60).toString().padStart(2, '0');
+  return `${m}:${s}`;
+}
+
+// ─── State ───────────────────────────────────────────────────────────────────
+let currentSurah = 1;
+let segments     = [];
+let wordMap      = {};
+let currentAyah  = 0;
+const audio = new Audio();
+
+// ─── DOM refs ────────────────────────────────────────────────────────────────
+const $loading     = document.getElementById('loading');
+const $error       = document.getElementById('error');
+const $ayahs       = document.getElementById('ayahs');
+const $surahHdr    = document.getElementById('surah-header');
+const $hdrNameAr   = document.getElementById('hdr-name-ar');
+const $hdrSub      = document.getElementById('hdr-sub');
+const $surahInfo   = document.getElementById('surah-info');
+const $select      = document.getElementById('surah-select');
+const $btnPrev     = document.getElementById('btn-prev');
+const $btnNext     = document.getElementById('btn-next');
+const $btnPlay     = document.getElementById('btn-play');
+const $btnPrevAyah = document.getElementById('btn-prev-ayah');
+const $btnNextAyah = document.getElementById('btn-next-ayah');
+const $progress    = document.getElementById('progress');
+const $fill        = document.getElementById('progress-fill');
+const $timeDisp    = document.getElementById('time-display');
+const $ayahCtr     = document.getElementById('ayah-counter');
+const $tooltip     = document.getElementById('tooltip');
+
+// ─── Populate surah dropdown ─────────────────────────────────────────────────
+SURAHS.forEach(([num, ar]) => {
+  const opt = document.createElement('option');
+  opt.value = num;
+  opt.textContent = `${toEA(num)}. ${ar}`;
+  $select.appendChild(opt);
+});
+
+// ─── Load surah ──────────────────────────────────────────────────────────────
+async function loadSurah(num) {
+  showLoading();
+  hideError();
+  currentSurah = num;
+  $select.value = num;
+  $btnPrev.disabled = (num >= 114);
+  $btnNext.disabled = (num <= 1);
+
+  audio.pause();
+  audio.src = '';
+  segments    = [];
+  wordMap     = {};
+  currentAyah = 0;
+  $fill.style.width   = '0%';
+  $timeDisp.textContent = '0:00';
+  $ayahCtr.textContent  = '';
+  $btnPlay.innerHTML    = '&#9654;';
+
+  try {
+    const [surahRes, audioRes] = await Promise.all([
+      fetch(`/surah/${num}`),
+      fetch(`/audio/khalaf/surah/${num}`)
+    ]);
+
+    if (!surahRes.ok) throw new Error(`GET /surah/${num} → HTTP ${surahRes.status}`);
+    const surahData = await surahRes.json();
+    renderSurah(surahData);
+
+    if (audioRes.ok) {
+      const audioData = await audioRes.json();
+      segments = audioData.segments || [];
+      const src = audioData.source_url
+        ? audioData.source_url
+        : `/audio-files/${audioData.file_path}`;
+      audio.src = src;
+      audio.load();
+    }
+
+    hideLoading();
+
+    // Background: load words for tooltips
+    fetch(`/surah/${num}/words`)
+      .then(r => r.ok ? r.json() : null)
+      .then(words => {
+        if (!words) return;
+        words.forEach(w => { wordMap[`${w.ayah}:${w.position}`] = w; });
+        applyWordTooltips();
+      })
+      .catch(() => {});
+
+  } catch (err) {
+    hideLoading();
+    showError(err.message);
+  }
+}
+
+// ─── Render surah ─────────────────────────────────────────────────────────────
+function renderSurah(data) {
+  const s      = SURAHS[currentSurah - 1];
+  const nameAr = data.name_ar || s[1];
+  const nameEn = data.name_en || s[2];
+  const count  = data.ayah_count || (data.ayahs || []).length;
+
+  // Revelation type in Arabic (matching PDF style)
+  let revAr = '';
+  if (data.revelation_type === 'meccan')   revAr = 'مَكِّيَّة';
+  if (data.revelation_type === 'medinan')  revAr = 'مَدَنِيَّة';
+
+  // Header: ❧ سورة الفاتحة ❦  (handled by CSS ::before/::after)
+  $hdrNameAr.textContent = `سُورَةُ ${nameAr}`;
+  // Sub-line: مكية  ۝  آياتها ٧
+  $hdrSub.textContent = revAr
+    ? `${revAr}  ۝  آيَاتُهَا ${toEA(count)}`
+    : `آيَاتُهَا ${toEA(count)}`;
+  $surahHdr.style.display = '';
+  $surahInfo.textContent  = `${nameAr} · ${nameEn}`;
+
+  // Build the mushaf text block
+  const ayahs = data.ayahs || [];
+  let html = '';
+
+  // Bismillah: show for surahs 2–114 except surah 9.
+  // Surah 1's Bismillah is already part of its text as ayah 1.
+  if (currentSurah !== 1 && currentSurah !== 9) {
+    html += `<div class="bismillah">${BISMILLAH}</div>`;
+  }
+
+  html += `<div class="mushaf-text" id="mushaf-text">`;
+  ayahs.forEach(ayah => {
+    // Split text into per-word spans for tooltip support
+    const tokens = ayah.text_uthmani.trim().split(/\s+/);
+    const words  = tokens.map((tok, i) =>
+      `<span class="word-span" data-ayah="${ayah.ayah_number}" data-pos="${i + 1}">${tok}</span>`
+    ).join(' ');
+    html += `<span class="ayah-wrap" data-ayah="${ayah.ayah_number}">${words}<span class="ayah-num">${toEA(ayah.ayah_number)}</span></span>`;
+  });
+  html += `</div>`;
+
+  $ayahs.innerHTML = html;
+
+  // Attach click-to-seek on each ayah span
+  document.querySelectorAll('.ayah-wrap').forEach(el => {
+    el.addEventListener('click', () => seekToAyah(+el.dataset.ayah));
+  });
+
+  if (ayahs.length) {
+    $ayahCtr.textContent = `${toEA(1)} / ${toEA(ayahs.length)}`;
+  }
+}
+
+// ─── Word tooltips ────────────────────────────────────────────────────────────
+function applyWordTooltips() {
+  document.querySelectorAll('.word-span[data-ayah]').forEach(span => {
+    const word = wordMap[`${span.dataset.ayah}:${span.dataset.pos}`];
+    if (!word) return;
+    span.classList.add('has-tooltip');
+    span.addEventListener('mouseenter', e => showTooltip(e, word));
+    span.addEventListener('mouseleave', hideTooltip);
+    span.addEventListener('mousemove',  moveTooltip);
+  });
+}
+
+function showTooltip(e, word) {
+  document.getElementById('tip-ar').textContent       = word.arabic        || '';
+  document.getElementById('tip-translit').textContent = word.transliteration || '';
+  document.getElementById('tip-root').textContent     = word.root
+    ? `Root: ${word.root}`
+    : word.lemma ? `Lemma: ${word.lemma}` : '';
+  $tooltip.style.display = 'block';
+  positionTooltip(e.clientX, e.clientY);
+}
+function moveTooltip(e) { positionTooltip(e.clientX, e.clientY); }
+function hideTooltip()  { $tooltip.style.display = 'none'; }
+
+function positionTooltip(x, y) {
+  const tw = $tooltip.offsetWidth  || 180;
+  const th = $tooltip.offsetHeight || 70;
+  let left = x + 14;
+  let top  = y - th - 14;
+  if (left + tw > window.innerWidth - 8) left = x - tw - 14;
+  if (top < 8) top = y + 20;
+  $tooltip.style.left = left + 'px';
+  $tooltip.style.top  = top  + 'px';
+}
+
+// ─── Seek to ayah ─────────────────────────────────────────────────────────────
+function seekToAyah(num) {
+  const seg = segments.find(s => s.ayah_number === num);
+  if (!seg) {
+    if (num === 1 && audio.src) { audio.currentTime = 0; audio.play().catch(() => {}); }
+    return;
+  }
+  audio.currentTime = seg.start_ms / 1000;
+  audio.play().catch(() => {});
+  highlightAyah(num);
+}
+
+// ─── Audio tracking ───────────────────────────────────────────────────────────
+audio.addEventListener('timeupdate', () => {
+  const ms = audio.currentTime * 1000;
+  if (audio.duration && isFinite(audio.duration)) {
+    $fill.style.width     = (audio.currentTime / audio.duration * 100) + '%';
+    $timeDisp.textContent = fmtTime(audio.currentTime);
+  }
+  const seg = segments.find(s => ms >= s.start_ms && ms < s.end_ms);
+  if (seg && seg.ayah_number !== currentAyah) highlightAyah(seg.ayah_number);
+});
+audio.addEventListener('ended',  () => { $btnPlay.innerHTML = '&#9654;'; $fill.style.width = '100%'; });
+audio.addEventListener('play',   () => { $btnPlay.innerHTML = '&#9646;&#9646;'; });
+audio.addEventListener('pause',  () => { $btnPlay.innerHTML = '&#9654;'; });
+
+function highlightAyah(num) {
+  currentAyah = num;
+  document.querySelectorAll('.ayah-wrap').forEach(el => {
+    el.classList.toggle('active', +el.dataset.ayah === num);
+  });
+  const el = document.querySelector(`.ayah-wrap[data-ayah="${num}"]`);
+  if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  const total = document.querySelectorAll('.ayah-wrap').length;
+  if (total) $ayahCtr.textContent = `${toEA(num)} / ${toEA(total)}`;
+}
+
+// ─── Player controls ──────────────────────────────────────────────────────────
+$btnPlay.addEventListener('click', () => {
+  if (audio.paused) { if (audio.src) audio.play().catch(() => {}); }
+  else audio.pause();
+});
+$btnPrevAyah.addEventListener('click', () => {
+  const target = currentAyah > 1 ? currentAyah - 1
+               : segments.length  ? segments[0].ayah_number : 1;
+  seekToAyah(target);
+});
+$btnNextAyah.addEventListener('click', () => {
+  const total = document.querySelectorAll('.ayah-wrap').length;
+  if (currentAyah < total) seekToAyah(currentAyah + 1);
+});
+$progress.addEventListener('click', e => {
+  if (!audio.src || !audio.duration || !isFinite(audio.duration)) return;
+  const r = $progress.getBoundingClientRect();
+  audio.currentTime = Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)) * audio.duration;
+});
+
+// ─── Surah navigation ─────────────────────────────────────────────────────────
+$btnPrev.addEventListener('click', () => { if (currentSurah < 114) loadSurah(currentSurah + 1); });
+$btnNext.addEventListener('click', () => { if (currentSurah > 1)   loadSurah(currentSurah - 1); });
+$select.addEventListener('change', () => loadSurah(+$select.value));
+
+// ─── Helpers ─────────────────────────────────────────────────────────────────
+function showLoading() { $loading.classList.remove('hidden'); }
+function hideLoading() { $loading.classList.add('hidden'); }
+function showError(msg) {
+  $error.style.display = 'block';
+  document.getElementById('err-detail').textContent = msg || '';
+}
+function hideError() { $error.style.display = 'none'; }
+
+// ─── Boot ─────────────────────────────────────────────────────────────────────
+loadSurah(1);
+</script>
+</body>
+</html>

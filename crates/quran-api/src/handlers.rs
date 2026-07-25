@@ -4,7 +4,7 @@ use axum::{
     http::StatusCode,
     Json,
 };
-use quran_db::{queries, validate_ref, validate_surah, list_recitations, recitation_ayah, VALID_IRAB_CASE_MARKERS, VALID_IRAB_CASE_SIGNS, VALID_IRAB_FUNCTIONS, VALID_IRAB_WORD_TYPES};
+use quran_db::{queries, validate_ref, validate_surah, list_recitations, recitation_ayah, get_surah_audio, VALID_IRAB_CASE_MARKERS, VALID_IRAB_CASE_SIGNS, VALID_IRAB_FUNCTIONS, VALID_IRAB_WORD_TYPES};
 use serde::Deserialize;
 use serde_json::{json, Value};
 use sqlx::SqlitePool;
@@ -775,4 +775,19 @@ pub async fn get_recitation_ayah(
             }))
         }
     }
+}
+
+// ── Audio routes ───────────────────────────────────────────────────────────────
+
+/// GET /audio/:recitation/surah/:surah
+/// Returns file path, source URL, duration, and per-ayah segment boundaries.
+pub async fn get_surah_audio_handler(
+    State(pool): State<SqlitePool>,
+    Path((recitation, surah)): Path<(String, i32)>,
+) -> Result<Json<Value>, ApiError> {
+    check_surah(surah)?;
+    let audio = get_surah_audio(&pool, &recitation, surah)
+        .await
+        .map_err(|e| ApiError::NotFound(e.to_string()))?;
+    to_json(audio)
 }

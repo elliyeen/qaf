@@ -16,3 +16,14 @@ data/import/quran-morphology.txt
 # Generated release reports (archive is committed, live reports are not)
 reports/*.md
 reports/archive/
+.venv/
+.venv-pilot/
+node_modules/
+__pycache__/
+*.pyc
+
+# Regenerable per-page debug artifacts from scripts/pilot/extract.py + anchor.py
+# (curated summaries — RESULTS*.md, diff.json, blobs.json, visual-audit*.md — stay tracked)
+reports/pilot/extract-*.json
+reports/pilot/crops/
+reports/pilot/*.png

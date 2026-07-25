@@ -1,23 +1,29 @@
 #!/usr/bin/env python3
 """
 ingest.py — Download all 114 Soufi / Khalaf An Hamzah surahs and extract
-ayah-level timestamps via ffmpeg silence detection into qaf.db.
+ayah-level timestamps into qaf.db.
+
+Strategy
+--------
+Silence detection fails on this recording because the noise floor (reverb +
+room ambience) is too high for reliable silence thresholding.  Instead we:
+
+  1. Decode each MP3 to mono 4 kHz 16-bit PCM (via ffmpeg stdout).
+  2. Compute RMS energy in 50 ms frames (pure Python, no numpy).
+  3. Smooth with a 600 ms sliding window to suppress within-ayah breaths.
+  4. Pick the N deepest local energy valleys (with a minimum-gap constraint)
+     as candidate ayah boundaries.
+  5. Try N = ayah_count (expecting one ta'awwudh prefix segment) then
+     N = ayah_count - 1 (exact match).  First clean result wins.
 
 Usage (from project root):
     python3 data/audio/khalaf/ingest.py
-
-Silence detection strategy:
-  - Primary threshold: -25dB, 0.15s minimum silence
-  - Fallback thresholds tried in order if segment count doesn't match
-  - Segment → ayah mapping:
-      diff == 0  →  exact match (ta'awwudh likely merged with bismillah)
-      diff == 1  →  strip first segment (ta'awwudh prefix)
-      diff == 2  →  strip first and last (ta'awwudh prefix + ameen/dua suffix)
-  - Anything else is written to review.log for manual inspection
 """
 
 import json
+import math
 import sqlite3
+import struct
 import subprocess
 import sys
 import time
@@ -29,67 +35,104 @@ AUDIO_DIR     = PROJECT_ROOT / "data" / "audio" / "khalaf"
 DB_PATH       = PROJECT_ROOT / "qaf.db"
 BASE_URL      = "https://server16.mp3quran.net/download/soufi/Rewayat-Khalaf-A-n-Hamzah"
 RECITATION_ID = 2       # khalaf row in recitations table
-DOWNLOAD_DELAY = 1.5    # seconds between downloads
+DOWNLOAD_DELAY = 1.5    # seconds between downloads (be a good citizen)
 
-# Thresholds tried in order: (noise_dB, min_silence_seconds)
-THRESHOLDS = [
-    ("-25dB", "0.15"),
-    ("-30dB", "0.20"),
-    ("-20dB", "0.20"),
-    ("-35dB", "0.25"),
-    ("-25dB", "0.30"),
-]
+# PCM decode settings
+PCM_RATE   = 4000   # Hz — enough resolution for energy profiling, low pipe volume
+FRAME_MS   = 50     # ms per energy frame
+SMOOTH_MS  = 600    # ms smoothing window (suppresses within-ayah breaths)
 
 
-# ── ffmpeg helpers ────────────────────────────────────────────────────────────
+# ── PCM energy helpers ────────────────────────────────────────────────────────
 
-def probe_duration_ms(path: Path) -> int:
+def rms_frames(mp3_path: Path) -> tuple[list[int], list[float]]:
+    """
+    Decode MP3 to mono PCM and return (times_ms, rms_per_frame).
+    times_ms[i] is the start time in ms of frame i.
+    """
     r = subprocess.run(
-        ["ffprobe", "-v", "quiet", "-print_format", "json", "-show_format", str(path)],
-        capture_output=True, text=True, check=True,
+        ["ffmpeg", "-i", str(mp3_path),
+         "-ar", str(PCM_RATE), "-ac", "1", "-f", "s16le", "-"],
+        capture_output=True,
     )
-    return int(float(json.loads(r.stdout)["format"]["duration"]) * 1000)
+    raw = r.stdout
+    n_samples = len(raw) // 2
+    samples = struct.unpack(f"<{n_samples}h", raw)
+
+    frame_samples = PCM_RATE * FRAME_MS // 1000
+    times_ms: list[int] = []
+    rms_vals: list[float] = []
+
+    for i in range(0, n_samples - frame_samples, frame_samples):
+        chunk = samples[i : i + frame_samples]
+        rms = math.sqrt(sum(s * s for s in chunk) / len(chunk))
+        times_ms.append(i * 1000 // PCM_RATE)
+        rms_vals.append(rms)
+
+    return times_ms, rms_vals
 
 
-def detect_segments(path: Path, duration_ms: int, noise: str, min_sil: str) -> list[tuple[int, int]]:
-    """Return (start_ms, end_ms) content segments for the given silence params."""
-    r = subprocess.run(
-        ["ffmpeg", "-i", str(path),
-         "-af", f"silencedetect=noise={noise}:d={min_sil}",
-         "-f", "null", "-"],
-        capture_output=True, text=True,
-    )
-    silences: list[tuple[int, int]] = []
-    pending: int | None = None
-    for line in r.stderr.splitlines():
-        if "silence_start:" in line:
-            pending = int(float(line.split("silence_start:")[1].strip()) * 1000)
-        elif "silence_end:" in line and pending is not None:
-            t = int(float(line.split("silence_end:")[1].split("|")[0].strip()) * 1000)
-            silences.append((pending, t))
-            pending = None
-    if pending is not None:
-        silences.append((pending, duration_ms))
+def moving_avg(values: list[float], window: int) -> list[float]:
+    """Symmetric sliding average (pure Python)."""
+    n = len(values)
+    half = window // 2
+    result = []
+    for i in range(n):
+        lo, hi = max(0, i - half), min(n, i + half + 1)
+        result.append(sum(values[lo:hi]) / (hi - lo))
+    return result
 
-    segments: list[tuple[int, int]] = []
-    cursor = 0
-    for s_start, s_end in silences:
-        if s_start - cursor > 100:          # >100 ms of actual audio
-            segments.append((cursor, s_start))
-        cursor = s_end
-    if duration_ms - cursor > 100:
-        segments.append((cursor, duration_ms))
-    return segments
+
+def find_valleys(
+    times_ms: list[int],
+    energies: list[float],
+    n: int,
+    min_gap_ms: int,
+) -> list[int]:
+    """
+    Return the n deepest local energy minima, each at least min_gap_ms apart.
+    Returns a sorted list of times in ms.
+    """
+    smooth_win = max(4, SMOOTH_MS // FRAME_MS)
+    smoothed   = moving_avg(energies, smooth_win)
+
+    # Collect all local minima (valley: lower than both neighbours)
+    candidates: list[tuple[float, int, int]] = []  # (energy, time_ms, frame_idx)
+    for i in range(1, len(smoothed) - 1):
+        if smoothed[i] <= smoothed[i - 1] and smoothed[i] <= smoothed[i + 1]:
+            candidates.append((smoothed[i], times_ms[i], i))
+
+    candidates.sort()  # ascending energy → deepest valleys first
+
+    min_gap_frames = max(1, min_gap_ms // FRAME_MS)
+    selected_times: list[int] = []
+    selected_idxs:  list[int] = []
+
+    for _energy, t, idx in candidates:
+        if all(abs(idx - j) >= min_gap_frames for j in selected_idxs):
+            selected_times.append(t)
+            selected_idxs.append(idx)
+        if len(selected_times) == n:
+            break
+
+    selected_times.sort()
+    return selected_times
 
 
 # ── Segment → ayah mapping ────────────────────────────────────────────────────
+
+def boundaries_to_segs(
+    boundaries: list[int], duration_ms: int
+) -> list[tuple[int, int]]:
+    pts = [0] + boundaries + [duration_ms]
+    return [(pts[i], pts[i + 1]) for i in range(len(pts) - 1)]
+
 
 def map_to_ayahs(
     segments: list[tuple[int, int]], ayah_count: int
 ) -> tuple[list[tuple[int, int, int]], str]:
     """
-    Returns ([(ayah_num, start_ms, end_ms), ...], status).
-    status: 'exact' | '+1' | '+2' | 'MISMATCH(n/a)'
+    Map segments to ayahs.  Returns ([(ayah_num, start_ms, end_ms), ...], tag).
     """
     diff = len(segments) - ayah_count
     if diff == 0:
@@ -101,34 +144,53 @@ def map_to_ayahs(
     return [], f"MISMATCH({len(segments)}/{ayah_count})"
 
 
-def best_mapping(
-    path: Path, duration_ms: int, ayah_count: int
-) -> tuple[list[tuple[int, int, int]], str, str, str]:
+def segment_surah(
+    mp3: Path, duration_ms: int, ayah_count: int
+) -> tuple[list[tuple[int, int, int]], str]:
     """
-    Try each threshold in order; return the first one that yields a clean mapping.
-    Returns (ayah_list, status, noise, min_sil).
+    Decode, profile, and return ([(ayah, start_ms, end_ms)], status).
+    Tries finding ayah_count valleys first (expect +1 ta'awwudh prefix),
+    then ayah_count-1 (exact), then ayah_count+1 (extra segment at end too).
     """
-    results = []
-    for noise, min_sil in THRESHOLDS:
-        segs = detect_segments(path, duration_ms, noise, min_sil)
-        mapped, status = map_to_ayahs(segs, ayah_count)
-        if mapped:
-            return mapped, status, noise, min_sil
-        results.append((len(segs), status))
+    times_ms, energies = rms_frames(mp3)
+    if not energies:
+        return [], "PCM_EMPTY"
 
-    # No threshold worked — return the closest attempt for the log
-    segs = detect_segments(path, duration_ms, *THRESHOLDS[0])
-    _, status = map_to_ayahs(segs, ayah_count)
-    return [], status, THRESHOLDS[0][0], THRESHOLDS[0][1]
+    # Minimum gap between boundaries: 40% of average ayah duration
+    avg_ayah_ms  = duration_ms // (ayah_count + 1)
+    min_gap_ms   = max(800, int(avg_ayah_ms * 0.4))
+
+    for n_valleys in (ayah_count, ayah_count - 1, ayah_count + 1):
+        if n_valleys < 1:
+            continue
+        boundaries = find_valleys(times_ms, energies, n_valleys, min_gap_ms)
+        if len(boundaries) < n_valleys:
+            continue  # not enough distinct valleys found
+        segments = boundaries_to_segs(boundaries, duration_ms)
+        mapped, status = map_to_ayahs(segments, ayah_count)
+        if mapped:
+            return mapped, status
+
+    return [], "VALLEY_FAIL"
 
 
 # ── Download ──────────────────────────────────────────────────────────────────
 
+def probe_duration_ms(path: Path) -> int:
+    r = subprocess.run(
+        ["ffprobe", "-v", "quiet", "-print_format", "json", "-show_format", str(path)],
+        capture_output=True, text=True, check=True,
+    )
+    return int(float(json.loads(r.stdout)["format"]["duration"]) * 1000)
+
+
 def download(surah_id: int, path: Path) -> bool:
     url = f"{BASE_URL}/{surah_id:03d}.mp3"
-    r = subprocess.run(["curl", "-fsSL", "--retry", "3", "-o", str(path), url],
-                       capture_output=True)
-    return r.returncode == 0 and path.stat().st_size > 1000
+    r = subprocess.run(
+        ["curl", "-fsSL", "--retry", "3", "-o", str(path), url],
+        capture_output=True,
+    )
+    return r.returncode == 0 and path.stat().st_size > 10_000
 
 
 # ── Main ──────────────────────────────────────────────────────────────────────
@@ -138,28 +200,27 @@ def main() -> None:
     review: list[str] = []
 
     with sqlite3.connect(str(DB_PATH)) as conn:
-        surah_ayah_counts: dict[int, int] = {
+        surah_info: dict[int, int] = {
             row[0]: row[1]
             for row in conn.execute("SELECT id, ayah_count FROM surahs ORDER BY id")
         }
-        if not surah_ayah_counts:
+        if not surah_info:
             sys.exit("ERROR: surahs table is empty — run structure import first.")
 
-        total = len(surah_ayah_counts)
-        print(f"Processing {total} surahs → {AUDIO_DIR}\n")
+        print(f"Processing 114 surahs → {AUDIO_DIR}\n")
 
         for surah_id in range(1, 115):
-            ayah_count = surah_ayah_counts.get(surah_id)
+            ayah_count = surah_info.get(surah_id)
             if ayah_count is None:
                 print(f"[{surah_id:3}/114] SKIP — not in surahs table")
                 continue
 
-            mp3 = AUDIO_DIR / f"{surah_id:03d}.mp3"
+            mp3   = AUDIO_DIR / f"{surah_id:03d}.mp3"
             label = f"[{surah_id:3}/114]"
 
-            # ── Download ──────────────────────────────────────────────────────
-            if mp3.exists() and mp3.stat().st_size > 1000:
-                print(f"{label} already present", end="  ")
+            # ── Download ──
+            if mp3.exists() and mp3.stat().st_size > 10_000:
+                print(f"{label} on disk", end="  ", flush=True)
             else:
                 print(f"{label} downloading ...", end="  ", flush=True)
                 if not download(surah_id, mp3):
@@ -169,32 +230,28 @@ def main() -> None:
                 print(f"OK ({mp3.stat().st_size // 1024} KB)", end="  ")
                 time.sleep(DOWNLOAD_DELAY)
 
-            # ── Probe duration ────────────────────────────────────────────────
+            # ── Probe ──
             try:
                 duration_ms = probe_duration_ms(mp3)
             except Exception as exc:
-                print(f"FFPROBE ERROR: {exc}")
+                print(f"PROBE ERROR: {exc}")
                 review.append(f"surah {surah_id:3}: ffprobe failed")
                 continue
 
-            # ── Silence detection + mapping ───────────────────────────────────
-            mapped, status, noise, min_sil = best_mapping(mp3, duration_ms, ayah_count)
+            # ── Segment ──
+            mapped, status = segment_surah(mp3, duration_ms, ayah_count)
             dur_s = duration_ms / 1000
+            print(f"{dur_s:7.1f}s  {ayah_count} ayahs  [{status}]")
 
             if not mapped:
-                print(f"{dur_s:7.1f}s  {status}")
-                review.append(f"surah {surah_id:3}: {status}  ({dur_s:.0f}s)  "
-                               f"tried all thresholds")
+                review.append(f"surah {surah_id:3}: {status} ({dur_s:.0f}s)")
                 continue
 
-            print(f"{dur_s:7.1f}s  {ayah_count} ayahs  [{status}]  "
-                  f"noise={noise} d={min_sil}")
-
-            # ── DB insert ─────────────────────────────────────────────────────
+            # ── DB insert ──
             conn.execute(
                 "INSERT OR IGNORE INTO audio_files "
                 "(recitation_id, surah_id, file_path, source_url, duration_ms) "
-                "VALUES (?, ?, ?, ?, ?)",
+                "VALUES (?,?,?,?,?)",
                 (RECITATION_ID, surah_id,
                  f"data/audio/khalaf/{surah_id:03d}.mp3",
                  f"{BASE_URL}/{surah_id:03d}.mp3",
@@ -212,12 +269,12 @@ def main() -> None:
             )
             conn.commit()
 
-    # ── Summary ───────────────────────────────────────────────────────────────
+    # ── Summary ──
     print("\n" + "─" * 60)
     if review:
         review_path = AUDIO_DIR / "review.log"
         review_path.write_text("\n".join(review) + "\n")
-        print(f"{len(review)} surah(s) need review → {review_path}")
+        print(f"\n{len(review)} surah(s) flagged for review → {review_path}")
         for line in review:
             print(f"  {line}")
     else:

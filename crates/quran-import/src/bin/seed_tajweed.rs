@@ -330,6 +330,12 @@ mod detect {
                     } else {
                         match ng.base {
                             BA               => "iqlab",
+                            // iẓhār muṭlaq: nun-sakinah followed by waw/ya
+                            // INSIDE the same word is never idgham —
+                            // ٱلدُّنْيَا، بُنْيَٰن، صِنْوَان، قِنْوَان.
+                            // (Pilot finding M4: the PDF oracle caught the
+                            // missing exception on ٱلدُّنْيَا, 67:5.)
+                            YA | WAW if nun_sakina && !g.word_final => "izhar",
                             YA | NUN | MIM | WAW => "idgham_ghunnah",
                             LAM | RA         => "idgham_bila_ghunnah",
                             _                => "ikhfa",

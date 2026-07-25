@@ -4,6 +4,7 @@ use axum::{
     Router,
 };
 use sqlx::SqlitePool;
+use tower_http::services::{ServeDir, ServeFile};
 
 pub fn build_router(pool: SqlitePool) -> Router {
     Router::new()
@@ -70,5 +71,15 @@ pub fn build_router(pool: SqlitePool) -> Router {
             "/irab/id/:id",
             put(handlers::update_irab).delete(handlers::delete_irab),
         )
+        // ── Audio ─────────────────────────────────────────────────────────────
+        .route(
+            "/audio/:recitation/surah/:surah",
+            get(handlers::get_surah_audio_handler),
+        )
+        // ── Static file serving ───────────────────────────────────────────────
+        // Serves data/audio/** at /audio-files/**, e.g. /audio-files/khalaf/001.mp3
+        .nest_service("/audio-files", ServeDir::new("data/audio"))
+        // Serves the Mushaf reader at /
+        .route_service("/", ServeFile::new("mushaf-khalaf-mvp.html"))
         .with_state(pool)
 }
