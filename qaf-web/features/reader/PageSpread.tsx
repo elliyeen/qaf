@@ -5,16 +5,21 @@ interface Props {
 
 function Page({ num }: { num: number }) {
   return (
-    // eslint-disable-next-line @next/next/no-img-element
-    <img
-      src={`/pages/${String(num).padStart(3, "0")}.webp`}
-      alt={`Page ${num}`}
-      width={1275}
-      height={1650}
-      className="w-full h-auto block"
-      loading="lazy"
-      decoding="async"
-    />
+    <div className="relative">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={`/pages/${String(num).padStart(3, "0")}.webp`}
+        alt={`Page ${num}`}
+        width={1275}
+        height={1650}
+        className="w-full h-auto block"
+        loading="lazy"
+        decoding="async"
+      />
+      <span className="absolute bottom-2 left-1/2 -translate-x-1/2 min-w-5 px-1.5 py-0.5 rounded-full bg-white/90 dark:bg-zinc-900/85 text-zinc-700 dark:text-zinc-200 text-[11px] font-mono tabular-nums text-center shadow ring-1 ring-black/10 dark:ring-white/10 select-none">
+        {num}
+      </span>
+    </div>
   );
 }
 

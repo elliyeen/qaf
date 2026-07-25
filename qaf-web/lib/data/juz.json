@@ -1,0 +1,212 @@
+[
+  {
+    "number": 1,
+    "surah": 1,
+    "ayah": 1,
+    "surahName": "Al-Faatiha",
+    "page": 1
+  },
+  {
+    "number": 2,
+    "surah": 2,
+    "ayah": 142,
+    "surahName": "Al-Baqara",
+    "page": 22
+  },
+  {
+    "number": 3,
+    "surah": 2,
+    "ayah": 253,
+    "surahName": "Al-Baqara",
+    "page": 42
+  },
+  {
+    "number": 4,
+    "surah": 3,
+    "ayah": 93,
+    "surahName": "Aal-i-Imraan",
+    "page": 62
+  },
+  {
+    "number": 5,
+    "surah": 4,
+    "ayah": 24,
+    "surahName": "An-Nisaa",
+    "page": 82
+  },
+  {
+    "number": 6,
+    "surah": 4,
+    "ayah": 148,
+    "surahName": "An-Nisaa",
+    "page": 102
+  },
+  {
+    "number": 7,
+    "surah": 5,
+    "ayah": 82,
+    "surahName": "Al-Maaida",
+    "page": 121
+  },
+  {
+    "number": 8,
+    "surah": 6,
+    "ayah": 111,
+    "surahName": "Al-An'aam",
+    "page": 142
+  },
+  {
+    "number": 9,
+    "surah": 7,
+    "ayah": 88,
+    "surahName": "Al-A'raaf",
+    "page": 162
+  },
+  {
+    "number": 10,
+    "surah": 8,
+    "ayah": 41,
+    "surahName": "Al-Anfaal",
+    "page": 182
+  },
+  {
+    "number": 11,
+    "surah": 9,
+    "ayah": 93,
+    "surahName": "At-Tawba",
+    "page": 201
+  },
+  {
+    "number": 12,
+    "surah": 11,
+    "ayah": 6,
+    "surahName": "Hud",
+    "page": 222
+  },
+  {
+    "number": 13,
+    "surah": 12,
+    "ayah": 53,
+    "surahName": "Yusuf",
+    "page": 242
+  },
+  {
+    "number": 14,
+    "surah": 15,
+    "ayah": 1,
+    "surahName": "Al-Hijr",
+    "page": 262
+  },
+  {
+    "number": 15,
+    "surah": 17,
+    "ayah": 1,
+    "surahName": "Al-Israa",
+    "page": 282
+  },
+  {
+    "number": 16,
+    "surah": 18,
+    "ayah": 75,
+    "surahName": "Al-Kahf",
+    "page": 302
+  },
+  {
+    "number": 17,
+    "surah": 21,
+    "ayah": 1,
+    "surahName": "Al-Anbiyaa",
+    "page": 322
+  },
+  {
+    "number": 18,
+    "surah": 23,
+    "ayah": 1,
+    "surahName": "Al-Muminoon",
+    "page": 342
+  },
+  {
+    "number": 19,
+    "surah": 25,
+    "ayah": 21,
+    "surahName": "Al-Furqaan",
+    "page": 362
+  },
+  {
+    "number": 20,
+    "surah": 27,
+    "ayah": 56,
+    "surahName": "An-Naml",
+    "page": 382
+  },
+  {
+    "number": 21,
+    "surah": 29,
+    "ayah": 46,
+    "surahName": "Al-Ankaboot",
+    "page": 402
+  },
+  {
+    "number": 22,
+    "surah": 33,
+    "ayah": 31,
+    "surahName": "Al-Ahzaab",
+    "page": 422
+  },
+  {
+    "number": 23,
+    "surah": 36,
+    "ayah": 28,
+    "surahName": "Yaseen",
+    "page": 442
+  },
+  {
+    "number": 24,
+    "surah": 39,
+    "ayah": 32,
+    "surahName": "Az-Zumar",
+    "page": 462
+  },
+  {
+    "number": 25,
+    "surah": 41,
+    "ayah": 47,
+    "surahName": "Fussilat",
+    "page": 482
+  },
+  {
+    "number": 26,
+    "surah": 46,
+    "ayah": 1,
+    "surahName": "Al-Ahqaf",
+    "page": 502
+  },
+  {
+    "number": 27,
+    "surah": 51,
+    "ayah": 31,
+    "surahName": "Adh-Dhaariyat",
+    "page": 522
+  },
+  {
+    "number": 28,
+    "surah": 58,
+    "ayah": 1,
+    "surahName": "Al-Mujaadila",
+    "page": 542
+  },
+  {
+    "number": 29,
+    "surah": 67,
+    "ayah": 1,
+    "surahName": "Al-Mulk",
+    "page": 562
+  },
+  {
+    "number": 30,
+    "surah": 78,
+    "ayah": 1,
+    "surahName": "An-Naba",
+    "page": 582
+  }
+]

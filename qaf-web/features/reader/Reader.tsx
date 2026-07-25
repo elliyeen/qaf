@@ -88,7 +88,7 @@ export function Reader({ initialPage = 1 }: { initialPage?: number }) {
         onClick={goToNextPage}
         disabled={currentPage >= TOTAL_PAGES}
         aria-label="Next page"
-        className="fixed left-2 top-1/2 -translate-y-1/2 z-40 w-10 h-10 rounded-full bg-stone-800/80 dark:bg-stone-900/80 text-stone-100 text-lg flex items-center justify-center hover:bg-stone-700 disabled:opacity-30 disabled:pointer-events-none transition-colors"
+        className="fixed left-2 top-1/2 -translate-y-1/2 z-40 w-10 h-10 rounded-full bg-white/90 dark:bg-zinc-800/90 text-zinc-600 dark:text-zinc-200 text-lg shadow-md ring-1 ring-black/5 dark:ring-white/10 flex items-center justify-center hover:bg-white dark:hover:bg-zinc-700 disabled:opacity-30 disabled:pointer-events-none transition-colors"
       >
         ‹
       </button>
@@ -96,21 +96,18 @@ export function Reader({ initialPage = 1 }: { initialPage?: number }) {
         onClick={goToPrevPage}
         disabled={currentPage <= 1}
         aria-label="Previous page"
-        className="fixed right-2 top-1/2 -translate-y-1/2 z-40 w-10 h-10 rounded-full bg-stone-800/80 dark:bg-stone-900/80 text-stone-100 text-lg flex items-center justify-center hover:bg-stone-700 disabled:opacity-30 disabled:pointer-events-none transition-colors"
+        className="fixed right-2 top-1/2 -translate-y-1/2 z-40 w-10 h-10 rounded-full bg-white/90 dark:bg-zinc-800/90 text-zinc-600 dark:text-zinc-200 text-lg shadow-md ring-1 ring-black/5 dark:ring-white/10 flex items-center justify-center hover:bg-white dark:hover:bg-zinc-700 disabled:opacity-30 disabled:pointer-events-none transition-colors"
       >
         ›
       </button>
 
-      <main className="pt-12 min-h-screen bg-stone-600 dark:bg-stone-950 transition-colors duration-200">
+      <main className="pt-12 min-h-screen bg-zinc-100 dark:bg-zinc-950 transition-colors duration-200">
 
         {/* ── Desktop: two-page spread ─────────────────────────── */}
         <div className="hidden lg:block py-10 px-10 mx-auto" style={{ maxWidth: `${spreadMaxW}px` }}>
           {spreads.map(([l, r]) => (
             <div key={l} className="mb-10">
               <PageSpread left={l} right={r} />
-              <p className="text-center text-[11px] font-mono text-stone-400 dark:text-stone-600 mt-2 select-none">
-                {l}{r !== null ? ` · ${r}` : ""}
-              </p>
             </div>
           ))}
         </div>
@@ -120,9 +117,6 @@ export function Reader({ initialPage = 1 }: { initialPage?: number }) {
           {pages.map((n) => (
             <div key={n} style={{ maxWidth: `${pageMaxW}px`, width: "100%" }}>
               <PageBlock pageNum={n} />
-              <p className="text-center text-[11px] font-mono text-stone-400 dark:text-stone-600 mt-1.5 select-none">
-                {n}
-              </p>
             </div>
           ))}
         </div>
